@@ -1,0 +1,493 @@
+{% extends "base.html" %}
+{% block title %}Resource Prediction{% endblock %}
+{% block page_crumb %}Resource Prediction (ML){% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">ML Resource Demand Prediction Engine</h1>
+    <p class="page-subtitle">Generate demand estimates using the trained Scikit-learn Random Forest Regression pipeline (no inventory data leakage).</p>
+  </div>
+  <span class="status-badge badge-medium">
+    <i class="fa-solid fa-microchip"></i>
+    <span>RandomForestRegressor · Test R² {{ "%.4f"|format(model_meta.metrics.r2) }}</span>
+  </span>
+</div>
+
+<div class="notice-banner">
+  <i class="fa-solid fa-flask"></i>
+  <span><strong>Simulated ML Estimates:</strong> Predictions are produced by a Random Forest model trained on {{ "{:,}".format(model_meta.dataset_records) }} synthetic historical disaster records. Inventory stock is strictly excluded from model input features and only used afterward to compute the resource gap.</span>
+</div>
+
+<div class="row g-3 mb-3">
+  <!-- Prediction Form -->
+  <div class="col-12 col-xl-7">
+    <div class="panel-card h-100">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-sliders text-primary"></i> Scenario Input Parameters</h2>
+          <div class="panel-card-subtitle">Enter disaster and environmental features to predict required essential supply quantity</div>
+        </div>
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="btnLoadSamplePreset">
+          <i class="fa-solid fa-wand-magic-sparkles me-1"></i> Fill Critical Sample
+        </button>
+      </div>
+      <div class="panel-card-body">
+        <form id="predictionForm" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="predDistrict" class="form-label">District</label>
+              <select class="form-select" id="predDistrict" required>
+                {% for d in districts %}
+                <option value="{{ d.name }}" data-density="{{ d.population_density }}" data-disaster="{{ d.disaster_type }}" data-severity="{{ d.disaster_severity }}" data-pop="{{ d.affected_population }}" data-days="{{ d.days_since_disaster }}" data-rain="{{ d.rainfall_mm }}" data-temp="{{ d.temperature_c }}" data-access="{{ d.road_accessibility }}">{{ d.name }} ({{ d.code }})</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="predCategory" class="form-label">Resource Category</label>
+              <select class="form-select" id="predCategory" required>
+                {% for cat in resource_categories %}
+                <option value="{{ cat }}">{{ cat }} ({{ resource_units[cat] }})</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="col-md-4">
+              <label for="predDisasterType" class="form-label">Disaster Type</label>
+              <select class="form-select" id="predDisasterType" required>
+                {% for dt in disaster_types %}
+                <option value="{{ dt }}">{{ dt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="predSeverity" class="form-label">Severity (1–5)</label>
+              <select class="form-select" id="predSeverity" required>
+                {% for lvl in range(1, 6) %}
+                <option value="{{ lvl }}" {% if lvl == 4 %}selected{% endif %}>{{ lvl }} — {{ severity_labels[lvl] }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="predPopulation" class="form-label">Affected Population</label>
+              <input type="number" class="form-control" id="predPopulation" min="1" max="5000000" value="25000" required />
+            </div>
+
+            <div class="col-md-3">
+              <label for="predDays" class="form-label">Days Since Disaster</label>
+              <input type="number" class="form-control" id="predDays" min="1" max="180" value="3" required />
+            </div>
+            <div class="col-md-3">
+              <label for="predRainfall" class="form-label">Rainfall (mm)</label>
+              <input type="number" class="form-control" id="predRainfall" min="0" max="1000" step="0.1" value="180" />
+            </div>
+            <div class="col-md-3">
+              <label for="predTemp" class="form-label">Temperature (°C)</label>
+              <input type="number" class="form-control" id="predTemp" min="-20" max="60" step="0.1" value="27" />
+            </div>
+            <div class="col-md-3">
+              <label for="predAccess" class="form-label">Road Access (0.05–1)</label>
+              <input type="number" class="form-control" id="predAccess" min="0.05" max="1" step="0.01" value="0.45" />
+            </div>
+
+            <div class="col-12">
+              <div class="p-3 rounded border bg-light d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <div class="small text-muted">
+                  <i class="fa-solid fa-lock text-success me-1"></i>
+                  <strong>Leakage Prevention:</strong> Model uses only the environmental &amp; disaster parameters above. Leave comparison stock empty to compare against live SQLite district inventory.
+                </div>
+                <div style="width: 220px;">
+                  <input type="number" class="form-control form-control-sm" id="predCompareInv" min="0" step="1" placeholder="Optional what-if stock" />
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+              <button type="submit" class="btn btn-primary px-4" id="btnPredictSubmit">
+                <i class="fa-solid fa-bolt me-1"></i> Predict Resource Demand
+              </button>
+              <button type="button" class="btn btn-outline-secondary" id="btnSyncDistrict">
+                <i class="fa-solid fa-rotate me-1"></i> Load Active District Scenario
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prediction Output Card -->
+  <div class="col-12 col-xl-5">
+    <div class="panel-card h-100">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-square-poll-vertical text-primary"></i> Prediction &amp; Gap Result</h2>
+          <div class="panel-card-subtitle">Real-time inference &amp; inventory comparison</div>
+        </div>
+        <span class="status-badge badge-low" id="resPriorityBadge">Awaiting Input</span>
+      </div>
+      <div class="panel-card-body d-flex flex-column justify-content-between">
+        <div class="prediction-result-box mb-3">
+          <div class="small text-muted text-uppercase fw-semibold mb-1">Predicted Resource Demand</div>
+          <div class="d-flex align-items-baseline gap-2 flex-wrap">
+            <div class="prediction-hero-value" id="resPredictedValue">—</div>
+            <div class="fs-6 text-muted fw-medium" id="resUnitLabel">units</div>
+          </div>
+          <div class="small text-muted mt-2" id="resContextLine">Submit the form to run live inference with the saved Random Forest pipeline.</div>
+        </div>
+
+        <div class="row g-2 mb-3">
+          <div class="col-6">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Available Inventory</div>
+              <div class="metric-tile-value" id="resAvailableValue">—</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Resource Gap (D − A)</div>
+              <div class="metric-tile-value" id="resGapValue">—</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Shortage Percentage</div>
+              <div class="metric-tile-value" id="resShortagePct">—</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Gap Status</div>
+              <div class="mt-1"><span class="status-badge badge-balanced" id="resStatusBadge">—</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-light border small mb-0 text-muted">
+          <i class="fa-solid fa-circle-info text-primary me-1"></i>
+          <span id="resDisclaimer">All predictions are simulated estimates based on synthetic training data and should be used strictly for hackathon demonstration.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Model Evaluation Metrics + Feature Importance -->
+<div class="row g-3 mb-3">
+  <div class="col-12 col-lg-7">
+    <div class="panel-card h-100">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-chart-simple text-primary"></i> Model Performance Evaluation (Hold-Out Test Split)</h2>
+          <div class="panel-card-subtitle">{{ model_meta.algorithm }} · {{ model_meta.train_records }} train / {{ model_meta.test_records }} test records</div>
+        </div>
+      </div>
+      <div class="panel-card-body">
+        <div class="row g-2 mb-3">
+          <div class="col-6 col-md-3">
+            <div class="metric-tile">
+              <div class="metric-tile-label">MAE</div>
+              <div class="metric-tile-value">{{ "{:,.2f}".format(model_meta.metrics.mae) }}</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="metric-tile">
+              <div class="metric-tile-label">RMSE</div>
+              <div class="metric-tile-value">{{ "{:,.2f}".format(model_meta.metrics.rmse) }}</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Test R² Score</div>
+              <div class="metric-tile-value text-success">{{ "%.4f"|format(model_meta.metrics.r2) }}</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="metric-tile">
+              <div class="metric-tile-label">5-Fold CV R²</div>
+              <div class="metric-tile-value text-primary">{{ "%.4f"|format(model_meta.metrics.cv_r2_mean) }}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resource Category</th>
+                <th class="text-end">Test Samples</th>
+                <th class="text-end">MAE</th>
+                <th class="text-end">RMSE</th>
+                <th class="text-end">R² Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for cat, m in model_meta.per_category_metrics.items() %}
+              <tr>
+                <td class="fw-semibold">{{ cat }} <span class="text-muted small">({{ m.unit }})</span></td>
+                <td class="text-end num-cell">{{ m.count }}</td>
+                <td class="text-end num-cell">{{ "{:,.2f}".format(m.mae) }}</td>
+                <td class="text-end num-cell">{{ "{:,.2f}".format(m.rmse) }}</td>
+                <td class="text-end num-cell fw-semibold {% if m.r2 >= 0.88 %}text-success{% else %}text-primary{% endif %}">{{ "%.4f"|format(m.r2) }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-lg-5">
+    <div class="panel-card h-100">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-layer-group text-primary"></i> Feature Importance Ranking</h2>
+          <div class="panel-card-subtitle">Relative contribution aggregated from Random Forest splits</div>
+        </div>
+      </div>
+      <div class="panel-card-body">
+        <div class="chart-box">
+          <canvas id="featureImportanceChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Recent Prediction History -->
+<div class="panel-card">
+  <div class="panel-card-header">
+    <div>
+      <h2 class="panel-card-title"><i class="fa-solid fa-clock-rotate-left text-primary"></i> Recent Prediction History</h2>
+      <div class="panel-card-subtitle">Persisted inference logs stored in SQLite/SQLAlchemy</div>
+    </div>
+    <button class="btn btn-outline-secondary btn-sm" id="btnRefreshHistory">
+      <i class="fa-solid fa-rotate me-1"></i> Refresh
+    </button>
+  </div>
+  <div class="table-responsive">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>District</th>
+          <th>Scenario</th>
+          <th>Category</th>
+          <th class="text-end">Predicted</th>
+          <th class="text-end">Available</th>
+          <th class="text-end">Gap</th>
+          <th>Status</th>
+          <th>Priority</th>
+          <th class="text-end">Action</th>
+        </tr>
+      </thead>
+      <tbody id="predictionHistoryBody">
+        {% for p in recent_predictions %}
+        <tr data-pred-id="{{ p.id }}">
+          <td class="fw-semibold">{{ p.district_name }}</td>
+          <td class="small">{{ p.disaster_type }} · Sev {{ p.disaster_severity }} · Pop {{ "{:,}".format(p.affected_population) }} · D{{ p.days_since_disaster }}</td>
+          <td>{{ p.resource_category }}</td>
+          <td class="text-end num-cell">{{ "{:,.0f}".format(p.predicted_demand) }} <span class="text-muted small">{{ p.unit }}</span></td>
+          <td class="text-end num-cell">{{ "{:,.0f}".format(p.available_inventory) }}</td>
+          <td class="text-end num-cell {% if p.resource_gap > 0 %}text-danger{% elif p.resource_gap < 0 %}text-success{% endif %}">{{ "{:+,.0f}".format(p.resource_gap) }}</td>
+          <td><span class="status-badge badge-{{ p.status|lower }}">{{ p.status }}</span></td>
+          <td><span class="status-badge badge-{{ p.priority|lower }}">{{ p.priority }}</span></td>
+          <td class="text-end">
+            <button class="btn btn-outline-danger btn-sm py-0 px-2 btn-del-pred" data-id="{{ p.id }}" title="Delete record">
+              <i class="fa-regular fa-trash-can"></i>
+            </button>
+          </td>
+        </tr>
+        {% else %}
+        <tr><td colspan="9" class="text-center py-4 text-muted">No predictions saved yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+(() => {
+  const { formatNumber, escapeHtml, priorityBadgeClass, statusBadgeClass, fetchJson, showToast } = window.ReliefIQ;
+  const featureData = {{ model_meta.feature_importances | tojson }};
+
+  const renderFeatureChart = () => {
+    const ctx = document.getElementById("featureImportanceChart");
+    if (!ctx || !featureData.length) return;
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: featureData.map((f) => f.label),
+        datasets: [{
+          label: "Importance (%)",
+          data: featureData.map((f) => f.importance),
+          backgroundColor: "#2563eb",
+          borderRadius: 5,
+          barThickness: 16,
+        }],
+      },
+      options: {
+        indexAxis: "y",
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: (c) => ` ${c.raw}% contribution` } },
+        },
+        scales: {
+          x: { beginAtZero: true, ticks: { callback: (v) => `${v}%` }, grid: { color: "#e2e8f0" } },
+          y: { grid: { display: false } },
+        },
+      },
+    });
+  };
+
+  const syncDistrictDefaults = () => {
+    const sel = document.getElementById("predDistrict");
+    const opt = sel.options[sel.selectedIndex];
+    if (!opt) return;
+    document.getElementById("predDisasterType").value = opt.dataset.disaster;
+    document.getElementById("predSeverity").value = opt.dataset.severity;
+    document.getElementById("predPopulation").value = opt.dataset.pop;
+    document.getElementById("predDays").value = opt.dataset.days;
+    document.getElementById("predRainfall").value = opt.dataset.rain;
+    document.getElementById("predTemp").value = opt.dataset.temp;
+    document.getElementById("predAccess").value = opt.dataset.access;
+  };
+
+  const refreshHistory = async () => {
+    try {
+      const data = await fetchJson("/api/predictions/history?limit=15");
+      const tbody = document.getElementById("predictionHistoryBody");
+      if (!data.predictions.length) {
+        tbody.innerHTML = `<tr><td colspan="9" class="text-center py-4 text-muted">No predictions recorded yet.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = data.predictions.map((p) => {
+        const gapCls = p.resource_gap > 0 ? "text-danger" : (p.resource_gap < 0 ? "text-success" : "");
+        const gapSign = p.resource_gap > 0 ? "+" : "";
+        return `
+          <tr data-pred-id="${p.id}">
+            <td class="fw-semibold">${escapeHtml(p.district_name)}</td>
+            <td class="small">${escapeHtml(p.disaster_type)} · Sev ${p.disaster_severity} · Pop ${formatNumber(p.affected_population)} · D${p.days_since_disaster}</td>
+            <td>${escapeHtml(p.resource_category)}</td>
+            <td class="text-end num-cell">${formatNumber(p.predicted_demand)} <span class="text-muted small">${escapeHtml(p.unit)}</span></td>
+            <td class="text-end num-cell">${formatNumber(p.available_inventory)}</td>
+            <td class="text-end num-cell ${gapCls}">${gapSign}${formatNumber(p.resource_gap)}</td>
+            <td><span class="status-badge ${statusBadgeClass(p.status)}">${escapeHtml(p.status)}</span></td>
+            <td><span class="status-badge ${priorityBadgeClass(p.priority)}">${escapeHtml(p.priority)}</span></td>
+            <td class="text-end">
+              <button class="btn btn-outline-danger btn-sm py-0 px-2 btn-del-pred" data-id="${p.id}" title="Delete record">
+                <i class="fa-regular fa-trash-can"></i>
+              </button>
+            </td>
+          </tr>`;
+      }).join("");
+    } catch (err) {
+      showToast(err.message, "danger");
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", () => {
+    renderFeatureChart();
+    syncDistrictDefaults();
+
+    document.getElementById("btnSyncDistrict").addEventListener("click", syncDistrictDefaults);
+    document.getElementById("predDistrict").addEventListener("change", syncDistrictDefaults);
+
+    document.getElementById("btnLoadSamplePreset").addEventListener("click", () => {
+      document.getElementById("predDistrict").value = "Coastal Bay";
+      document.getElementById("predCategory").value = "Drinking Water";
+      document.getElementById("predDisasterType").value = "Cyclone";
+      document.getElementById("predSeverity").value = "5";
+      document.getElementById("predPopulation").value = "38000";
+      document.getElementById("predDays").value = "2";
+      document.getElementById("predRainfall").value = "240";
+      document.getElementById("predTemp").value = "29";
+      document.getElementById("predAccess").value = "0.32";
+      document.getElementById("predCompareInv").value = "";
+      showToast("Loaded critical cyclone sample scenario.", "primary");
+    });
+
+    document.getElementById("predictionForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("btnPredictSubmit");
+      btn.disabled = true;
+      btn.innerHTML = `<span class="spinner-border spinner-border-sm me-1"></span> Running RF Inference...`;
+
+      const sel = document.getElementById("predDistrict");
+      const density = sel.options[sel.selectedIndex]?.dataset?.density || "";
+
+      const payload = {
+        district: sel.value,
+        resource_category: document.getElementById("predCategory").value,
+        disaster_type: document.getElementById("predDisasterType").value,
+        disaster_severity: Number(document.getElementById("predSeverity").value),
+        affected_population: Number(document.getElementById("predPopulation").value),
+        population_density: density ? Number(density) : null,
+        days_since_disaster: Number(document.getElementById("predDays").value),
+        rainfall_mm: document.getElementById("predRainfall").value,
+        temperature_c: document.getElementById("predTemp").value,
+        road_accessibility: document.getElementById("predAccess").value,
+        compare_inventory: document.getElementById("predCompareInv").value,
+      };
+
+      try {
+        const res = await fetchJson("/api/predict", {
+          method: "POST",
+          body: JSON.stringify(payload),
+        });
+        const gap = res.gap;
+        const pred = res.prediction;
+
+        document.getElementById("resPredictedValue").textContent = formatNumber(gap.predicted_demand);
+        document.getElementById("resUnitLabel").textContent = res.unit;
+        document.getElementById("resAvailableValue").textContent = `${formatNumber(gap.available_inventory)}`;
+
+        const gapEl = document.getElementById("resGapValue");
+        gapEl.textContent = `${gap.resource_gap > 0 ? "+" : ""}${formatNumber(gap.resource_gap)}`;
+        gapEl.className = `metric-tile-value ${gap.resource_gap > 0 ? "text-danger" : gap.resource_gap < 0 ? "text-success" : ""}`;
+
+        document.getElementById("resShortagePct").textContent = `${gap.shortage_percentage.toFixed(1)}%`;
+
+        const sBadge = document.getElementById("resStatusBadge");
+        sBadge.textContent = gap.status;
+        sBadge.className = `status-badge ${statusBadgeClass(gap.status)}`;
+
+        const pBadge = document.getElementById("resPriorityBadge");
+        pBadge.textContent = `${gap.priority} Priority`;
+        pBadge.className = `status-badge ${priorityBadgeClass(gap.priority)}`;
+
+        document.getElementById("resContextLine").textContent =
+          `${pred.district_name} · ${pred.resource_category} · ${pred.disaster_type} (Sev ${pred.disaster_severity}/5, Pop ${formatNumber(pred.affected_population)}, Day ${pred.days_since_disaster})`;
+        document.getElementById("resDisclaimer").textContent = res.note;
+
+        showToast("Prediction completed and saved to history.", "success");
+        await refreshHistory();
+      } catch (err) {
+        showToast(err.message, "danger");
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = `<i class="fa-solid fa-bolt me-1"></i> Predict Resource Demand`;
+      }
+    });
+
+    document.getElementById("btnRefreshHistory").addEventListener("click", refreshHistory);
+    document.getElementById("predictionHistoryBody").addEventListener("click", async (e) => {
+      const btn = e.target.closest(".btn-del-pred");
+      if (!btn) return;
+      const id = btn.dataset.id;
+      try {
+        await fetchJson(`/api/predictions/${id}`, { method: "DELETE" });
+        showToast("Prediction log deleted.", "success");
+        await refreshHistory();
+      } catch (err) {
+        showToast(err.message, "danger");
+      }
+    });
+  });
+})();
+</script>
+{% endblock %}

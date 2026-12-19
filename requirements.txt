@@ -1,0 +1,13 @@
+Flask>=3.1.0,<4.0.0
+Flask-SQLAlchemy>=3.1.1,<4.0.0
+SQLAlchemy>=2.0.30,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+pandas>=2.2.0,<4.0.0
+numpy>=1.26.0,<3.0.0
+joblib>=1.4.0,<2.0.0
+reportlab>=4.2.0,<5.0.0
+gunicorn>=22.0.0,<24.0.0; sys_platform != 'win32'
+python-dotenv>=1.0.1,<2.0.0
+pytest>=8.3.0,<10.0.0
+# Optional PostgreSQL driver for Render persistent database:
+# psycopg2-binary>=2.9.9

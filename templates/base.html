@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}{{ app_name }}{% endblock %} · {{ app_name }}</title>
+  <meta name="description" content="ReliefIQ AI — AI-Based Disaster Recovery Resource Gap Prediction System (DIS05)" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet" />
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Dark Navy Command Sidebar -->
+    <aside class="sidebar" id="appSidebar" aria-label="Primary Navigation">
+      <a class="sidebar-brand" href="{{ url_for('dashboard_page') }}">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L3 7v6c0 5.5 3.8 10.6 9 11.9 5.2-1.3 9-6.4 9-11.9V7l-9-5z"/>
+            <path d="M8 12h2l1.5-3 2 6 1.5-3H17"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">{{ app_name }}</div>
+          <div class="brand-subtitle">Resource Gap Intelligence</div>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-section-label">Operations</div>
+        <a href="{{ url_for('dashboard_page') }}" class="nav-link-item {% if active_page == 'dashboard' %}active{% endif %}">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Overview</span>
+        </a>
+        <a href="{{ url_for('prediction_page') }}" class="nav-link-item {% if active_page == 'prediction' %}active{% endif %}">
+          <i class="fa-solid fa-brain"></i>
+          <span>Resource Prediction</span>
+        </a>
+        <a href="{{ url_for('inventory_page') }}" class="nav-link-item {% if active_page == 'inventory' %}active{% endif %}">
+          <i class="fa-solid fa-boxes-stacked"></i>
+          <span>Inventory Management</span>
+        </a>
+
+        <div class="sidebar-section-label mt-3">Planning &amp; Analysis</div>
+        <a href="{{ url_for('district_analysis_page') }}" class="nav-link-item {% if active_page == 'district_analysis' %}active{% endif %}">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>District Analysis</span>
+        </a>
+        <a href="{{ url_for('allocation_page') }}" class="nav-link-item {% if active_page == 'allocation' %}active{% endif %}">
+          <i class="fa-solid fa-truck-medical"></i>
+          <span>Resource Allocation</span>
+        </a>
+        <a href="{{ url_for('reports_page') }}" class="nav-link-item {% if active_page == 'reports' %}active{% endif %}">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>Reports</span>
+        </a>
+
+        <div class="sidebar-section-label mt-3">System</div>
+        <a href="{{ url_for('settings_page') }}" class="nav-link-item {% if active_page == 'settings' %}active{% endif %}">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-footer-badge">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>DIS05 · Hackday 2.0</span>
+        </div>
+        <div>Synthetic ML demo environment for disaster recovery planning.</div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Main Workspace Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="topbar-toggle" id="sidebarToggleBtn" type="button" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div>
+            <div class="topbar-brand-title">{{ app_name }} <span class="text-muted fw-normal d-none d-sm-inline">· {% block page_crumb %}Command Center{% endblock %}</span></div>
+            <div class="topbar-tagline">{{ app_tagline }}</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <span class="demo-pill" title="All data and predictions are synthetic demonstration values">
+            <span class="pulse-dot"></span>
+            <span>Simulated Demo Data</span>
+          </span>
+          <span class="topbar-date">
+            <i class="fa-regular fa-calendar"></i>
+            <span>{{ current_date_display }}</span>
+          </span>
+          <div class="profile-pill" title="Demo Planner Account">
+            <div class="profile-avatar">RP</div>
+            <div class="profile-meta">
+              <div class="profile-name">Recovery Planner</div>
+              <div class="profile-role">Admin · EOC</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-wrapper">
+        {% block content %}{% endblock %}
+      </main>
+
+      <footer class="app-footer">
+        <span><strong>{{ app_name }}</strong> — {{ track_label }}</span>
+        <span>All districts, stocks, ML forecasts, and allocation plans are simulated for hackathon demonstration only.</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="reliefToastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+  {% block extra_scripts %}{% endblock %}
+</body>
+</html>

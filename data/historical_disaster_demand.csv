@@ -1,0 +1,1601 @@
+record_id,district,disaster_type,disaster_severity,affected_population,population_density,days_since_disaster,rainfall_mm,temperature_c,road_accessibility,resource_category,historical_resource_demand
+HIST-0001,Coastal Bay,Flood,5,44026,1249.0,16,208.7,26.4,0.2,Emergency Kits,22376
+HIST-0002,Northridge Valley,Flood,4,19688,577.4,3,132.3,26.3,0.41,Medicine,8768
+HIST-0003,Coastal Bay,Heatwave,4,15898,1543.0,15,,40.5,0.67,Food,40746
+HIST-0004,Eastport Basin,Cyclone,3,13892,1803.4,21,120.2,29.6,0.58,Drinking Water,84854
+HIST-0005,Eastport Basin,Heatwave,2,24382,1852.6,25,0.1,40.1,0.78,Food,35799
+HIST-0006,Riverbend Delta,Cyclone,3,10202,1388.3,14,237.4,25.1,0.47,Medicine,3094
+HIST-0007,Coastal Bay,Flood,1,10864,,9,65.9,22.6,0.84,Drinking Water,52789
+HIST-0008,Eastport Basin,Flood,4,39011,1775.0,13,145.7,24.9,0.33,Emergency Kits,18551
+HIST-0009,Meadowbrook Flats,Flood,2,18528,916.3,5,121.8,19.4,0.55,Drinking Water,104372
+HIST-0010,Highland Crest,Heatwave,4,12433,342.2,8,3.3,36.4,0.5,Emergency Kits,3028
+HIST-0011,Eastport Basin,Heatwave,2,13816,1854.6,17,3.1,39.4,0.7,Food,25834
+HIST-0012,Highland Crest,Earthquake,4,7446,314.4,24,62.9,26.0,0.49,Food,18694
+HIST-0013,Meadowbrook Flats,Cyclone,3,14743,914.2,9,95.2,27.8,0.62,Food,54167
+HIST-0014,Pinewood Hills,Earthquake,3,15267,418.8,29,15.4,23.2,0.6,Drinking Water,70195
+HIST-0015,Suncrest Plains,Drought,1,10649,487.9,22,1.0,38.7,0.81,Medicine,1120
+HIST-0016,Riverbend Delta,Flood,3,31779,1323.2,29,234.2,25.8,0.46,Drinking Water,173077
+HIST-0017,Northridge Valley,Landslide,3,29698,628.6,3,174.8,27.7,0.51,Medicine,11714
+HIST-0018,Highland Crest,Earthquake,1,10720,314.5,1,4.8,33.5,0.74,Emergency Kits,4971
+HIST-0019,Highland Crest,Landslide,2,8356,326.0,10,146.1,27.9,0.64,Emergency Kits,2890
+HIST-0020,Coastal Bay,Flood,3,29613,1335.7,13,144.6,20.9,0.53,Food,80854
+HIST-0021,Ironstone Ridge,Drought,4,30907,271.6,29,0.3,35.9,0.53,Emergency Kits,3402
+HIST-0022,Meadowbrook Flats,Flood,5,32046,810.6,23,131.5,27.8,0.4,Emergency Kits,9858
+HIST-0023,Riverbend Delta,Cyclone,3,24781,1187.5,4,251.5,19.1,0.35,Drinking Water,227440
+HIST-0024,Riverbend Delta,Cyclone,4,11318,1123.8,15,205.4,,0.36,Medicine,3925
+HIST-0025,Suncrest Plains,Drought,2,5483,480.7,22,0.1,36.8,0.81,Food,12004
+HIST-0026,Harborview Point,Cyclone,5,54247,1691.8,15,380.0,33.1,0.2,Food,229861
+HIST-0027,Coastal Bay,Cyclone,1,17781,1511.1,13,50.9,28.4,0.74,Emergency Kits,4632
+HIST-0028,Suncrest Plains,Heatwave,4,9526,480.1,10,4.5,31.5,0.5,Medicine,3220
+HIST-0029,Riverbend Delta,Flood,3,18867,1411.4,11,228.3,26.2,0.39,Drinking Water,140606
+HIST-0030,Meadowbrook Flats,Heatwave,3,14231,900.6,29,9.7,41.7,0.6,Emergency Kits,1432
+HIST-0031,Coastal Bay,Cyclone,2,22497,1457.4,29,200.8,29.6,0.49,Medicine,4858
+HIST-0032,Ironstone Ridge,Heatwave,3,21137,259.6,28,3.3,35.6,0.58,Emergency Kits,2128
+HIST-0033,Northridge Valley,Earthquake,3,17864,623.6,28,73.7,20.7,,Emergency Kits,3669
+HIST-0034,Meadowbrook Flats,Flood,3,26559,926.6,22,179.7,27.6,0.44,Drinking Water,168824
+HIST-0035,Highland Crest,Landslide,5,20492,306.9,4,159.8,27.3,0.26,Medicine,11534
+HIST-0036,Pinewood Hills,Heatwave,5,10450,486.3,27,0.9,44.0,0.38,Medicine,3737
+HIST-0037,Coastal Bay,Earthquake,2,16466,1386.0,1,35.2,16.2,0.46,Drinking Water,100909
+HIST-0038,Pinewood Hills,Cyclone,1,14221,388.3,5,183.6,28.7,,Medicine,3601
+HIST-0039,Harborview Point,Earthquake,5,44059,1614.9,1,44.1,16.9,0.2,Food,168318
+HIST-0040,Riverbend Delta,Flood,5,44408,1348.1,25,196.1,26.1,0.36,Emergency Kits,14801
+HIST-0041,Coastal Bay,Flood,4,15831,1437.6,3,330.3,28.1,0.21,Medicine,9704
+HIST-0042,Riverbend Delta,Heatwave,2,6604,1187.0,12,8.0,40.5,0.72,Emergency Kits,1052
+HIST-0043,Eastport Basin,Flood,2,21450,1975.4,8,232.6,25.9,0.6,Medicine,9554
+HIST-0044,Northridge Valley,Landslide,2,9394,578.1,24,144.8,23.0,0.44,Medicine,1623
+HIST-0045,Pinewood Hills,Landslide,3,15282,446.3,3,187.8,25.3,0.42,Medicine,6300
+HIST-0046,Riverbend Delta,Cyclone,3,25406,1497.7,29,281.6,28.9,0.42,Medicine,7007
+HIST-0047,Riverbend Delta,Cyclone,4,26406,1300.8,2,265.9,25.3,0.36,Food,106252
+HIST-0048,Meadowbrook Flats,Cyclone,1,14529,765.9,13,195.0,20.2,0.5,Drinking Water,59836
+HIST-0049,Coastal Bay,Heatwave,2,22315,,23,7.9,38.9,0.79,Drinking Water,164162
+HIST-0050,Eastport Basin,Cyclone,4,53905,1678.7,7,289.8,32.4,0.28,Emergency Kits,48166
+HIST-0051,Harborview Point,Earthquake,3,11897,1525.8,8,33.2,27.5,0.48,Emergency Kits,7240
+HIST-0052,Meadowbrook Flats,Flood,2,21619,887.2,17,131.2,27.4,0.58,Medicine,4964
+HIST-0053,Harborview Point,Earthquake,3,33705,1918.6,12,17.1,18.3,0.44,Medicine,11076
+HIST-0054,Coastal Bay,Earthquake,4,15183,1586.6,10,19.7,27.0,0.43,Food,49566
+HIST-0055,Suncrest Plains,Drought,4,24342,433.0,25,11.7,34.0,0.54,Medicine,3948
+HIST-0056,Riverbend Delta,Heatwave,5,13923,1438.1,25,3.9,39.9,0.52,Drinking Water,155650
+HIST-0057,Northridge Valley,Cyclone,4,16659,538.1,9,157.8,29.9,0.42,Food,53361
+HIST-0058,Riverbend Delta,Earthquake,1,12029,,8,42.0,14.7,0.77,Emergency Kits,3818
+HIST-0059,Ironstone Ridge,Drought,4,28467,246.8,12,0.0,40.5,0.49,Emergency Kits,6466
+HIST-0060,Ironstone Ridge,Heatwave,1,6647,265.9,19,0.7,32.0,0.96,Medicine,1046
+HIST-0061,Ironstone Ridge,Drought,3,10061,270.8,26,0.1,37.0,0.53,Food,27469
+HIST-0062,Suncrest Plains,Heatwave,3,7732,514.1,6,8.0,34.0,0.64,Emergency Kits,1844
+HIST-0063,Riverbend Delta,Flood,3,7930,1298.3,17,118.2,31.6,0.52,Food,18410
+HIST-0064,Ironstone Ridge,Earthquake,2,17942,237.5,17,34.0,10.0,0.68,Drinking Water,81168
+HIST-0065,Coastal Bay,Cyclone,3,11495,1762.1,2,190.7,29.9,0.54,Medicine,4887
+HIST-0066,Suncrest Plains,Drought,5,34516,471.2,6,1.0,33.3,0.38,Medicine,13650
+HIST-0067,Ironstone Ridge,Heatwave,5,9353,257.8,2,0.2,36.5,0.4,Food,33582
+HIST-0068,Coastal Bay,Cyclone,3,8304,1364.4,14,203.5,29.2,0.48,Food,26625
+HIST-0069,Eastport Basin,Heatwave,3,24981,1592.4,13,8.2,36.1,0.62,Drinking Water,273296
+HIST-0070,Suncrest Plains,Drought,4,12307,501.1,8,0.4,30.7,0.55,Emergency Kits,3465
+HIST-0071,Pinewood Hills,Landslide,5,6707,435.5,25,126.5,30.7,0.31,Food,19613
+HIST-0072,Pinewood Hills,Drought,5,27610,426.9,27,26.8,35.0,0.37,Emergency Kits,3959
+HIST-0073,Ironstone Ridge,Landslide,3,21803,293.8,17,194.7,29.2,0.45,Emergency Kits,7251
+HIST-0074,Harborview Point,Cyclone,1,6439,1481.1,26,277.2,27.6,0.75,Medicine,1143
+HIST-0075,Meadowbrook Flats,Flood,2,14561,779.3,8,141.4,30.3,,Food,35964
+HIST-0076,Coastal Bay,Flood,4,19175,1391.7,14,217.9,19.0,0.36,Medicine,7801
+HIST-0077,Northridge Valley,Cyclone,2,15249,566.2,16,172.1,31.1,0.61,Drinking Water,74893
+HIST-0078,Northridge Valley,Earthquake,1,12834,632.5,13,12.3,21.8,0.77,Drinking Water,50205
+HIST-0079,Highland Crest,Earthquake,2,17585,317.9,8,1.2,24.2,0.65,Food,40570
+HIST-0080,Coastal Bay,Drought,4,31555,1346.5,24,4.4,31.6,0.49,Emergency Kits,5402
+HIST-0081,Eastport Basin,Heatwave,5,30857,2075.3,28,4.9,40.3,0.63,Emergency Kits,5064
+HIST-0082,Highland Crest,Landslide,5,21468,332.5,11,218.9,27.9,0.2,Drinking Water,155859
+HIST-0083,Coastal Bay,Flood,1,16387,1489.9,11,189.5,24.8,0.67,Drinking Water,79877
+HIST-0084,Northridge Valley,Landslide,5,31313,526.2,27,199.6,26.1,0.2,Food,102827
+HIST-0085,Northridge Valley,Heatwave,5,9639,634.3,29,1.7,31.7,0.29,Drinking Water,88178
+HIST-0086,Eastport Basin,Flood,2,9730,1972.8,12,100.5,20.1,0.7,Medicine,2568
+HIST-0087,Coastal Bay,Flood,5,15297,1453.3,22,204.9,23.3,0.29,Food,59692
+HIST-0088,Northridge Valley,Cyclone,5,39601,572.2,17,310.6,25.2,0.2,Medicine,15490
+HIST-0089,Coastal Bay,Flood,3,24081,1529.0,25,169.2,28.4,0.59,Drinking Water,175689
+HIST-0090,Northridge Valley,Landslide,2,8409,666.6,12,160.3,28.6,0.62,Food,18902
+HIST-0091,Suncrest Plains,Heatwave,5,35604,347.0,12,2.3,40.6,0.33,Drinking Water,483921
+HIST-0092,Ironstone Ridge,Earthquake,4,25365,284.0,25,25.6,23.4,0.41,Food,62380
+HIST-0093,Riverbend Delta,Flood,3,9865,1211.9,24,179.1,22.3,0.43,Medicine,3022
+HIST-0094,Highland Crest,Earthquake,3,25179,272.0,17,41.2,27.5,0.41,Food,66108
+HIST-0095,Meadowbrook Flats,Drought,3,23399,930.6,11,5.8,40.0,0.62,Emergency Kits,4996
+HIST-0096,Northridge Valley,Flood,5,22608,617.1,13,176.3,26.5,0.31,Drinking Water,236012
+HIST-0097,Northridge Valley,Earthquake,1,6701,691.5,5,3.0,18.4,0.76,Emergency Kits,2540
+HIST-0098,Meadowbrook Flats,Flood,4,37618,898.5,29,94.1,26.5,0.53,Medicine,12470
+HIST-0099,Suncrest Plains,Drought,1,7274,489.9,29,13.8,38.1,0.89,Medicine,769
+HIST-0100,Harborview Point,Earthquake,4,22793,1536.6,13,35.7,26.4,0.32,Emergency Kits,11715
+HIST-0101,Riverbend Delta,Cyclone,3,13342,,20,172.0,25.9,0.61,Drinking Water,75575
+HIST-0102,Riverbend Delta,Cyclone,1,8473,1285.1,5,123.6,21.8,0.75,Emergency Kits,3096
+HIST-0103,Riverbend Delta,Flood,3,25208,1181.8,9,180.5,28.3,0.51,Emergency Kits,11329
+HIST-0104,Riverbend Delta,Cyclone,4,14076,1212.6,16,182.9,27.3,0.34,Medicine,4946
+HIST-0105,Northridge Valley,Flood,5,18840,676.1,6,242.6,21.9,0.29,Drinking Water,182508
+HIST-0106,Ironstone Ridge,Earthquake,3,20399,269.0,6,18.3,24.4,0.61,Drinking Water,123132
+HIST-0107,Highland Crest,Earthquake,1,2147,291.4,26,19.3,33.7,0.74,Emergency Kits,322
+HIST-0108,Coastal Bay,Heatwave,3,33814,1643.6,13,6.2,39.4,0.63,Drinking Water,353903
+HIST-0109,Suncrest Plains,Heatwave,3,9702,468.7,20,0.9,40.6,0.6,Emergency Kits,1353
+HIST-0110,Coastal Bay,Flood,5,16122,1413.5,6,207.5,32.7,0.2,Drinking Water,188427
+HIST-0111,Pinewood Hills,Landslide,2,16180,377.7,23,380.0,24.8,0.35,Medicine,3513
+HIST-0112,Highland Crest,Landslide,3,20922,270.3,11,174.0,28.3,0.32,Medicine,7196
+HIST-0113,Pinewood Hills,Drought,1,4783,399.6,24,4.3,34.5,0.95,Medicine,549
+HIST-0114,Harborview Point,Earthquake,2,20691,1487.9,10,68.1,16.7,0.57,Medicine,7114
+HIST-0115,Coastal Bay,Flood,3,18399,1375.9,16,184.2,24.4,0.49,Drinking Water,120416
+HIST-0116,Pinewood Hills,Landslide,1,9668,370.8,6,125.6,28.2,0.73,Emergency Kits,3017
+HIST-0117,Riverbend Delta,Flood,5,35362,1296.2,28,143.7,26.9,0.33,Food,111873
+HIST-0118,Eastport Basin,Cyclone,2,8129,2005.9,1,290.2,30.9,0.54,Medicine,2520
+HIST-0119,Harborview Point,Earthquake,3,22497,1850.2,12,29.5,20.5,,Drinking Water,145877
+HIST-0120,Suncrest Plains,Drought,4,17080,521.2,24,13.5,34.6,0.45,Medicine,3717
+HIST-0121,Northridge Valley,Earthquake,1,14787,601.4,4,12.4,20.7,0.86,Emergency Kits,6144
+HIST-0122,Coastal Bay,Flood,5,34016,1574.2,14,217.0,26.4,0.4,Food,146884
+HIST-0123,Coastal Bay,Cyclone,4,28495,1510.5,8,109.9,21.6,0.37,Emergency Kits,19231
+HIST-0124,Suncrest Plains,Drought,4,19830,480.2,20,3.4,39.7,0.32,Emergency Kits,3240
+HIST-0125,Northridge Valley,Flood,4,14717,648.0,22,170.1,20.3,0.48,Emergency Kits,3975
+HIST-0126,Pinewood Hills,Drought,4,6502,441.7,29,2.7,34.5,0.57,Medicine,1101
+HIST-0127,Northridge Valley,Flood,3,25078,712.2,8,211.3,25.6,0.42,Food,78988
+HIST-0128,Highland Crest,Landslide,5,37586,318.1,7,268.8,25.4,0.2,Medicine,20550
+HIST-0129,Ironstone Ridge,Drought,4,9260,266.7,3,17.0,34.0,0.48,Emergency Kits,3720
+HIST-0130,Northridge Valley,Flood,2,9038,564.1,6,245.0,20.1,0.62,Food,22968
+HIST-0131,Highland Crest,Earthquake,4,20124,314.4,29,67.6,10.0,0.36,Emergency Kits,5392
+HIST-0132,Riverbend Delta,Flood,1,4278,1273.4,22,91.2,24.2,0.82,Drinking Water,14448
+HIST-0133,Riverbend Delta,Cyclone,3,35106,1100.1,2,145.2,24.4,0.49,Food,123455
+HIST-0134,Highland Crest,Earthquake,4,10674,299.6,26,63.3,36.3,0.45,Medicine,4060
+HIST-0135,Harborview Point,Earthquake,3,13031,1835.0,6,8.9,29.1,0.58,Medicine,6576
+HIST-0136,Meadowbrook Flats,Heatwave,1,9805,886.5,1,2.6,30.3,0.76,Medicine,2006
+HIST-0137,Ironstone Ridge,Heatwave,3,9039,271.8,19,9.2,43.7,0.6,Food,17487
+HIST-0138,Meadowbrook Flats,Flood,4,33209,972.1,14,380.0,34.0,0.27,Medicine,15090
+HIST-0139,Ironstone Ridge,Earthquake,3,21780,275.9,2,4.9,14.3,0.54,Medicine,9021
+HIST-0140,Highland Crest,Landslide,5,15066,362.0,3,177.6,28.4,0.23,Emergency Kits,13902
+HIST-0141,Meadowbrook Flats,Drought,2,11420,774.4,25,0.4,32.7,0.74,Food,22867
+HIST-0142,Harborview Point,Earthquake,3,34184,1498.2,4,6.3,20.6,0.63,Emergency Kits,23275
+HIST-0143,Riverbend Delta,Flood,2,22276,1438.2,6,150.7,30.3,0.49,Drinking Water,138247
+HIST-0144,Suncrest Plains,Drought,3,19839,414.2,19,37.8,34.1,0.59,Emergency Kits,2736
+HIST-0145,Highland Crest,Landslide,1,7623,325.3,15,149.1,21.6,0.79,Drinking Water,23883
+HIST-0146,Northridge Valley,Drought,5,39539,607.1,5,9.2,34.6,0.5,Drinking Water,574191
+HIST-0147,Eastport Basin,Flood,2,9996,1591.8,23,113.6,20.7,0.61,Food,19639
+HIST-0148,Meadowbrook Flats,Cyclone,2,23082,879.7,9,88.7,23.8,0.6,Medicine,6441
+HIST-0149,Coastal Bay,Cyclone,2,24565,1520.4,18,77.8,26.6,0.76,Drinking Water,101189
+HIST-0150,Harborview Point,Cyclone,3,35163,1557.2,5,90.5,30.5,,Drinking Water,273404
+HIST-0151,Eastport Basin,Earthquake,4,40207,1875.0,5,29.9,32.7,0.33,Drinking Water,402212
+HIST-0152,Ironstone Ridge,Drought,2,6157,304.9,8,17.3,34.2,0.7,Drinking Water,50822
+HIST-0153,Pinewood Hills,Landslide,2,19853,427.5,28,68.0,23.3,0.64,Food,34574
+HIST-0154,Eastport Basin,Heatwave,5,56801,1478.7,3,0.6,42.4,0.32,Food,200421
+HIST-0155,Suncrest Plains,Heatwave,4,33386,420.8,30,3.8,38.6,0.41,Drinking Water,315918
+HIST-0156,Northridge Valley,Flood,1,5549,622.7,21,219.8,23.6,0.66,Medicine,1100
+HIST-0157,Meadowbrook Flats,Heatwave,3,10365,897.0,14,3.3,39.6,0.79,Emergency Kits,1549
+HIST-0158,Highland Crest,Earthquake,5,9198,315.6,19,29.0,23.5,0.2,Emergency Kits,4087
+HIST-0159,Meadowbrook Flats,Cyclone,3,21916,895.4,29,147.6,22.2,0.49,Emergency Kits,5765
+HIST-0160,Eastport Basin,Cyclone,5,11899,1799.4,13,170.0,25.8,0.2,Emergency Kits,7475
+HIST-0161,Riverbend Delta,Flood,4,16767,1067.6,13,125.5,27.1,0.27,Food,58871
+HIST-0162,Northridge Valley,Earthquake,4,12127,611.9,26,0.8,23.4,0.36,Emergency Kits,3574
+HIST-0163,Pinewood Hills,Drought,2,6994,444.4,6,0.4,42.3,0.82,Food,19451
+HIST-0164,Suncrest Plains,Heatwave,4,24257,486.4,10,3.3,34.9,0.48,Medicine,9210
+HIST-0165,Northridge Valley,Earthquake,4,13977,600.7,23,34.7,27.7,0.35,Food,38920
+HIST-0166,Harborview Point,Earthquake,2,23454,1568.3,4,13.2,27.5,0.76,Drinking Water,165918
+HIST-0167,Northridge Valley,Earthquake,4,26920,588.7,19,7.4,17.3,0.48,Food,74212
+HIST-0168,Harborview Point,Earthquake,4,32062,1659.5,29,77.8,,0.28,Drinking Water,203950
+HIST-0169,Pinewood Hills,Landslide,1,8422,,16,177.7,31.2,0.52,Emergency Kits,1878
+HIST-0170,Eastport Basin,Cyclone,1,11850,1776.2,17,109.1,25.9,0.73,Medicine,1877
+HIST-0171,Eastport Basin,Flood,4,27453,1833.4,5,215.3,26.7,0.43,Food,91858
+HIST-0172,Harborview Point,Cyclone,2,12039,1589.0,23,216.3,25.4,0.44,Emergency Kits,3285
+HIST-0173,Highland Crest,Landslide,4,13459,331.3,8,135.9,29.6,0.34,Emergency Kits,6965
+HIST-0174,Pinewood Hills,Earthquake,3,19042,401.5,21,9.0,24.1,0.6,Medicine,4361
+HIST-0175,Ironstone Ridge,Heatwave,4,20037,266.5,30,1.9,39.9,0.5,Drinking Water,191520
+HIST-0176,Coastal Bay,Cyclone,1,18049,1526.6,16,175.1,32.4,0.8,Medicine,3150
+HIST-0177,Northridge Valley,Landslide,5,27468,631.7,27,168.6,21.5,0.2,Food,76028
+HIST-0178,Suncrest Plains,Drought,3,9827,518.4,4,3.5,35.4,0.49,Drinking Water,110040
+HIST-0179,Riverbend Delta,Landslide,4,34848,1341.6,26,125.1,25.4,0.3,Drinking Water,180524
+HIST-0180,Northridge Valley,Earthquake,4,34764,673.1,19,20.3,17.6,0.42,Emergency Kits,13074
+HIST-0181,Meadowbrook Flats,Heatwave,5,30174,908.4,3,0.9,30.1,0.37,Emergency Kits,14272
+HIST-0182,Suncrest Plains,Flood,1,11363,414.7,16,125.0,24.1,0.69,Drinking Water,51112
+HIST-0183,Ironstone Ridge,Drought,3,24625,303.5,3,3.1,34.9,0.55,Food,75922
+HIST-0184,Suncrest Plains,Landslide,2,15970,404.5,17,67.3,22.7,0.54,Food,37766
+HIST-0185,Meadowbrook Flats,Heatwave,3,28533,885.0,10,0.8,35.6,0.61,Emergency Kits,5563
+HIST-0186,Highland Crest,Earthquake,2,5704,291.8,4,28.0,21.6,0.69,Food,13195
+HIST-0187,Riverbend Delta,Flood,4,21734,1316.4,23,196.7,28.6,0.39,Food,63630
+HIST-0188,Coastal Bay,Cyclone,3,7003,1503.5,23,121.0,28.1,0.58,Drinking Water,42582
+HIST-0189,Ironstone Ridge,Landslide,2,16130,273.0,9,353.1,23.7,0.43,Emergency Kits,6734
+HIST-0190,Meadowbrook Flats,Earthquake,1,9158,952.7,16,38.9,24.9,0.73,Drinking Water,32890
+HIST-0191,Suncrest Plains,Earthquake,3,27688,495.1,27,5.1,27.1,0.35,Medicine,7662
+HIST-0192,Highland Crest,Landslide,2,8206,300.2,13,199.7,30.7,0.44,Drinking Water,42578
+HIST-0193,Suncrest Plains,Drought,4,19378,435.9,4,13.1,36.9,0.52,Emergency Kits,6201
+HIST-0194,Meadowbrook Flats,Flood,2,8918,895.5,9,118.2,24.0,0.58,Emergency Kits,2740
+HIST-0195,Eastport Basin,Flood,3,26598,1794.8,14,162.4,25.7,0.49,Medicine,7223
+HIST-0196,Meadowbrook Flats,Flood,1,6676,780.5,28,131.8,22.7,0.78,Drinking Water,24333
+HIST-0197,Riverbend Delta,Cyclone,5,51654,1230.5,24,165.3,27.3,0.34,Medicine,18628
+HIST-0198,Northridge Valley,Earthquake,4,15470,580.1,15,70.5,14.6,0.33,Food,53059
+HIST-0199,Pinewood Hills,Drought,4,29947,383.8,23,3.5,36.9,0.58,Drinking Water,306339
+HIST-0200,Ironstone Ridge,Heatwave,5,14760,279.7,28,4.1,39.3,0.35,Drinking Water,164340
+HIST-0201,Highland Crest,Earthquake,3,16665,320.5,15,24.8,21.9,0.54,Emergency Kits,5523
+HIST-0202,Northridge Valley,Landslide,2,19218,682.5,10,126.8,28.2,0.51,Drinking Water,91127
+HIST-0203,Highland Crest,Landslide,1,8026,308.4,3,83.2,27.4,0.74,Medicine,1895
+HIST-0204,Northridge Valley,Landslide,3,8634,573.2,22,205.1,29.2,0.44,Emergency Kits,2567
+HIST-0205,Harborview Point,Flood,5,26202,1537.7,21,182.6,27.9,0.28,Drinking Water,265713
+HIST-0206,Pinewood Hills,Landslide,4,15083,417.7,14,130.5,26.6,0.33,Food,44512
+HIST-0207,Ironstone Ridge,Heatwave,2,4091,253.0,17,3.4,33.6,0.72,Drinking Water,27271
+HIST-0208,Highland Crest,Landslide,3,21231,312.3,9,247.5,24.6,0.39,Medicine,8536
+HIST-0209,Meadowbrook Flats,Flood,5,26408,993.8,14,,26.1,0.22,Medicine,9991
+HIST-0210,Suncrest Plains,Heatwave,4,30535,446.9,2,21.8,40.9,0.66,Food,88152
+HIST-0211,Eastport Basin,Flood,3,32900,1685.5,21,162.0,22.7,0.49,Food,97273
+HIST-0212,Northridge Valley,Flood,2,9288,589.2,3,105.8,31.4,0.59,Medicine,2906
+HIST-0213,Riverbend Delta,Flood,3,15982,1272.9,17,247.9,16.5,0.4,Drinking Water,112980
+HIST-0214,Coastal Bay,Cyclone,2,9215,1454.6,25,120.1,21.9,0.7,Drinking Water,44574
+HIST-0215,Riverbend Delta,Cyclone,2,9130,1185.8,13,244.0,31.1,0.59,Drinking Water,57246
+HIST-0216,Coastal Bay,Drought,3,25359,1292.9,10,0.3,39.6,0.6,Food,96791
+HIST-0217,Coastal Bay,Flood,4,11488,1443.8,27,135.3,24.7,0.45,Food,31993
+HIST-0218,Harborview Point,Cyclone,5,17596,1759.1,29,311.1,28.6,0.21,Food,65889
+HIST-0219,Harborview Point,Cyclone,3,22892,1816.0,21,165.1,28.7,0.36,Drinking Water,172124
+HIST-0220,Suncrest Plains,Drought,4,12582,500.2,18,0.9,35.3,0.71,Food,43855
+HIST-0221,Highland Crest,Earthquake,3,20881,259.0,17,43.5,23.0,0.46,Food,60028
+HIST-0222,Highland Crest,Earthquake,4,25825,314.9,12,1.0,25.8,0.51,Emergency Kits,14147
+HIST-0223,Suncrest Plains,Drought,3,17314,589.3,11,2.0,33.5,0.57,Food,57618
+HIST-0224,Meadowbrook Flats,Flood,4,9719,845.3,28,217.4,26.7,,Medicine,3170
+HIST-0225,Harborview Point,Earthquake,3,31187,1568.9,2,39.2,23.8,0.37,Medicine,14416
+HIST-0226,Coastal Bay,Cyclone,3,25487,1427.7,15,128.6,24.6,0.61,Drinking Water,165703
+HIST-0227,Riverbend Delta,Cyclone,3,24787,1076.6,4,143.5,24.2,0.46,Drinking Water,207609
+HIST-0228,Northridge Valley,Cyclone,4,24378,583.0,9,226.0,18.7,0.34,Drinking Water,226625
+HIST-0229,Highland Crest,Landslide,2,9417,295.7,12,305.7,30.8,0.36,Medicine,2560
+HIST-0230,Harborview Point,Drought,1,14549,1520.2,6,,34.5,0.85,Drinking Water,108913
+HIST-0231,Ironstone Ridge,Heatwave,4,18539,266.7,19,12.6,41.7,0.47,Medicine,5148
+HIST-0232,Suncrest Plains,Heatwave,3,19823,529.0,21,1.3,33.5,0.54,Drinking Water,141013
+HIST-0233,Highland Crest,Landslide,3,8896,299.1,12,211.6,24.6,0.36,Medicine,2800
+HIST-0234,Coastal Bay,Heatwave,4,33650,1505.1,16,0.4,44.6,0.46,Medicine,11415
+HIST-0235,Northridge Valley,Earthquake,3,17475,662.1,16,22.8,20.1,0.58,Drinking Water,92700
+HIST-0236,Suncrest Plains,Heatwave,4,33727,468.5,17,0.1,39.9,0.59,Medicine,9792
+HIST-0237,Harborview Point,Earthquake,4,30782,1769.5,10,12.7,25.2,0.48,Drinking Water,247574
+HIST-0238,Pinewood Hills,Landslide,4,21001,353.9,8,337.2,28.8,0.2,Medicine,9443
+HIST-0239,Highland Crest,Landslide,1,7256,336.8,7,217.8,27.5,0.61,Food,13419
+HIST-0240,Harborview Point,Cyclone,5,14387,1731.1,29,233.5,25.2,0.3,Emergency Kits,5334
+HIST-0241,Eastport Basin,Cyclone,4,19212,1892.8,2,175.7,17.7,0.42,Drinking Water,176832
+HIST-0242,Northridge Valley,Earthquake,5,37679,637.8,11,61.7,30.2,0.21,Emergency Kits,24937
+HIST-0243,Meadowbrook Flats,Heatwave,2,8978,914.5,18,7.7,39.0,0.76,Drinking Water,63172
+HIST-0244,Riverbend Delta,Flood,4,14931,1336.0,25,205.2,30.7,0.38,Emergency Kits,4770
+HIST-0245,Ironstone Ridge,Earthquake,4,31921,285.3,8,3.3,30.8,0.45,Emergency Kits,16078
+HIST-0246,Suncrest Plains,Drought,4,17302,498.0,17,8.6,31.2,0.5,Food,62513
+HIST-0247,Meadowbrook Flats,Heatwave,4,21736,842.7,15,1.8,39.2,0.58,Drinking Water,235110
+HIST-0248,Pinewood Hills,Drought,4,29855,416.9,3,1.4,40.1,0.62,Medicine,9227
+HIST-0249,Northridge Valley,Landslide,5,21190,620.3,8,295.4,25.6,0.2,Emergency Kits,15029
+HIST-0250,Pinewood Hills,Earthquake,4,25719,457.5,16,74.8,25.6,0.54,Emergency Kits,9785
+HIST-0251,Highland Crest,Landslide,5,13550,309.5,16,218.2,25.7,0.2,Emergency Kits,5951
+HIST-0252,Pinewood Hills,Earthquake,4,27876,413.9,5,17.7,20.4,0.47,Drinking Water,243096
+HIST-0253,Suncrest Plains,Drought,2,13004,551.4,3,0.7,36.7,0.83,Medicine,2729
+HIST-0254,Harborview Point,Earthquake,2,9997,1418.1,30,60.1,17.0,0.53,Food,19341
+HIST-0255,Eastport Basin,Drought,4,39462,1841.2,14,6.7,38.3,0.44,Medicine,10912
+HIST-0256,Suncrest Plains,Heatwave,4,30495,377.8,9,2.1,39.0,0.57,Food,82712
+HIST-0257,Pinewood Hills,Earthquake,3,10322,415.3,15,7.1,31.1,0.41,Food,27492
+HIST-0258,Riverbend Delta,Cyclone,5,26493,1422.7,22,141.9,33.8,0.28,Food,104157
+HIST-0259,Harborview Point,Cyclone,4,51873,1833.8,19,228.5,19.0,0.43,Food,202792
+HIST-0260,Meadowbrook Flats,Flood,1,15189,796.8,13,105.4,27.0,0.85,Food,23803
+HIST-0261,Northridge Valley,Flood,4,7517,585.6,30,152.1,24.2,0.36,Emergency Kits,1479
+HIST-0262,Northridge Valley,Landslide,3,25517,648.6,11,154.4,37.6,0.47,Medicine,8470
+HIST-0263,Highland Crest,Landslide,2,6659,322.4,27,172.5,26.5,0.52,Food,11425
+HIST-0264,Highland Crest,Earthquake,4,30951,297.2,29,39.4,22.6,0.44,Drinking Water,160919
+HIST-0265,Eastport Basin,Flood,3,27473,1695.4,7,312.9,27.7,0.31,Food,88047
+HIST-0266,Northridge Valley,Landslide,3,4722,593.5,6,221.2,30.0,0.27,Food,14656
+HIST-0267,Eastport Basin,Heatwave,2,9343,2088.2,18,4.3,46.7,0.67,Medicine,2412
+HIST-0268,Eastport Basin,Cyclone,3,21080,1900.7,10,258.3,25.8,0.52,Food,75266
+HIST-0269,Eastport Basin,Heatwave,4,15390,1729.6,5,6.3,38.7,0.62,Medicine,8362
+HIST-0270,Harborview Point,Flood,5,10138,1666.7,4,153.3,29.2,0.25,Medicine,8492
+HIST-0271,Highland Crest,Earthquake,2,12608,311.6,28,2.1,18.1,0.52,Medicine,2750
+HIST-0272,Northridge Valley,Flood,4,11099,639.7,23,248.9,31.3,0.34,Drinking Water,92620
+HIST-0273,Coastal Bay,Flood,5,35085,1383.2,21,194.6,23.8,0.22,Food,125458
+HIST-0274,Ironstone Ridge,Drought,2,12079,292.8,26,4.1,38.9,0.7,Drinking Water,79012
+HIST-0275,Riverbend Delta,Flood,3,31458,1294.0,21,331.3,17.1,0.42,Medicine,11495
+HIST-0276,Meadowbrook Flats,Heatwave,2,5187,819.7,28,4.0,37.3,0.69,Food,8314
+HIST-0277,Ironstone Ridge,Heatwave,3,18355,258.6,26,0.8,42.4,0.58,Emergency Kits,1505
+HIST-0278,Riverbend Delta,Cyclone,4,30125,1403.0,10,183.9,25.9,0.4,Food,135684
+HIST-0279,Suncrest Plains,Cyclone,5,9851,519.6,14,181.0,17.6,0.21,Food,42205
+HIST-0280,Eastport Basin,Cyclone,5,43191,1816.0,15,160.2,19.8,0.39,Emergency Kits,23637
+HIST-0281,Meadowbrook Flats,Heatwave,2,17252,867.9,8,9.7,40.2,0.68,Emergency Kits,3192
+HIST-0282,Pinewood Hills,Drought,5,9733,403.6,1,7.1,33.3,0.42,Emergency Kits,5524
+HIST-0283,Suncrest Plains,Drought,3,10307,487.7,10,7.8,32.1,0.54,Drinking Water,118886
+HIST-0284,Coastal Bay,Cyclone,5,49923,1712.8,3,184.5,18.2,0.35,Emergency Kits,53302
+HIST-0285,Riverbend Delta,Flood,4,37533,1251.8,17,150.4,30.9,0.44,Drinking Water,281309
+HIST-0286,Highland Crest,Earthquake,1,3101,305.8,19,13.4,16.5,0.69,Drinking Water,11050
+HIST-0287,Riverbend Delta,Cyclone,3,26045,1348.3,1,173.4,23.0,0.5,Emergency Kits,24442
+HIST-0288,Eastport Basin,Flood,4,20957,1765.6,20,218.8,32.5,0.43,Food,63147
+HIST-0289,Riverbend Delta,Cyclone,4,43859,1196.2,8,145.2,31.4,,Emergency Kits,35820
+HIST-0290,Suncrest Plains,Flood,3,11715,507.1,14,119.2,27.4,0.43,Emergency Kits,4091
+HIST-0291,Northridge Valley,Flood,1,10254,557.6,25,101.5,27.5,0.74,Food,14814
+HIST-0292,Eastport Basin,Cyclone,5,18014,1961.1,3,163.6,23.2,0.42,Medicine,9298
+HIST-0293,Riverbend Delta,Cyclone,4,45436,1139.2,11,239.3,26.2,0.35,Food,186805
+HIST-0294,Meadowbrook Flats,Flood,2,5124,954.6,29,203.2,29.6,0.55,Medicine,1144
+HIST-0295,Riverbend Delta,Cyclone,4,22290,1308.2,18,198.4,26.3,0.41,Food,72364
+HIST-0296,Meadowbrook Flats,Landslide,3,5254,826.6,7,107.6,31.0,0.5,Food,18046
+HIST-0297,Pinewood Hills,Flood,3,4613,418.4,3,189.6,26.0,0.62,Drinking Water,35351
+HIST-0298,Meadowbrook Flats,Heatwave,2,17516,827.7,6,1.1,38.4,0.64,Drinking Water,146232
+HIST-0299,Coastal Bay,Flood,2,13828,1403.6,20,99.9,22.6,0.59,Emergency Kits,3289
+HIST-0300,Riverbend Delta,Earthquake,5,30531,1065.3,16,26.6,26.1,0.23,Medicine,11181
+HIST-0301,Harborview Point,Cyclone,1,4863,1520.5,9,107.4,20.5,0.72,Food,10490
+HIST-0302,Highland Crest,Earthquake,5,25640,304.9,21,15.3,30.4,0.29,Medicine,10628
+HIST-0303,Ironstone Ridge,Drought,1,5226,297.5,5,13.7,34.8,0.89,Food,9925
+HIST-0304,Northridge Valley,Earthquake,4,23927,730.8,8,65.6,14.9,0.25,Drinking Water,194556
+HIST-0305,Northridge Valley,Flood,2,22683,555.6,11,77.8,32.8,0.61,Food,55558
+HIST-0306,Harborview Point,Earthquake,4,20944,1770.0,6,53.6,25.4,0.41,Medicine,12961
+HIST-0307,Meadowbrook Flats,Drought,4,35442,,3,2.6,29.7,0.59,Emergency Kits,13013
+HIST-0308,Pinewood Hills,Landslide,3,12441,398.9,17,108.9,33.3,0.43,Emergency Kits,3938
+HIST-0309,Northridge Valley,Landslide,4,30695,673.6,27,171.6,18.4,0.23,Emergency Kits,9262
+HIST-0310,Riverbend Delta,Flood,3,20859,1316.2,6,268.8,30.7,0.34,Medicine,11339
+HIST-0311,Pinewood Hills,Landslide,4,9228,393.8,1,149.6,28.4,0.32,Emergency Kits,7646
+HIST-0312,Pinewood Hills,Flood,3,26390,442.0,5,200.2,29.5,0.42,Emergency Kits,13659
+HIST-0313,Ironstone Ridge,Earthquake,2,5377,298.9,8,19.7,30.2,0.69,Emergency Kits,1887
+HIST-0314,Coastal Bay,Flood,1,17798,1513.6,15,132.5,25.4,0.76,Emergency Kits,3813
+HIST-0315,Meadowbrook Flats,Flood,2,14642,852.8,15,91.4,25.0,0.73,Drinking Water,90015
+HIST-0316,Riverbend Delta,Cyclone,4,22855,1257.6,11,134.1,28.3,0.48,Medicine,7912
+HIST-0317,Northridge Valley,Landslide,2,5019,594.0,30,157.2,17.0,0.55,Drinking Water,16447
+HIST-0318,Coastal Bay,Cyclone,5,26058,1515.9,21,185.1,20.3,0.24,Emergency Kits,12045
+HIST-0319,Coastal Bay,Flood,4,46892,1447.1,1,204.2,23.7,0.37,Food,187513
+HIST-0320,Meadowbrook Flats,Drought,4,16727,795.3,24,15.7,31.0,0.55,Emergency Kits,2557
+HIST-0321,Highland Crest,Earthquake,4,30113,319.9,9,11.2,15.7,0.33,Medicine,14875
+HIST-0322,Northridge Valley,Flood,4,12350,618.0,29,97.7,25.0,0.37,Emergency Kits,2851
+HIST-0323,Highland Crest,Earthquake,3,16770,310.2,19,51.9,37.0,0.53,Medicine,5092
+HIST-0324,Eastport Basin,Cyclone,4,53850,2024.3,14,189.3,28.7,0.34,Emergency Kits,29242
+HIST-0325,Suncrest Plains,Landslide,1,7037,492.5,30,213.8,24.7,0.68,Drinking Water,18953
+HIST-0326,Ironstone Ridge,Drought,2,14765,290.9,19,6.6,35.9,0.67,Food,32471
+HIST-0327,Meadowbrook Flats,Landslide,2,10840,773.9,13,334.3,18.5,0.51,Drinking Water,56561
+HIST-0328,Riverbend Delta,Flood,2,23400,1110.1,17,59.0,31.3,0.7,Emergency Kits,5175
+HIST-0329,Harborview Point,Cyclone,4,45852,1792.7,17,200.0,25.5,0.29,Emergency Kits,19916
+HIST-0330,Riverbend Delta,Flood,4,17193,1339.5,5,168.4,25.5,0.49,Food,68229
+HIST-0331,Harborview Point,Earthquake,3,34084,1709.1,14,7.6,16.3,0.49,Emergency Kits,15281
+HIST-0332,Suncrest Plains,Heatwave,5,22139,507.5,8,4.1,41.2,0.36,Food,76069
+HIST-0333,Suncrest Plains,Drought,2,7486,505.1,12,3.9,34.6,0.85,Drinking Water,56059
+HIST-0334,Eastport Basin,Flood,3,42527,1956.5,8,228.2,27.2,0.49,Drinking Water,348402
+HIST-0335,Riverbend Delta,Cyclone,2,6952,1344.1,16,186.3,21.5,0.68,Medicine,1275
+HIST-0336,Riverbend Delta,Cyclone,2,5144,1297.7,20,198.1,21.2,0.59,Food,13276
+HIST-0337,Eastport Basin,Heatwave,2,13909,1943.9,23,1.1,40.3,0.73,Drinking Water,101914
+HIST-0338,Riverbend Delta,Cyclone,5,40115,1107.3,8,380.0,26.2,0.2,Drinking Water,502505
+HIST-0339,Harborview Point,Earthquake,3,34483,,12,82.2,21.9,0.66,Drinking Water,212121
+HIST-0340,Ironstone Ridge,Heatwave,2,4653,328.2,12,8.5,39.4,0.79,Emergency Kits,582
+HIST-0341,Pinewood Hills,Landslide,4,17510,384.9,18,155.7,27.1,0.2,Food,56675
+HIST-0342,Ironstone Ridge,Earthquake,2,8573,282.2,25,9.2,23.6,0.78,Drinking Water,33155
+HIST-0343,Harborview Point,Heatwave,4,43272,1807.2,18,4.0,38.7,0.43,Drinking Water,509287
+HIST-0344,Meadowbrook Flats,Drought,5,17830,985.9,4,17.3,34.0,0.29,Emergency Kits,8949
+HIST-0345,Ironstone Ridge,Cyclone,2,15089,280.6,24,198.2,28.0,0.58,Drinking Water,80111
+HIST-0346,Northridge Valley,Flood,5,18513,598.7,26,190.1,26.5,0.2,Food,54125
+HIST-0347,Eastport Basin,Cyclone,5,19246,1538.6,15,377.4,29.1,0.2,Drinking Water,203349
+HIST-0348,Riverbend Delta,Flood,4,43701,1135.8,13,122.2,37.5,0.53,Medicine,17693
+HIST-0349,Harborview Point,Drought,1,18711,1545.8,13,2.7,31.0,0.76,Food,38758
+HIST-0350,Ironstone Ridge,Heatwave,2,8466,269.9,25,2.6,38.8,0.72,Food,13108
+HIST-0351,Pinewood Hills,Earthquake,1,4715,381.8,16,33.1,25.5,0.74,Food,8270
+HIST-0352,Riverbend Delta,Cyclone,2,17819,1262.7,22,165.2,23.4,0.67,Drinking Water,106425
+HIST-0353,Pinewood Hills,Drought,3,5032,460.7,12,5.7,29.0,0.57,Medicine,832
+HIST-0354,Pinewood Hills,Earthquake,3,15191,439.5,3,60.6,20.5,0.48,Drinking Water,108992
+HIST-0355,Harborview Point,Earthquake,4,50159,1623.8,12,31.8,21.6,0.46,Medicine,21345
+HIST-0356,Ironstone Ridge,Heatwave,4,10996,284.8,5,3.3,37.9,0.42,Drinking Water,144260
+HIST-0357,Harborview Point,Earthquake,5,26693,1710.7,1,2.0,13.8,0.25,Drinking Water,320030
+HIST-0358,Harborview Point,Flood,3,6647,1885.1,5,137.0,24.9,0.58,Food,18947
+HIST-0359,Riverbend Delta,Cyclone,5,47988,1323.2,13,181.5,25.6,0.3,Drinking Water,495824
+HIST-0360,Ironstone Ridge,Heatwave,3,6978,283.9,13,4.8,37.6,0.61,Food,16116
+HIST-0361,Coastal Bay,Drought,3,33837,1444.4,1,,34.8,0.61,Drinking Water,386665
+HIST-0362,Eastport Basin,Flood,4,28289,1656.2,26,380.0,23.2,0.35,Emergency Kits,8834
+HIST-0363,Meadowbrook Flats,Heatwave,5,29400,773.8,8,0.2,44.8,0.42,Medicine,13484
+HIST-0364,Riverbend Delta,Cyclone,1,4207,1298.6,25,63.2,26.9,0.67,Food,6502
+HIST-0365,Harborview Point,Earthquake,3,40424,1744.3,23,74.9,18.0,0.52,Medicine,14157
+HIST-0366,Coastal Bay,Cyclone,2,22497,1422.0,28,83.8,24.8,0.6,Drinking Water,99410
+HIST-0367,Pinewood Hills,Drought,3,8870,420.6,19,0.7,35.2,0.56,Food,23662
+HIST-0368,Highland Crest,Landslide,3,9319,252.0,7,208.9,20.8,0.52,Food,24835
+HIST-0369,Suncrest Plains,Drought,3,10145,480.9,21,9.7,,0.55,Food,25043
+HIST-0370,Riverbend Delta,Earthquake,2,17210,1109.0,2,18.2,20.4,0.65,Drinking Water,101687
+HIST-0371,Northridge Valley,Flood,3,18510,620.6,25,222.1,20.5,0.42,Drinking Water,99413
+HIST-0372,Eastport Basin,Heatwave,5,45904,1850.4,19,13.3,39.4,0.5,Drinking Water,644901
+HIST-0373,Riverbend Delta,Cyclone,3,15628,1362.7,16,269.1,26.3,0.43,Drinking Water,97289
+HIST-0374,Meadowbrook Flats,Flood,2,9477,938.8,3,105.1,23.9,0.61,Medicine,3410
+HIST-0375,Highland Crest,Earthquake,5,19087,290.1,15,7.5,18.3,0.21,Emergency Kits,9949
+HIST-0376,Pinewood Hills,Landslide,5,12594,420.3,13,254.3,27.9,0.2,Medicine,5209
+HIST-0377,Eastport Basin,Flood,3,20545,1884.1,9,116.5,22.2,0.53,Medicine,7734
+HIST-0378,Northridge Valley,Landslide,1,12426,587.8,14,145.1,27.6,0.81,Food,22904
+HIST-0379,Suncrest Plains,Heatwave,4,22144,535.7,10,0.7,41.3,0.64,Emergency Kits,5291
+HIST-0380,Eastport Basin,Flood,4,43894,1820.8,11,,20.0,0.31,Emergency Kits,21034
+HIST-0381,Meadowbrook Flats,Heatwave,5,23413,784.8,19,20.3,41.0,0.34,Food,70985
+HIST-0382,Pinewood Hills,Drought,3,16119,413.0,11,2.9,29.5,0.56,Food,48982
+HIST-0383,Pinewood Hills,Earthquake,1,6831,439.2,13,31.9,27.1,0.76,Drinking Water,28525
+HIST-0384,Eastport Basin,Flood,1,20967,1974.8,21,93.3,28.2,0.73,Drinking Water,93471
+HIST-0385,Northridge Valley,Earthquake,1,7715,612.0,20,6.0,10.0,0.72,Drinking Water,26011
+HIST-0386,Northridge Valley,Earthquake,5,31368,601.6,6,22.4,14.6,0.27,Medicine,21354
+HIST-0387,Pinewood Hills,Landslide,1,8153,428.1,13,166.9,28.3,0.63,Medicine,1563
+HIST-0388,Coastal Bay,Flood,1,6825,1571.8,26,230.0,26.6,0.72,Food,11656
+HIST-0389,Suncrest Plains,Drought,4,16119,534.2,8,6.4,32.2,0.47,Food,66786
+HIST-0390,Northridge Valley,Flood,2,3835,670.1,15,133.5,30.8,0.59,Food,8498
+HIST-0391,Eastport Basin,Cyclone,1,17606,,22,148.8,38.0,0.76,Food,32056
+HIST-0392,Ironstone Ridge,Earthquake,3,19727,272.4,14,15.7,26.1,0.47,Emergency Kits,6930
+HIST-0393,Northridge Valley,Landslide,4,8036,642.6,17,118.1,20.8,0.33,Drinking Water,52789
+HIST-0394,Suncrest Plains,Heatwave,3,14575,531.6,17,10.1,37.0,,Emergency Kits,2045
+HIST-0395,Harborview Point,Cyclone,5,24862,,30,133.0,26.4,0.34,Food,93631
+HIST-0396,Ironstone Ridge,Earthquake,5,25566,293.1,8,7.9,19.4,0.33,Food,90970
+HIST-0397,Northridge Valley,Earthquake,4,20575,646.8,6,64.1,24.0,0.45,Emergency Kits,15824
+HIST-0398,Meadowbrook Flats,Heatwave,3,27215,860.7,24,0.0,43.3,0.71,Emergency Kits,3186
+HIST-0399,Coastal Bay,Flood,4,30758,1867.3,21,144.4,28.2,0.55,Food,91649
+HIST-0400,Riverbend Delta,Cyclone,5,11770,1379.6,1,242.7,27.4,0.23,Emergency Kits,15647
+HIST-0401,Harborview Point,Cyclone,3,14848,1511.6,11,179.0,27.4,0.54,Emergency Kits,6873
+HIST-0402,Ironstone Ridge,Drought,1,12202,234.6,26,4.9,28.4,0.92,Emergency Kits,964
+HIST-0403,Meadowbrook Flats,Heatwave,5,38135,807.3,12,1.7,37.8,0.35,Drinking Water,557089
+HIST-0404,Harborview Point,Cyclone,2,20819,1702.1,13,173.1,29.7,0.6,Medicine,4822
+HIST-0405,Riverbend Delta,Flood,4,42746,1194.0,16,327.1,23.6,0.28,Food,150668
+HIST-0406,Riverbend Delta,Cyclone,3,11469,1247.4,11,148.7,33.5,0.51,Food,34874
+HIST-0407,Meadowbrook Flats,Flood,5,23018,870.0,23,380.0,16.5,0.2,Food,84646
+HIST-0408,Ironstone Ridge,Earthquake,1,2133,273.8,9,13.5,37.0,0.7,Drinking Water,10600
+HIST-0409,Suncrest Plains,Drought,2,3927,531.0,25,1.1,28.3,0.87,Emergency Kits,323
+HIST-0410,Harborview Point,Earthquake,2,13082,1670.0,9,23.4,12.8,0.71,Drinking Water,70224
+HIST-0411,Eastport Basin,Flood,1,19712,1491.6,19,164.5,21.7,0.74,Medicine,3137
+HIST-0412,Highland Crest,Flood,3,13319,298.9,7,188.1,24.9,0.45,Emergency Kits,5210
+HIST-0413,Harborview Point,Cyclone,2,22356,1747.2,29,113.2,33.9,0.72,Drinking Water,92387
+HIST-0414,Eastport Basin,Flood,4,19622,2103.2,19,215.1,29.5,0.34,Drinking Water,175683
+HIST-0415,Harborview Point,Heatwave,1,8377,1819.1,30,4.9,35.7,0.86,Drinking Water,42118
+HIST-0416,Pinewood Hills,Earthquake,3,7335,394.7,24,70.7,31.0,0.45,Drinking Water,42222
+HIST-0417,Harborview Point,Earthquake,1,8907,1748.5,26,19.6,30.8,0.77,Drinking Water,34745
+HIST-0418,Ironstone Ridge,Heatwave,3,19862,259.7,26,1.1,39.7,0.53,Food,35994
+HIST-0419,Harborview Point,Cyclone,1,15602,1699.9,4,190.9,29.9,0.62,Drinking Water,78590
+HIST-0420,Suncrest Plains,Cyclone,2,16565,494.0,7,175.4,32.4,0.62,Food,39886
+HIST-0421,Harborview Point,Drought,1,16289,1975.9,30,5.1,32.8,0.86,Food,28867
+HIST-0422,Ironstone Ridge,Earthquake,3,16627,286.8,3,17.0,19.5,0.55,Emergency Kits,10230
+HIST-0423,Ironstone Ridge,Drought,1,9775,280.7,29,13.5,36.5,0.86,Emergency Kits,636
+HIST-0424,Eastport Basin,Heatwave,5,23099,2066.6,30,2.5,38.2,0.53,Medicine,7553
+HIST-0425,Riverbend Delta,Flood,3,25315,1192.5,20,180.3,20.3,0.58,Emergency Kits,6083
+HIST-0426,Meadowbrook Flats,Flood,5,20071,799.8,22,243.1,25.8,0.33,Drinking Water,165278
+HIST-0427,Pinewood Hills,Earthquake,5,28277,400.5,16,7.4,23.2,0.32,Food,112327
+HIST-0428,Pinewood Hills,Landslide,4,6874,457.0,2,,20.2,0.29,Medicine,3196
+HIST-0429,Eastport Basin,Cyclone,5,60492,1974.0,23,119.9,28.9,0.33,Drinking Water,433272
+HIST-0430,Meadowbrook Flats,Heatwave,1,10904,822.8,9,7.3,44.5,0.96,Medicine,2641
+HIST-0431,Northridge Valley,Earthquake,3,26739,604.8,21,10.9,22.7,0.57,Food,65611
+HIST-0432,Coastal Bay,Cyclone,1,18499,1373.6,29,122.1,27.8,0.79,Food,32593
+HIST-0433,Meadowbrook Flats,Heatwave,2,19172,923.0,13,1.6,39.6,0.83,Drinking Water,150725
+HIST-0434,Harborview Point,Drought,3,18660,1589.5,26,0.4,35.9,0.61,Drinking Water,171523
+HIST-0435,Riverbend Delta,Landslide,3,11890,1427.5,13,167.2,28.8,0.41,Medicine,3656
+HIST-0436,Ironstone Ridge,Heatwave,3,21609,277.1,2,4.4,37.2,0.59,Medicine,7939
+HIST-0437,Pinewood Hills,Cyclone,4,24922,373.7,11,186.7,34.2,0.41,Food,85556
+HIST-0438,Suncrest Plains,Drought,3,19220,428.6,28,4.0,36.2,0.54,Food,37116
+HIST-0439,Harborview Point,Earthquake,3,41498,1569.0,28,22.4,19.4,0.52,Emergency Kits,9536
+HIST-0440,Pinewood Hills,Landslide,3,9272,424.0,2,173.8,22.9,0.42,Medicine,3210
+HIST-0441,Eastport Basin,Flood,2,23624,1718.9,20,212.2,29.8,0.72,Emergency Kits,5055
+HIST-0442,Meadowbrook Flats,Heatwave,4,23238,880.5,23,2.1,40.3,0.57,Drinking Water,225815
+HIST-0443,Eastport Basin,Earthquake,4,28580,1729.5,13,11.2,15.7,0.41,Food,95849
+HIST-0444,Eastport Basin,Flood,3,32057,1802.4,12,216.0,31.0,0.48,Emergency Kits,13992
+HIST-0445,Ironstone Ridge,Landslide,2,14098,287.7,30,125.8,28.8,0.59,Drinking Water,48811
+HIST-0446,Northridge Valley,Earthquake,4,28964,663.1,21,29.1,10.0,0.35,Emergency Kits,10088
+HIST-0447,Eastport Basin,Flood,3,21482,1666.0,18,145.1,25.3,0.68,Food,47174
+HIST-0448,Coastal Bay,Flood,1,19806,1576.3,21,112.2,26.1,0.76,Medicine,3388
+HIST-0449,Ironstone Ridge,Earthquake,1,5426,236.5,7,28.3,16.1,0.86,Drinking Water,20392
+HIST-0450,Meadowbrook Flats,Heatwave,2,18195,882.5,27,0.3,44.0,0.82,Drinking Water,132144
+HIST-0451,Meadowbrook Flats,Heatwave,1,12635,883.9,20,2.1,38.2,0.89,Emergency Kits,1045
+HIST-0452,Pinewood Hills,Drought,2,12169,411.0,22,4.2,31.8,0.76,Emergency Kits,1242
+HIST-0453,Northridge Valley,Flood,5,11500,648.7,14,97.5,26.1,0.42,Food,39508
+HIST-0454,Coastal Bay,Drought,4,46176,1429.6,30,3.9,37.1,0.52,Drinking Water,491727
+HIST-0455,Northridge Valley,Earthquake,3,22752,591.8,16,24.2,23.9,0.52,Emergency Kits,8023
+HIST-0456,Meadowbrook Flats,Earthquake,4,12838,774.1,12,11.7,20.8,0.47,Food,40574
+HIST-0457,Eastport Basin,Heatwave,4,18995,1628.4,19,18.3,36.8,0.39,Food,46563
+HIST-0458,Suncrest Plains,Drought,4,10244,497.3,2,4.7,30.7,0.51,Drinking Water,133219
+HIST-0459,Coastal Bay,Cyclone,4,33921,1442.0,6,367.1,25.5,0.34,Drinking Water,275684
+HIST-0460,Meadowbrook Flats,Drought,5,16806,,24,7.1,31.7,0.41,Food,59194
+HIST-0461,Riverbend Delta,Cyclone,1,16886,1257.9,15,68.8,24.6,0.87,Drinking Water,70797
+HIST-0462,Suncrest Plains,Heatwave,4,28292,465.4,29,3.4,38.2,0.53,Food,68416
+HIST-0463,Harborview Point,Cyclone,3,13791,1504.5,23,118.8,29.1,0.63,Food,37771
+HIST-0464,Suncrest Plains,Heatwave,5,28914,497.2,10,4.0,41.6,0.34,Medicine,12954
+HIST-0465,Northridge Valley,Flood,1,9291,566.0,8,135.0,26.3,0.77,Food,19038
+HIST-0466,Riverbend Delta,Flood,3,13516,1099.6,18,258.3,32.8,0.52,Food,38156
+HIST-0467,Eastport Basin,Flood,4,21144,1722.7,22,107.0,22.5,0.47,Medicine,6541
+HIST-0468,Eastport Basin,Flood,3,29936,2021.7,12,162.8,31.2,0.46,Drinking Water,253612
+HIST-0469,Suncrest Plains,Heatwave,3,8035,406.7,28,1.3,37.2,0.67,Medicine,1794
+HIST-0470,Harborview Point,Earthquake,4,26392,1503.6,25,30.4,16.2,0.48,Drinking Water,132500
+HIST-0471,Coastal Bay,Flood,4,42318,1613.4,7,223.7,19.3,0.49,Medicine,20815
+HIST-0472,Harborview Point,Cyclone,3,36107,1759.2,13,160.3,23.7,0.55,Medicine,11452
+HIST-0473,Harborview Point,Earthquake,3,28552,1616.0,4,11.4,25.3,0.42,Drinking Water,179413
+HIST-0474,Meadowbrook Flats,Heatwave,2,7590,781.5,10,4.5,39.2,0.76,Drinking Water,61136
+HIST-0475,Harborview Point,Cyclone,4,32813,1547.5,23,159.0,24.7,0.22,Emergency Kits,11930
+HIST-0476,Meadowbrook Flats,Flood,1,9465,927.1,4,125.1,20.3,0.81,Food,17330
+HIST-0477,Ironstone Ridge,Heatwave,2,9962,283.3,10,9.7,43.3,0.8,Medicine,2401
+HIST-0478,Harborview Point,Landslide,1,6602,1794.6,8,130.4,25.4,0.64,Food,13479
+HIST-0479,Suncrest Plains,Drought,1,13055,481.4,22,14.5,26.9,0.9,Medicine,1272
+HIST-0480,Meadowbrook Flats,Flood,5,47534,850.7,9,202.9,26.8,0.32,Drinking Water,478058
+HIST-0481,Riverbend Delta,Flood,1,3867,1310.5,5,77.6,20.5,0.94,Food,7734
+HIST-0482,Highland Crest,Landslide,3,4969,303.7,3,380.0,22.2,0.21,Food,17436
+HIST-0483,Meadowbrook Flats,Flood,1,5438,931.9,30,112.8,25.7,0.75,Emergency Kits,669
+HIST-0484,Meadowbrook Flats,Flood,3,20768,856.1,30,211.0,20.5,0.46,Drinking Water,112517
+HIST-0485,Eastport Basin,Cyclone,4,30527,1858.4,12,133.3,26.6,0.33,Drinking Water,249381
+HIST-0486,Harborview Point,Cyclone,4,33782,1711.9,27,82.3,31.0,0.34,Emergency Kits,10610
+HIST-0487,Northridge Valley,Earthquake,5,37759,700.7,13,23.8,27.6,0.24,Drinking Water,319508
+HIST-0488,Meadowbrook Flats,Heatwave,5,23132,767.0,24,6.0,36.5,0.36,Food,53465
+HIST-0489,Meadowbrook Flats,Flood,5,35000,863.6,30,150.4,25.7,0.45,Medicine,14486
+HIST-0490,Coastal Bay,Landslide,3,6681,1472.9,2,190.5,27.5,0.45,Emergency Kits,4922
+HIST-0491,Riverbend Delta,Cyclone,3,7082,1272.5,2,279.5,26.8,0.35,Drinking Water,54228
+HIST-0492,Highland Crest,Landslide,4,30448,280.5,5,168.2,22.3,0.28,Drinking Water,201353
+HIST-0493,Riverbend Delta,Cyclone,4,39415,1293.3,27,140.0,30.2,0.46,Drinking Water,297337
+HIST-0494,Pinewood Hills,Drought,4,11201,422.7,13,7.2,36.4,0.49,Emergency Kits,2648
+HIST-0495,Pinewood Hills,Earthquake,3,23262,402.2,1,30.3,23.0,0.58,Food,63642
+HIST-0496,Highland Crest,Drought,2,5580,390.4,18,2.1,31.7,0.73,Medicine,818
+HIST-0497,Northridge Valley,Cyclone,2,16893,644.2,29,76.7,28.7,0.75,Food,33317
+HIST-0498,Riverbend Delta,Cyclone,3,36425,1041.3,4,123.4,31.2,0.5,Drinking Water,308068
+HIST-0499,Suncrest Plains,Heatwave,3,7964,472.7,12,3.9,40.3,0.56,Medicine,2404
+HIST-0500,Harborview Point,Cyclone,3,13240,1772.4,9,197.5,27.9,0.66,Drinking Water,98047
+HIST-0501,Ironstone Ridge,Earthquake,1,12654,283.7,28,10.0,30.6,,Emergency Kits,2082
+HIST-0502,Harborview Point,Earthquake,4,12185,1520.3,15,34.3,23.9,0.48,Food,43320
+HIST-0503,Coastal Bay,Drought,2,25863,1299.3,23,5.2,35.1,0.85,Medicine,4382
+HIST-0504,Harborview Point,Cyclone,3,12870,1702.7,13,308.6,22.0,0.47,Food,44615
+HIST-0505,Riverbend Delta,Flood,4,12720,1252.0,21,177.4,21.5,0.49,Food,40736
+HIST-0506,Coastal Bay,Cyclone,3,25539,1382.1,3,228.7,26.3,,Food,87222
+HIST-0507,Harborview Point,Cyclone,4,21852,1688.5,27,151.2,26.5,0.54,Food,72504
+HIST-0508,Riverbend Delta,Flood,2,16460,1329.0,14,127.6,30.7,0.73,Medicine,3587
+HIST-0509,Pinewood Hills,Earthquake,3,6861,368.9,19,8.7,32.8,0.43,Food,14931
+HIST-0510,Eastport Basin,Heatwave,5,26981,1991.2,22,11.8,38.3,0.45,Drinking Water,320394
+HIST-0511,Highland Crest,Earthquake,4,15278,310.8,3,34.7,31.1,0.37,Emergency Kits,13364
+HIST-0512,Coastal Bay,Flood,4,26751,1449.4,30,253.2,25.8,0.34,Food,82319
+HIST-0513,Suncrest Plains,Drought,2,20265,579.7,19,2.4,30.9,0.81,Food,41186
+HIST-0514,Harborview Point,Cyclone,5,17487,1713.8,21,136.0,26.3,0.39,Medicine,5904
+HIST-0515,Riverbend Delta,Heatwave,4,22155,1220.2,29,1.8,36.1,0.47,Medicine,6479
+HIST-0516,Suncrest Plains,Drought,3,23383,511.9,18,3.8,34.5,0.56,Food,68176
+HIST-0517,Northridge Valley,Earthquake,3,6392,605.3,14,33.8,25.5,0.44,Emergency Kits,2294
+HIST-0518,Riverbend Delta,Cyclone,4,18365,1187.2,14,298.0,29.8,0.44,Medicine,6087
+HIST-0519,Pinewood Hills,Earthquake,4,22992,403.2,27,42.6,20.7,0.44,Medicine,7928
+HIST-0520,Meadowbrook Flats,Flood,1,4295,818.3,16,78.9,21.4,0.81,Drinking Water,18618
+HIST-0521,Pinewood Hills,Drought,4,11883,359.5,25,2.2,33.5,0.52,Food,40728
+HIST-0522,Meadowbrook Flats,Heatwave,2,8172,813.9,24,3.7,35.0,0.77,Emergency Kits,767
+HIST-0523,Riverbend Delta,Cyclone,2,20953,1235.7,18,170.5,22.7,0.46,Emergency Kits,6433
+HIST-0524,Pinewood Hills,Earthquake,5,12042,370.5,9,76.1,29.4,0.29,Emergency Kits,7764
+HIST-0525,Harborview Point,Cyclone,1,6985,1627.2,4,144.7,24.1,0.65,Emergency Kits,3735
+HIST-0526,Northridge Valley,Flood,5,8963,645.3,2,140.2,27.3,0.37,Food,36855
+HIST-0527,Eastport Basin,Heatwave,4,43961,1879.0,10,14.6,42.3,0.54,Emergency Kits,12135
+HIST-0528,Riverbend Delta,Cyclone,1,15401,1184.0,10,117.0,26.8,0.78,Food,34094
+HIST-0529,Eastport Basin,Heatwave,2,30104,1715.7,23,1.6,44.3,0.83,Emergency Kits,3182
+HIST-0530,Coastal Bay,Flood,4,34492,1492.0,10,214.7,,0.32,Emergency Kits,20915
+HIST-0531,Coastal Bay,Flood,3,31812,1483.7,6,380.0,29.3,0.24,Food,104395
+HIST-0532,Pinewood Hills,Flood,4,32099,351.7,21,352.9,32.9,0.2,Drinking Water,305276
+HIST-0533,Northridge Valley,Flood,3,10326,638.0,21,140.4,29.4,0.65,Medicine,2859
+HIST-0534,Northridge Valley,Earthquake,2,17675,622.2,30,4.4,27.3,0.61,Emergency Kits,3077
+HIST-0535,Northridge Valley,Flood,4,22063,638.8,16,166.6,30.7,0.39,Medicine,7354
+HIST-0536,Pinewood Hills,Landslide,4,29186,422.7,11,164.3,24.4,0.2,Emergency Kits,15336
+HIST-0537,Pinewood Hills,Drought,2,9435,397.5,16,28.0,28.4,0.83,Medicine,1406
+HIST-0538,Eastport Basin,Cyclone,2,19974,1780.8,12,193.4,27.5,0.57,Medicine,4905
+HIST-0539,Ironstone Ridge,Earthquake,3,8394,275.4,29,27.7,26.4,0.53,Drinking Water,36017
+HIST-0540,Harborview Point,Cyclone,4,51725,1450.9,4,181.9,30.9,0.42,Food,214989
+HIST-0541,Eastport Basin,Flood,4,9955,1848.4,21,151.6,20.9,0.26,Medicine,3475
+HIST-0542,Riverbend Delta,Flood,2,7262,,3,67.9,29.7,0.77,Food,18840
+HIST-0543,Riverbend Delta,Flood,4,44474,1091.1,12,174.4,27.9,0.47,Food,168285
+HIST-0544,Harborview Point,Earthquake,4,9369,1692.5,9,114.8,20.7,0.48,Food,34451
+HIST-0545,Meadowbrook Flats,Flood,3,29519,880.4,5,205.6,31.2,0.66,Medicine,13290
+HIST-0546,Suncrest Plains,Drought,3,23545,479.1,24,3.9,33.0,0.62,Emergency Kits,3223
+HIST-0547,Harborview Point,Cyclone,2,26951,1798.7,20,120.8,22.3,0.68,Emergency Kits,8663
+HIST-0548,Riverbend Delta,Cyclone,3,26332,1101.7,7,250.9,24.9,0.38,Medicine,11218
+HIST-0549,Northridge Valley,Landslide,3,21124,648.4,8,220.5,27.6,0.36,Drinking Water,139901
+HIST-0550,Coastal Bay,Cyclone,2,5128,1455.8,30,181.6,37.1,0.58,Drinking Water,25763
+HIST-0551,Highland Crest,Landslide,3,5167,305.7,15,233.7,26.4,0.27,Emergency Kits,1771
+HIST-0552,Coastal Bay,Flood,3,34089,1566.8,19,283.0,26.3,0.5,Medicine,11318
+HIST-0553,Pinewood Hills,Landslide,5,37509,435.6,3,288.7,31.5,0.2,Drinking Water,354679
+HIST-0554,Coastal Bay,Cyclone,2,6316,1284.8,19,252.7,35.0,0.57,Medicine,1786
+HIST-0555,Ironstone Ridge,Drought,2,4059,264.0,14,17.7,39.4,0.81,Emergency Kits,544
+HIST-0556,Meadowbrook Flats,Flood,4,36273,895.6,22,249.2,30.0,0.46,Food,129024
+HIST-0557,Ironstone Ridge,Heatwave,5,15219,311.8,25,2.0,39.4,0.39,Drinking Water,173996
+HIST-0558,Harborview Point,Cyclone,2,18450,1535.8,5,256.9,27.4,,Medicine,6650
+HIST-0559,Pinewood Hills,Landslide,5,28158,424.8,9,185.8,37.9,0.2,Food,105723
+HIST-0560,Coastal Bay,Cyclone,5,11795,1500.4,1,162.3,26.4,0.2,Food,52678
+HIST-0561,Northridge Valley,Flood,1,9917,528.8,29,175.7,31.6,0.6,Food,15760
+HIST-0562,Pinewood Hills,Landslide,4,22774,432.8,22,147.9,25.6,0.33,Drinking Water,124175
+HIST-0563,Meadowbrook Flats,Cyclone,4,21131,772.4,8,178.2,31.6,0.34,Emergency Kits,13885
+HIST-0564,Eastport Basin,Cyclone,3,35076,1790.9,21,268.8,24.8,0.4,Food,98617
+HIST-0565,Northridge Valley,Earthquake,2,8252,616.2,29,0.4,23.1,0.62,Medicine,1817
+HIST-0566,Riverbend Delta,Flood,5,17464,1208.9,5,131.2,33.3,0.33,Drinking Water,200033
+HIST-0567,Pinewood Hills,Landslide,3,25561,312.1,23,112.5,25.7,0.49,Emergency Kits,5358
+HIST-0568,Suncrest Plains,Drought,1,13865,451.6,1,6.9,39.0,0.83,Medicine,2176
+HIST-0569,Pinewood Hills,Earthquake,3,20474,366.2,12,24.7,28.7,0.37,Drinking Water,135185
+HIST-0570,Suncrest Plains,Drought,3,5337,465.1,12,17.2,31.9,0.67,Emergency Kits,1217
+HIST-0571,Northridge Valley,Landslide,4,32078,617.0,27,152.1,25.8,0.27,Food,84666
+HIST-0572,Ironstone Ridge,Earthquake,3,14935,288.7,15,13.6,22.7,0.61,Food,35952
+HIST-0573,Northridge Valley,Flood,4,17768,644.8,28,206.2,29.5,0.29,Food,45993
+HIST-0574,Eastport Basin,Flood,3,12283,1831.6,20,351.3,35.1,0.28,Food,33328
+HIST-0575,Ironstone Ridge,Earthquake,2,8918,244.8,19,40.5,20.2,0.64,Drinking Water,34629
+HIST-0576,Eastport Basin,Flood,2,7789,1964.3,19,222.1,25.1,0.53,Emergency Kits,1861
+HIST-0577,Highland Crest,Earthquake,5,27482,370.7,29,11.1,22.8,0.32,Drinking Water,169270
+HIST-0578,Meadowbrook Flats,Earthquake,1,14155,836.4,6,92.0,29.2,0.68,Food,27673
+HIST-0579,Highland Crest,Earthquake,4,25739,320.2,12,20.0,28.9,0.31,Emergency Kits,13702
+HIST-0580,Meadowbrook Flats,Landslide,3,29779,970.8,28,188.4,26.3,0.47,Emergency Kits,6485
+HIST-0581,Ironstone Ridge,Heatwave,5,12630,260.9,11,1.9,38.6,0.53,Medicine,5980
+HIST-0582,Coastal Bay,Flood,4,47496,1513.9,5,187.0,33.3,0.42,Medicine,28609
+HIST-0583,Ironstone Ridge,Drought,5,9575,234.4,12,16.1,41.5,0.42,Food,40134
+HIST-0584,Riverbend Delta,Cyclone,4,21941,1323.9,17,160.1,20.4,0.42,Drinking Water,166229
+HIST-0585,Highland Crest,Landslide,4,31368,277.1,16,219.5,24.6,0.26,Drinking Water,219299
+HIST-0586,Meadowbrook Flats,Flood,3,31216,879.5,26,119.8,25.7,0.54,Drinking Water,154178
+HIST-0587,Ironstone Ridge,Heatwave,2,12252,261.2,10,9.7,39.8,0.79,Emergency Kits,1891
+HIST-0588,Pinewood Hills,Drought,3,20640,458.7,11,1.0,37.9,0.63,Medicine,4477
+HIST-0589,Northridge Valley,Flood,2,6180,620.5,30,140.2,25.8,0.62,Drinking Water,26063
+HIST-0590,Coastal Bay,Landslide,2,10061,1476.1,3,243.2,31.8,0.42,Medicine,3490
+HIST-0591,Northridge Valley,Landslide,4,19394,670.0,16,196.8,21.6,0.29,Medicine,5686
+HIST-0592,Northridge Valley,Earthquake,4,30299,587.8,28,6.6,30.2,0.42,Food,80828
+HIST-0593,Suncrest Plains,Drought,5,27838,485.2,4,4.7,41.3,0.47,Medicine,9840
+HIST-0594,Pinewood Hills,Heatwave,4,11827,419.2,8,6.6,36.3,0.52,Medicine,4443
+HIST-0595,Coastal Bay,Cyclone,2,21795,1344.4,23,84.8,30.6,0.64,Drinking Water,126073
+HIST-0596,Highland Crest,Earthquake,3,23079,362.0,24,16.5,16.0,0.57,Emergency Kits,6405
+HIST-0597,Coastal Bay,Flood,3,14567,1710.7,21,134.1,30.6,0.44,Emergency Kits,3831
+HIST-0598,Ironstone Ridge,Drought,1,13317,272.3,20,7.3,35.9,0.95,Medicine,1449
+HIST-0599,Pinewood Hills,Earthquake,3,17879,422.4,3,58.9,22.7,0.44,Drinking Water,127444
+HIST-0600,Riverbend Delta,Flood,3,30422,1216.7,24,165.0,23.1,0.66,Food,70197
+HIST-0601,Meadowbrook Flats,Flood,5,26011,949.8,28,223.8,26.6,0.21,Food,85921
+HIST-0602,Eastport Basin,Heatwave,1,12171,1910.9,14,9.8,39.6,0.8,Food,18688
+HIST-0603,Northridge Valley,Cyclone,3,11218,600.6,29,216.9,28.6,0.62,Food,30118
+HIST-0604,Coastal Bay,Flood,2,14486,1314.3,21,145.8,25.4,0.72,Food,26892
+HIST-0605,Suncrest Plains,Heatwave,4,22605,490.9,19,2.7,41.7,0.49,Medicine,6404
+HIST-0606,Riverbend Delta,Cyclone,4,24444,1247.2,13,163.7,22.2,0.5,Emergency Kits,12443
+HIST-0607,Highland Crest,Landslide,1,13247,243.7,10,125.3,30.6,0.59,Medicine,3134
+HIST-0608,Harborview Point,Cyclone,3,7194,1853.1,30,177.9,31.1,0.56,Drinking Water,47536
+HIST-0609,Suncrest Plains,Drought,4,13149,491.3,5,15.4,35.0,0.48,Food,59226
+HIST-0610,Ironstone Ridge,Drought,4,12442,274.5,1,0.0,36.0,0.49,Drinking Water,179019
+HIST-0611,Highland Crest,Landslide,4,6787,311.9,20,,37.4,0.37,Medicine,2416
+HIST-0612,Coastal Bay,Cyclone,4,16376,1376.7,23,95.8,25.5,0.44,Medicine,4480
+HIST-0613,Meadowbrook Flats,Landslide,4,24405,865.2,28,140.7,30.7,0.3,Drinking Water,135795
+HIST-0614,Meadowbrook Flats,Heatwave,4,15143,930.4,24,2.7,43.0,0.62,Emergency Kits,2613
+HIST-0615,Riverbend Delta,Flood,3,27190,1250.7,11,191.4,23.6,0.52,Drinking Water,197375
+HIST-0616,Eastport Basin,Landslide,2,15131,1880.3,25,228.1,31.0,0.53,Emergency Kits,3378
+HIST-0617,Harborview Point,Earthquake,2,14184,1340.4,15,17.1,32.6,0.54,Medicine,3959
+HIST-0618,Highland Crest,Landslide,2,12078,271.4,13,195.0,24.7,0.51,Food,25698
+HIST-0619,Highland Crest,Heatwave,4,22311,283.1,26,6.2,37.2,0.52,Drinking Water,216435
+HIST-0620,Coastal Bay,Cyclone,2,23955,1273.9,20,120.3,29.0,0.74,Emergency Kits,5562
+HIST-0621,Northridge Valley,Landslide,4,16202,693.8,5,156.0,29.0,0.2,Drinking Water,116107
+HIST-0622,Coastal Bay,Flood,4,8480,1529.2,1,160.9,27.7,0.36,Emergency Kits,7330
+HIST-0623,Riverbend Delta,Flood,1,12607,1179.4,29,114.2,22.3,0.86,Medicine,2261
+HIST-0624,Riverbend Delta,Flood,3,20361,1106.6,2,160.8,23.9,0.34,Medicine,7478
+HIST-0625,Riverbend Delta,Flood,4,9594,1248.1,3,267.7,25.9,0.25,Medicine,6012
+HIST-0626,Coastal Bay,Flood,4,30954,1450.3,30,146.1,25.0,0.38,Food,78402
+HIST-0627,Harborview Point,Earthquake,4,31208,1748.7,21,35.9,20.9,0.33,Drinking Water,208503
+HIST-0628,Meadowbrook Flats,Heatwave,4,12915,754.4,1,7.3,36.7,0.44,Emergency Kits,5495
+HIST-0629,Meadowbrook Flats,Heatwave,1,15017,744.0,3,2.8,31.1,0.84,Medicine,2909
+HIST-0630,Riverbend Delta,Flood,1,13338,1149.6,27,164.1,19.6,0.87,Emergency Kits,1709
+HIST-0631,Meadowbrook Flats,Flood,3,10733,993.4,11,93.7,24.8,0.54,Emergency Kits,3516
+HIST-0632,Meadowbrook Flats,Flood,2,6271,852.7,25,85.5,24.4,0.6,Emergency Kits,1070
+HIST-0633,Pinewood Hills,Landslide,3,20067,466.9,10,300.8,26.5,0.29,Drinking Water,119910
+HIST-0634,Meadowbrook Flats,Heatwave,1,12021,882.8,3,21.9,35.8,0.8,Emergency Kits,2430
+HIST-0635,Meadowbrook Flats,Heatwave,4,17431,829.3,23,0.8,32.2,0.6,Food,38088
+HIST-0636,Harborview Point,Landslide,3,25181,1606.3,26,206.4,34.0,0.46,Drinking Water,140653
+HIST-0637,Pinewood Hills,Earthquake,4,24486,458.6,3,20.3,25.8,0.39,Medicine,12863
+HIST-0638,Pinewood Hills,Drought,3,16082,383.8,7,1.3,36.9,0.6,Food,47604
+HIST-0639,Meadowbrook Flats,Cyclone,3,24418,849.1,2,143.6,34.4,0.52,Medicine,10282
+HIST-0640,Ironstone Ridge,Heatwave,3,12412,269.2,26,6.0,36.9,0.62,Medicine,2434
+HIST-0641,Meadowbrook Flats,Heatwave,4,30985,976.9,8,4.1,33.9,0.47,Drinking Water,324195
+HIST-0642,Highland Crest,Landslide,3,6255,292.1,7,135.7,25.0,0.47,Medicine,2116
+HIST-0643,Meadowbrook Flats,Cyclone,3,5904,912.6,27,138.3,23.3,0.59,Food,14086
+HIST-0644,Highland Crest,Earthquake,4,21556,316.1,3,13.5,24.7,0.38,Food,75572
+HIST-0645,Meadowbrook Flats,Drought,4,19819,951.6,16,15.7,33.5,0.41,Medicine,4181
+HIST-0646,Coastal Bay,Flood,4,10024,1481.7,18,152.8,26.1,0.54,Medicine,3062
+HIST-0647,Harborview Point,Earthquake,1,3904,1610.5,16,57.9,22.3,,Emergency Kits,940
+HIST-0648,Pinewood Hills,Landslide,1,4982,464.1,14,161.4,21.1,0.75,Food,8214
+HIST-0649,Riverbend Delta,Cyclone,2,6451,1304.6,3,230.1,31.4,0.56,Emergency Kits,4010
+HIST-0650,Ironstone Ridge,Earthquake,3,13431,275.0,3,2.8,28.4,0.51,Drinking Water,90793
+HIST-0651,Harborview Point,Cyclone,1,10306,1781.2,27,106.4,30.5,0.77,Medicine,1543
+HIST-0652,Pinewood Hills,Landslide,4,18608,362.1,14,292.0,28.5,0.2,Emergency Kits,9224
+HIST-0653,Harborview Point,Cyclone,4,40815,1733.2,4,231.5,19.7,0.3,Food,171667
+HIST-0654,Ironstone Ridge,Earthquake,3,11383,243.7,24,51.2,18.6,0.41,Food,26345
+HIST-0655,Highland Crest,Landslide,3,11607,312.9,28,282.4,23.5,0.3,Emergency Kits,2641
+HIST-0656,Suncrest Plains,Drought,2,15224,504.1,20,9.0,42.4,0.79,Food,39734
+HIST-0657,Harborview Point,Cyclone,5,25672,1743.2,13,197.8,29.1,0.22,Medicine,10919
+HIST-0658,Eastport Basin,Cyclone,2,17073,2032.3,8,264.8,36.6,0.63,Emergency Kits,8707
+HIST-0659,Highland Crest,Earthquake,3,20407,263.7,26,35.4,15.3,0.63,Medicine,5082
+HIST-0660,Northridge Valley,Landslide,3,19075,564.8,1,127.7,24.3,0.47,Emergency Kits,13237
+HIST-0661,Northridge Valley,Earthquake,4,26130,568.2,5,33.7,19.1,0.36,Food,93258
+HIST-0662,Harborview Point,Cyclone,3,8954,1605.9,30,95.7,24.8,0.53,Drinking Water,46681
+HIST-0663,Pinewood Hills,Earthquake,4,32793,413.1,13,57.3,28.2,0.39,Emergency Kits,17967
+HIST-0664,Harborview Point,Earthquake,3,8009,1626.2,11,24.4,21.5,0.44,Medicine,3130
+HIST-0665,Harborview Point,Cyclone,4,20212,1801.8,8,364.8,27.1,0.3,Food,92609
+HIST-0666,Meadowbrook Flats,Flood,2,24664,906.4,3,213.5,37.5,0.55,Food,73176
+HIST-0667,Suncrest Plains,Heatwave,4,22421,480.1,14,0.5,,0.51,Medicine,6186
+HIST-0668,Harborview Point,Earthquake,3,24717,1805.9,11,36.9,19.0,0.54,Medicine,10276
+HIST-0669,Highland Crest,Flood,4,20152,307.8,23,147.0,26.3,0.34,Medicine,5366
+HIST-0670,Riverbend Delta,Heatwave,1,6905,1110.2,7,1.3,40.3,0.94,Emergency Kits,955
+HIST-0671,Northridge Valley,Flood,2,6105,640.8,6,187.3,22.4,0.68,Emergency Kits,2745
+HIST-0672,Riverbend Delta,Cyclone,2,19769,1126.5,20,79.3,27.2,0.57,Medicine,3929
+HIST-0673,Northridge Valley,Flood,3,16096,581.8,25,165.6,25.7,0.48,Emergency Kits,3423
+HIST-0674,Meadowbrook Flats,Heatwave,2,22160,899.3,1,2.7,36.5,0.8,Drinking Water,193525
+HIST-0675,Ironstone Ridge,Heatwave,3,25181,284.6,5,3.6,42.8,0.64,Drinking Water,328286
+HIST-0676,Riverbend Delta,Cyclone,5,38398,1115.9,1,214.9,27.9,0.26,Food,196328
+HIST-0677,Highland Crest,Landslide,3,14692,306.5,10,144.2,33.0,0.53,Food,41265
+HIST-0678,Harborview Point,Earthquake,2,12394,1694.6,18,28.3,27.3,0.59,Drinking Water,66362
+HIST-0679,Ironstone Ridge,Cyclone,5,35929,297.3,2,161.9,24.1,0.28,Emergency Kits,34600
+HIST-0680,Ironstone Ridge,Earthquake,3,11838,276.6,19,10.0,28.2,0.48,Emergency Kits,3565
+HIST-0681,Eastport Basin,Cyclone,2,5630,1681.3,7,74.2,26.1,0.63,Medicine,1886
+HIST-0682,Highland Crest,Landslide,3,16140,312.8,1,202.0,30.4,0.37,Emergency Kits,12961
+HIST-0683,Meadowbrook Flats,Flood,4,35054,986.0,4,343.5,31.1,0.21,Emergency Kits,28049
+HIST-0684,Pinewood Hills,Earthquake,2,20711,424.0,10,14.1,21.4,0.57,Medicine,6070
+HIST-0685,Harborview Point,Cyclone,1,9958,1833.7,13,133.1,31.3,0.73,Emergency Kits,3014
+HIST-0686,Meadowbrook Flats,Heatwave,3,18221,912.9,17,0.3,40.9,0.68,Food,33828
+HIST-0687,Riverbend Delta,Landslide,4,11638,1214.9,17,272.2,24.6,0.32,Drinking Water,80115
+HIST-0688,Pinewood Hills,Landslide,4,22519,390.1,30,336.4,25.7,0.22,Emergency Kits,5686
+HIST-0689,Eastport Basin,Cyclone,5,37742,1830.4,6,166.8,26.0,0.29,Emergency Kits,33788
+HIST-0690,Northridge Valley,Flood,5,35408,583.8,1,154.7,26.6,0.31,Emergency Kits,32142
+HIST-0691,Coastal Bay,Landslide,2,16089,1447.2,20,89.5,30.0,0.68,Medicine,3672
+HIST-0692,Meadowbrook Flats,Heatwave,4,30965,874.5,2,,45.1,0.51,Emergency Kits,13348
+HIST-0693,Suncrest Plains,Drought,2,6824,441.8,18,8.6,35.2,0.77,Emergency Kits,688
+HIST-0694,Meadowbrook Flats,Flood,1,7454,965.4,19,41.3,27.3,0.75,Medicine,1200
+HIST-0695,Riverbend Delta,Landslide,3,15379,1199.7,9,262.0,26.8,0.32,Food,49154
+HIST-0696,Pinewood Hills,Landslide,5,16642,364.7,19,188.0,22.0,0.2,Emergency Kits,6221
+HIST-0697,Coastal Bay,Cyclone,1,14302,1428.6,13,118.5,,0.67,Emergency Kits,4000
+HIST-0698,Ironstone Ridge,Heatwave,1,2313,245.5,5,10.2,40.9,0.91,Drinking Water,15053
+HIST-0699,Ironstone Ridge,Heatwave,5,25994,255.0,2,2.8,33.5,0.37,Drinking Water,292048
+HIST-0700,Ironstone Ridge,Earthquake,4,15991,295.3,2,5.1,19.9,0.41,Emergency Kits,12045
+HIST-0701,Pinewood Hills,Drought,3,25055,416.8,2,9.9,33.7,0.61,Medicine,6554
+HIST-0702,Highland Crest,Landslide,4,28340,285.7,10,265.3,23.4,0.32,Medicine,11363
+HIST-0703,Suncrest Plains,Heatwave,4,20635,532.7,29,1.3,42.6,0.52,Emergency Kits,1970
+HIST-0704,Meadowbrook Flats,Heatwave,3,6008,893.6,2,12.1,37.3,0.62,Drinking Water,68681
+HIST-0705,Highland Crest,Landslide,4,27659,270.5,13,159.0,27.1,0.37,Medicine,9286
+HIST-0706,Northridge Valley,Landslide,3,29676,651.5,21,176.2,24.1,0.48,Emergency Kits,8021
+HIST-0707,Pinewood Hills,Landslide,2,19704,425.3,11,133.7,20.9,0.54,Drinking Water,82054
+HIST-0708,Highland Crest,Earthquake,3,22978,315.5,21,2.4,12.1,0.5,Emergency Kits,6342
+HIST-0709,Suncrest Plains,Drought,2,13994,460.6,21,1.6,30.4,0.76,Emergency Kits,1494
+HIST-0710,Ironstone Ridge,Heatwave,3,15179,284.6,20,1.5,40.3,0.66,Drinking Water,138572
+HIST-0711,Meadowbrook Flats,Flood,2,4863,911.4,7,127.6,20.2,0.76,Emergency Kits,1900
+HIST-0712,Suncrest Plains,Earthquake,3,7279,482.3,28,15.7,20.8,0.43,Medicine,2253
+HIST-0713,Coastal Bay,Flood,4,26149,1512.6,2,191.1,29.7,0.39,Drinking Water,279655
+HIST-0714,Pinewood Hills,Earthquake,4,13613,390.0,14,16.4,16.0,0.37,Emergency Kits,6298
+HIST-0715,Suncrest Plains,Drought,3,17984,468.1,23,4.3,34.3,0.62,Emergency Kits,2183
+HIST-0716,Harborview Point,Earthquake,5,45897,1738.1,8,53.7,27.9,0.21,Food,192767
+HIST-0717,Eastport Basin,Heatwave,4,43551,1758.8,13,4.7,39.2,0.44,Medicine,14486
+HIST-0718,Ironstone Ridge,Earthquake,2,14893,274.8,26,41.5,17.6,0.75,Food,26891
+HIST-0719,Coastal Bay,Cyclone,2,25290,1297.1,21,252.9,25.4,0.66,Drinking Water,130792
+HIST-0720,Ironstone Ridge,Drought,3,19365,275.1,25,6.8,34.3,0.6,Medicine,3482
+HIST-0721,Pinewood Hills,Earthquake,3,11660,408.6,18,39.0,25.3,0.49,Emergency Kits,4005
+HIST-0722,Northridge Valley,Flood,1,11490,510.8,14,119.8,14.0,0.66,Drinking Water,49820
+HIST-0723,Eastport Basin,Cyclone,3,10847,1759.9,4,179.6,30.3,0.46,Medicine,4284
+HIST-0724,Northridge Valley,Earthquake,2,18717,665.9,9,27.3,29.7,0.59,Food,44954
+HIST-0725,Harborview Point,Earthquake,3,7189,1567.3,26,10.7,26.9,0.52,Medicine,1758
+HIST-0726,Eastport Basin,Flood,4,44188,1857.4,16,198.7,21.7,0.43,Emergency Kits,19141
+HIST-0727,Pinewood Hills,Earthquake,2,15678,431.4,3,18.6,22.3,0.64,Medicine,5036
+HIST-0728,Eastport Basin,Flood,5,26910,1737.9,22,322.3,23.5,0.2,Medicine,13665
+HIST-0729,Ironstone Ridge,Earthquake,3,25546,278.8,21,73.8,32.2,0.53,Drinking Water,137752
+HIST-0730,Suncrest Plains,Heatwave,4,22625,549.1,3,2.8,37.9,0.52,Food,67457
+HIST-0731,Meadowbrook Flats,Flood,1,5118,698.2,2,191.5,21.0,0.63,Drinking Water,25131
+HIST-0732,Meadowbrook Flats,Flood,3,21665,869.1,23,147.5,27.4,0.49,Emergency Kits,4338
+HIST-0733,Riverbend Delta,Cyclone,4,33535,1380.6,13,221.1,27.5,0.36,Drinking Water,313147
+HIST-0734,Harborview Point,Earthquake,4,30507,1503.6,25,7.2,25.9,0.44,Food,89765
+HIST-0735,Riverbend Delta,Drought,4,44418,1218.2,12,15.4,33.7,0.48,Drinking Water,466894
+HIST-0736,Pinewood Hills,Drought,5,38852,391.1,15,1.4,31.6,0.51,Emergency Kits,8368
+HIST-0737,Suncrest Plains,Drought,2,12087,436.5,20,7.3,36.5,0.74,Emergency Kits,1370
+HIST-0738,Harborview Point,Drought,3,35354,1566.9,5,7.7,31.1,0.66,Medicine,11230
+HIST-0739,Riverbend Delta,Flood,4,34777,1134.6,18,230.5,31.3,0.33,Medicine,14413
+HIST-0740,Meadowbrook Flats,Flood,4,39395,787.4,1,282.1,25.5,0.32,Medicine,15218
+HIST-0741,Meadowbrook Flats,Flood,1,14671,910.1,1,58.4,29.1,0.9,Drinking Water,93480
+HIST-0742,Riverbend Delta,Cyclone,4,22491,1241.3,29,260.7,22.1,0.26,Emergency Kits,6852
+HIST-0743,Harborview Point,Drought,4,18367,1765.3,19,3.7,34.3,0.52,Emergency Kits,3242
+HIST-0744,Harborview Point,Flood,3,25411,1542.7,12,131.7,26.8,0.64,Drinking Water,168104
+HIST-0745,Pinewood Hills,Drought,4,7559,430.4,24,4.2,33.5,0.48,Food,27041
+HIST-0746,Riverbend Delta,Flood,1,7312,1442.2,14,190.8,24.3,0.66,Food,14426
+HIST-0747,Meadowbrook Flats,Flood,4,31286,911.4,15,172.5,21.9,0.36,Food,96398
+HIST-0748,Pinewood Hills,Cyclone,4,8993,446.6,7,106.9,19.8,0.44,Medicine,3689
+HIST-0749,Ironstone Ridge,Earthquake,5,17533,294.8,24,52.8,21.0,0.31,Medicine,7123
+HIST-0750,Northridge Valley,Flood,3,18650,629.9,14,96.1,26.7,0.53,Emergency Kits,6675
+HIST-0751,Meadowbrook Flats,Heatwave,2,8246,842.5,27,9.7,40.2,0.78,Food,12299
+HIST-0752,Riverbend Delta,Landslide,5,18586,1381.6,8,189.3,23.1,0.3,Drinking Water,168761
+HIST-0753,Eastport Basin,Heatwave,5,21290,1800.9,26,12.5,41.5,0.44,Emergency Kits,3192
+HIST-0754,Ironstone Ridge,Earthquake,3,15834,278.2,26,21.4,22.0,0.53,Drinking Water,71628
+HIST-0755,Ironstone Ridge,Heatwave,4,26741,263.9,30,0.4,40.5,0.54,Emergency Kits,3053
+HIST-0756,Meadowbrook Flats,Heatwave,3,10757,883.5,5,1.3,36.8,0.62,Emergency Kits,2496
+HIST-0757,Meadowbrook Flats,Flood,4,39354,,5,223.8,33.1,0.31,Emergency Kits,30070
+HIST-0758,Northridge Valley,Earthquake,4,15536,650.5,11,46.8,24.7,0.43,Drinking Water,117537
+HIST-0759,Coastal Bay,Flood,2,10090,1464.5,10,164.8,24.5,0.63,Medicine,3291
+HIST-0760,Meadowbrook Flats,Flood,5,48369,802.0,1,276.5,30.2,0.23,Emergency Kits,52135
+HIST-0761,Suncrest Plains,Drought,4,30265,549.6,23,10.2,31.4,0.6,Food,98654
+HIST-0762,Meadowbrook Flats,Drought,4,39478,914.1,30,11.5,37.7,0.42,Food,125218
+HIST-0763,Highland Crest,Heatwave,2,9384,325.3,26,3.4,36.2,0.82,Medicine,1466
+HIST-0764,Eastport Basin,Flood,1,6785,1886.5,12,,30.8,0.74,Emergency Kits,1907
+HIST-0765,Meadowbrook Flats,Flood,3,23776,832.8,29,318.7,25.8,0.32,Food,63894
+HIST-0766,Meadowbrook Flats,Heatwave,4,29284,701.2,4,5.3,41.4,0.48,Emergency Kits,9274
+HIST-0767,Ironstone Ridge,Drought,5,34148,245.2,24,0.3,38.5,0.37,Drinking Water,388534
+HIST-0768,Eastport Basin,Heatwave,4,34595,1945.2,24,3.8,38.6,,Drinking Water,353501
+HIST-0769,Northridge Valley,Landslide,4,9251,642.5,13,222.3,28.5,0.34,Medicine,2949
+HIST-0770,Riverbend Delta,Cyclone,2,4976,1302.9,22,135.6,31.1,0.67,Emergency Kits,1097
+HIST-0771,Northridge Valley,Flood,5,12956,610.2,22,333.5,29.5,0.32,Emergency Kits,5255
+HIST-0772,Highland Crest,Earthquake,1,6988,293.0,9,16.8,26.7,0.66,Food,12302
+HIST-0773,Eastport Basin,Flood,3,27821,1585.1,26,202.5,21.4,0.61,Drinking Water,151780
+HIST-0774,Suncrest Plains,Heatwave,3,15168,,13,3.1,37.3,0.64,Food,28729
+HIST-0775,Harborview Point,Earthquake,2,20758,1715.6,21,59.8,17.8,0.61,Emergency Kits,4923
+HIST-0776,Ironstone Ridge,Earthquake,4,13012,252.9,9,32.1,17.9,0.47,Emergency Kits,7716
+HIST-0777,Coastal Bay,Flood,5,26357,1587.3,16,240.9,,0.25,Emergency Kits,13309
+HIST-0778,Eastport Basin,Heatwave,4,44500,1776.9,12,7.0,40.4,0.53,Emergency Kits,9566
+HIST-0779,Coastal Bay,Cyclone,5,10386,1431.3,19,143.1,27.3,0.26,Medicine,3705
+HIST-0780,Suncrest Plains,Flood,5,29843,512.5,2,213.1,20.0,0.28,Emergency Kits,27187
+HIST-0781,Coastal Bay,Cyclone,3,18401,1340.3,7,212.0,28.4,0.67,Emergency Kits,11443
+HIST-0782,Eastport Basin,Flood,4,9430,,18,209.8,24.9,0.36,Emergency Kits,3807
+HIST-0783,Riverbend Delta,Drought,2,26548,1286.5,1,2.2,33.4,0.75,Emergency Kits,8363
+HIST-0784,Coastal Bay,Flood,1,16808,1427.9,27,94.8,27.8,0.68,Medicine,3025
+HIST-0785,Suncrest Plains,Heatwave,3,16434,439.3,18,8.2,36.8,0.58,Drinking Water,148938
+HIST-0786,Coastal Bay,Cyclone,3,38805,1562.5,11,83.9,,0.61,Food,119844
+HIST-0787,Eastport Basin,Cyclone,5,50682,2147.0,25,338.6,26.1,0.25,Food,207027
+HIST-0788,Riverbend Delta,Cyclone,3,21600,1118.5,28,84.8,19.8,,Medicine,4670
+HIST-0789,Suncrest Plains,Drought,2,15693,440.3,15,43.0,41.5,0.56,Drinking Water,158417
+HIST-0790,Northridge Valley,Landslide,3,27322,663.3,25,180.1,24.1,0.37,Medicine,7257
+HIST-0791,Eastport Basin,Heatwave,1,8555,2021.5,1,4.8,33.8,0.81,Food,14065
+HIST-0792,Suncrest Plains,Heatwave,2,11339,459.2,29,2.7,39.8,0.85,Medicine,2168
+HIST-0793,Riverbend Delta,Flood,4,32432,1125.0,2,159.8,28.6,0.33,Drinking Water,361018
+HIST-0794,Pinewood Hills,Earthquake,4,12823,430.7,8,41.4,14.9,0.47,Food,44244
+HIST-0795,Meadowbrook Flats,Heatwave,2,19163,915.6,6,1.0,38.7,0.81,Medicine,6135
+HIST-0796,Harborview Point,Cyclone,3,37094,1642.8,10,167.3,33.7,0.59,Medicine,13273
+HIST-0797,Meadowbrook Flats,Flood,1,6751,929.2,7,72.2,26.1,0.73,Food,14747
+HIST-0798,Eastport Basin,Flood,3,41954,2023.2,13,100.1,31.0,0.52,Food,114068
+HIST-0799,Harborview Point,Cyclone,2,31579,1575.2,26,172.6,27.1,0.52,Food,68082
+HIST-0800,Coastal Bay,Cyclone,5,18367,1481.9,15,228.0,27.8,0.35,Medicine,7379
+HIST-0801,Highland Crest,Landslide,5,14201,310.7,13,206.6,31.3,0.2,Emergency Kits,8626
+HIST-0802,Northridge Valley,Landslide,4,21135,633.7,14,213.9,24.8,0.26,Drinking Water,157547
+HIST-0803,Pinewood Hills,Earthquake,3,7289,416.9,19,4.2,24.3,0.52,Food,15875
+HIST-0804,Highland Crest,Landslide,2,4080,302.0,30,215.7,18.2,0.5,Food,7199
+HIST-0805,Eastport Basin,Heatwave,3,11542,1755.7,4,9.9,39.0,0.8,Food,28567
+HIST-0806,Coastal Bay,Cyclone,3,32662,1503.0,13,131.9,35.0,0.62,Food,102087
+HIST-0807,Pinewood Hills,Drought,4,21006,458.8,14,15.0,43.3,0.52,Drinking Water,318021
+HIST-0808,Riverbend Delta,Flood,3,11866,1374.7,1,143.6,26.0,0.49,Food,40758
+HIST-0809,Ironstone Ridge,Earthquake,1,3272,255.3,17,23.4,20.1,0.67,Medicine,595
+HIST-0810,Highland Crest,Earthquake,3,7611,265.3,5,74.8,14.1,0.51,Drinking Water,45268
+HIST-0811,Harborview Point,Drought,5,27042,1555.6,18,4.5,32.1,0.35,Medicine,6840
+HIST-0812,Riverbend Delta,Flood,2,7461,1293.6,12,129.4,30.0,0.61,Emergency Kits,2282
+HIST-0813,Ironstone Ridge,Drought,3,25062,267.4,11,3.8,33.1,0.59,Drinking Water,225453
+HIST-0814,Coastal Bay,Cyclone,4,38558,1486.8,18,261.7,25.7,0.39,Emergency Kits,15734
+HIST-0815,Pinewood Hills,Earthquake,3,13338,455.9,18,68.5,29.8,0.45,Medicine,3827
+HIST-0816,Highland Crest,Landslide,4,21532,331.8,7,149.5,28.6,0.3,Medicine,10141
+HIST-0817,Meadowbrook Flats,Heatwave,2,22428,972.3,29,4.7,35.6,0.75,Drinking Water,122693
+HIST-0818,Eastport Basin,Flood,3,10228,1862.8,15,206.9,15.6,0.47,Drinking Water,78446
+HIST-0819,Harborview Point,Cyclone,4,15694,1478.7,5,269.8,25.7,0.2,Medicine,8530
+HIST-0820,Riverbend Delta,Landslide,1,15729,1378.5,22,343.6,21.0,0.48,Emergency Kits,3063
+HIST-0821,Ironstone Ridge,Drought,2,18016,265.1,21,7.8,39.4,0.71,Drinking Water,146792
+HIST-0822,Harborview Point,Cyclone,3,24250,1808.7,23,137.0,28.9,0.5,Drinking Water,145674
+HIST-0823,Ironstone Ridge,Earthquake,4,5234,258.7,21,12.9,31.7,0.42,Drinking Water,32182
+HIST-0824,Harborview Point,Earthquake,2,30760,1742.7,15,11.8,17.5,0.69,Emergency Kits,9672
+HIST-0825,Highland Crest,Flood,4,24239,329.6,28,150.9,28.3,0.41,Medicine,6495
+HIST-0826,Northridge Valley,Flood,3,21656,638.2,17,75.9,26.5,0.71,Food,50283
+HIST-0827,Pinewood Hills,Earthquake,3,11701,398.7,24,65.3,30.0,0.45,Medicine,3664
+HIST-0828,Meadowbrook Flats,Flood,5,36995,869.9,24,272.6,20.2,0.2,Medicine,13253
+HIST-0829,Suncrest Plains,Cyclone,1,7106,487.5,28,138.7,25.1,0.78,Food,12568
+HIST-0830,Riverbend Delta,Earthquake,4,41132,1390.8,2,30.7,31.6,0.49,Drinking Water,436337
+HIST-0831,Harborview Point,Earthquake,3,30724,1624.8,2,54.3,19.9,0.48,Drinking Water,233961
+HIST-0832,Harborview Point,Earthquake,5,57253,1720.1,25,14.9,17.1,0.3,Medicine,20986
+HIST-0833,Highland Crest,Earthquake,3,23793,328.9,3,27.2,14.2,0.57,Drinking Water,134855
+HIST-0834,Riverbend Delta,Flood,4,19168,1076.3,15,158.3,28.7,0.27,Drinking Water,156618
+HIST-0835,Coastal Bay,Heatwave,4,46503,1461.9,7,0.5,43.6,0.61,Emergency Kits,14312
+HIST-0836,Eastport Basin,Earthquake,2,22155,1652.9,10,15.1,32.4,0.67,Medicine,6852
+HIST-0837,Northridge Valley,Drought,2,19223,664.3,23,3.6,40.5,0.84,Food,36332
+HIST-0838,Harborview Point,Cyclone,1,8284,1471.9,1,85.3,26.2,0.72,Medicine,2012
+HIST-0839,Harborview Point,Earthquake,3,26224,1882.1,12,19.4,17.2,0.58,Drinking Water,179031
+HIST-0840,Highland Crest,Landslide,4,15612,288.6,1,111.4,28.9,0.46,Drinking Water,125956
+HIST-0841,Northridge Valley,Earthquake,5,29696,658.7,24,5.5,29.8,0.3,Emergency Kits,11449
+HIST-0842,Highland Crest,Landslide,1,10575,325.2,4,149.3,29.4,0.65,Medicine,2589
+HIST-0843,Ironstone Ridge,Drought,5,13385,253.1,17,,39.0,0.28,Food,62548
+HIST-0844,Riverbend Delta,Flood,3,22157,1351.3,22,118.1,17.1,0.52,Drinking Water,133878
+HIST-0845,Coastal Bay,Cyclone,4,31904,1582.1,7,107.0,24.0,0.52,Drinking Water,267802
+HIST-0846,Highland Crest,Earthquake,2,18319,271.5,4,49.8,22.4,0.64,Drinking Water,88068
+HIST-0847,Pinewood Hills,Earthquake,4,33627,373.3,24,24.0,12.9,0.37,Medicine,11287
+HIST-0848,Pinewood Hills,Landslide,2,13206,452.1,9,,21.9,0.66,Drinking Water,48296
+HIST-0849,Coastal Bay,Flood,4,25150,1285.6,8,300.1,26.9,0.23,Medicine,14461
+HIST-0850,Meadowbrook Flats,Drought,5,39752,825.8,5,4.3,40.9,0.33,Emergency Kits,15792
+HIST-0851,Ironstone Ridge,Drought,4,26200,276.6,28,9.5,36.6,0.53,Food,93287
+HIST-0852,Riverbend Delta,Flood,4,37798,1168.3,1,231.7,26.7,0.52,Drinking Water,426054
+HIST-0853,Eastport Basin,Flood,4,46545,2019.5,1,150.5,31.7,0.33,Drinking Water,530001
+HIST-0854,Riverbend Delta,Cyclone,3,36627,1281.6,22,101.2,22.6,0.59,Medicine,9050
+HIST-0855,Eastport Basin,Heatwave,1,18076,1913.1,4,3.0,40.5,0.92,Medicine,4525
+HIST-0856,Eastport Basin,Cyclone,5,64516,1687.9,2,103.4,31.0,0.3,Food,304379
+HIST-0857,Northridge Valley,Landslide,5,33212,583.4,7,183.5,24.8,0.21,Food,132035
+HIST-0858,Riverbend Delta,Cyclone,2,17960,1258.2,24,67.7,20.8,0.67,Drinking Water,87944
+HIST-0859,Pinewood Hills,Earthquake,3,8286,385.1,13,9.8,26.8,,Emergency Kits,3314
+HIST-0860,Eastport Basin,Cyclone,3,26483,1775.9,29,118.0,14.0,0.54,Food,63462
+HIST-0861,Highland Crest,Landslide,3,16277,284.5,20,132.9,29.0,0.51,Drinking Water,85742
+HIST-0862,Coastal Bay,Flood,4,36915,1458.9,2,176.0,18.7,0.43,Emergency Kits,32217
+HIST-0863,Meadowbrook Flats,Heatwave,4,8791,841.0,5,9.1,39.9,0.52,Drinking Water,116273
+HIST-0864,Highland Crest,Drought,4,26314,312.8,30,3.8,39.9,0.47,Food,87008
+HIST-0865,Suncrest Plains,Heatwave,3,8575,455.6,11,4.0,42.0,0.55,Drinking Water,89267
+HIST-0866,Harborview Point,Heatwave,2,5342,1641.8,13,9.4,42.2,0.62,Emergency Kits,797
+HIST-0867,Highland Crest,Landslide,4,23486,324.1,20,166.3,24.2,0.2,Medicine,6414
+HIST-0868,Meadowbrook Flats,Flood,4,18133,984.1,2,128.2,22.5,0.41,Food,77925
+HIST-0869,Coastal Bay,Cyclone,3,13104,1093.6,29,161.5,30.1,0.6,Emergency Kits,2760
+HIST-0870,Meadowbrook Flats,Flood,3,26493,834.9,28,,22.6,0.5,Drinking Water,137738
+HIST-0871,Suncrest Plains,Heatwave,4,13920,507.0,21,2.2,32.6,0.55,Medicine,3429
+HIST-0872,Pinewood Hills,Drought,3,7494,385.6,2,4.4,38.0,0.63,Food,23828
+HIST-0873,Northridge Valley,Landslide,5,15752,680.5,25,245.1,22.6,0.2,Medicine,6023
+HIST-0874,Meadowbrook Flats,Flood,5,30048,872.9,20,133.2,20.0,0.2,Drinking Water,272143
+HIST-0875,Pinewood Hills,Drought,4,20020,382.4,23,2.6,39.2,0.51,Emergency Kits,2686
+HIST-0876,Pinewood Hills,Landslide,1,3532,427.3,13,243.5,26.3,0.51,Food,6635
+HIST-0877,Harborview Point,Earthquake,2,24370,1434.1,5,30.6,29.8,0.56,Medicine,9977
+HIST-0878,Harborview Point,Earthquake,2,8679,1567.0,26,20.3,21.7,0.54,Medicine,2083
+HIST-0879,Coastal Bay,Flood,2,18583,1502.0,15,114.2,16.4,0.71,Emergency Kits,4197
+HIST-0880,Riverbend Delta,Cyclone,5,52832,1310.1,15,119.7,24.2,0.27,Medicine,19668
+HIST-0881,Suncrest Plains,Flood,1,10115,455.5,20,148.7,27.2,0.73,Food,15225
+HIST-0882,Pinewood Hills,Drought,1,9738,400.9,30,0.8,36.6,0.82,Medicine,1099
+HIST-0883,Pinewood Hills,Landslide,3,20926,422.7,3,143.5,38.0,0.39,Medicine,7334
+HIST-0884,Riverbend Delta,Flood,4,38650,1366.9,1,170.9,27.3,0.46,Drinking Water,409541
+HIST-0885,Northridge Valley,Flood,3,16909,560.6,25,202.1,27.0,0.55,Drinking Water,104736
+HIST-0886,Ironstone Ridge,Heatwave,5,22401,268.2,18,4.0,42.1,0.35,Emergency Kits,4451
+HIST-0887,Eastport Basin,Cyclone,3,7266,2056.3,5,230.0,29.2,0.37,Medicine,2900
+HIST-0888,Meadowbrook Flats,Drought,2,11488,797.8,14,31.2,29.2,0.86,Medicine,1509
+HIST-0889,Highland Crest,Earthquake,3,22047,327.6,24,9.8,22.8,0.59,Drinking Water,97631
+HIST-0890,Meadowbrook Flats,Flood,3,10688,779.6,2,113.8,22.4,,Emergency Kits,6114
+HIST-0891,Meadowbrook Flats,Heatwave,3,26150,863.1,13,0.5,35.4,0.72,Emergency Kits,4742
+HIST-0892,Harborview Point,Earthquake,5,58260,1710.8,3,96.3,31.2,0.3,Drinking Water,658740
+HIST-0893,Suncrest Plains,Heatwave,5,16879,500.3,28,4.7,34.9,0.54,Food,40440
+HIST-0894,Coastal Bay,Cyclone,4,10199,1357.1,11,270.5,25.4,0.24,Drinking Water,84774
+HIST-0895,Pinewood Hills,Flood,2,8668,408.6,13,122.0,22.5,0.59,Emergency Kits,2461
+HIST-0896,Coastal Bay,Heatwave,1,11755,1493.0,20,0.7,38.5,0.98,Food,17089
+HIST-0897,Coastal Bay,Cyclone,4,41349,1696.2,9,252.3,25.7,0.34,Drinking Water,401982
+HIST-0898,Highland Crest,Landslide,3,4668,298.7,11,209.4,26.9,0.36,Medicine,1449
+HIST-0899,Meadowbrook Flats,Drought,4,37066,936.0,19,10.2,35.8,0.42,Food,132201
+HIST-0900,Harborview Point,Earthquake,4,31134,1626.9,23,20.5,36.9,0.44,Food,92269
+HIST-0901,Coastal Bay,Flood,4,36708,1596.7,27,107.7,24.6,0.49,Drinking Water,282827
+HIST-0902,Eastport Basin,Cyclone,4,45899,1720.7,23,158.2,27.0,0.39,Medicine,15950
+HIST-0903,Suncrest Plains,Drought,5,14998,442.5,9,0.5,38.5,0.27,Food,70119
+HIST-0904,Northridge Valley,Landslide,3,5921,696.5,6,271.8,22.0,0.4,Medicine,2347
+HIST-0905,Coastal Bay,Earthquake,2,14500,,20,11.8,26.6,0.64,Food,30010
+HIST-0906,Coastal Bay,Heatwave,5,35877,1277.8,6,0.2,41.7,0.42,Drinking Water,650100
+HIST-0907,Northridge Valley,Cyclone,4,32384,611.6,18,229.8,33.1,0.45,Food,125276
+HIST-0908,Ironstone Ridge,Drought,2,12247,262.8,15,1.5,36.8,0.73,Drinking Water,101114
+HIST-0909,Pinewood Hills,Earthquake,1,3376,434.0,8,26.4,26.9,0.74,Medicine,842
+HIST-0910,Eastport Basin,Heatwave,3,6911,1767.5,10,17.8,37.5,0.65,Food,18088
+HIST-0911,Riverbend Delta,Flood,3,31736,1103.6,16,300.9,29.6,0.46,Food,106226
+HIST-0912,Riverbend Delta,Drought,1,17861,1363.0,23,0.2,34.0,0.81,Medicine,1950
+HIST-0913,Suncrest Plains,Landslide,4,32865,533.1,11,106.2,38.0,0.44,Food,104616
+HIST-0914,Ironstone Ridge,Earthquake,5,9504,271.3,29,23.3,19.8,0.2,Emergency Kits,3100
+HIST-0915,Highland Crest,Flood,2,12120,335.9,22,173.4,30.5,0.61,Food,27341
+HIST-0916,Meadowbrook Flats,Heatwave,2,22335,907.8,4,4.0,38.6,0.69,Drinking Water,197204
+HIST-0917,Harborview Point,Cyclone,3,17473,1735.5,23,86.1,28.4,0.57,Emergency Kits,5617
+HIST-0918,Highland Crest,Earthquake,4,18225,266.4,7,57.9,36.8,0.33,Food,66632
+HIST-0919,Northridge Valley,Flood,1,7314,760.2,24,100.1,34.1,0.86,Food,9991
+HIST-0920,Pinewood Hills,Earthquake,4,29476,383.7,24,33.1,32.4,0.46,Food,87014
+HIST-0921,Meadowbrook Flats,Heatwave,4,18039,1010.7,12,2.8,30.0,0.5,Drinking Water,206001
+HIST-0922,Ironstone Ridge,Heatwave,2,9271,284.1,2,9.9,42.7,0.7,Medicine,2755
+HIST-0923,Highland Crest,Landslide,5,12062,269.3,14,192.9,27.6,0.2,Medicine,5499
+HIST-0924,Ironstone Ridge,Landslide,2,15095,287.7,29,199.6,19.0,0.5,Drinking Water,53176
+HIST-0925,Northridge Valley,Flood,4,23860,619.5,27,208.6,30.2,0.4,Medicine,6833
+HIST-0926,Meadowbrook Flats,Heatwave,1,9832,765.5,21,0.9,40.9,0.88,Drinking Water,60533
+HIST-0927,Eastport Basin,Cyclone,4,27470,1627.6,14,188.1,38.0,0.29,Food,105064
+HIST-0928,Coastal Bay,Earthquake,1,13228,1426.8,3,15.1,20.4,,Drinking Water,61525
+HIST-0929,Eastport Basin,Cyclone,2,26152,1898.6,17,200.5,25.7,0.53,Food,65158
+HIST-0930,Coastal Bay,Flood,4,36855,1538.9,22,107.5,23.3,0.46,Food,115031
+HIST-0931,Northridge Valley,Flood,1,15112,625.8,12,230.1,21.4,0.63,Food,28490
+HIST-0932,Coastal Bay,Cyclone,5,52158,1356.6,11,152.9,35.1,0.32,Drinking Water,572559
+HIST-0933,Pinewood Hills,Drought,3,11540,457.1,16,,35.1,0.65,Food,30815
+HIST-0934,Riverbend Delta,Flood,2,13524,1235.9,24,115.3,27.6,0.73,Food,27559
+HIST-0935,Eastport Basin,Heatwave,1,3723,1999.5,21,1.6,38.0,0.8,Drinking Water,23376
+HIST-0936,Coastal Bay,Cyclone,4,27640,1511.1,9,343.6,34.9,0.21,Food,123442
+HIST-0937,Eastport Basin,Cyclone,2,20965,1820.1,16,75.1,25.4,0.72,Medicine,4306
+HIST-0938,Northridge Valley,Landslide,2,20540,547.8,8,102.8,22.2,0.6,Food,46883
+HIST-0939,Suncrest Plains,Heatwave,2,4278,483.5,23,4.7,42.3,0.54,Food,8118
+HIST-0940,Northridge Valley,Flood,2,12585,620.4,11,192.9,26.1,0.59,Emergency Kits,4184
+HIST-0941,Harborview Point,Earthquake,3,31342,1793.1,2,1.1,19.8,0.53,Medicine,12386
+HIST-0942,Harborview Point,Cyclone,4,32778,1522.0,16,254.2,29.8,0.36,Food,126713
+HIST-0943,Harborview Point,Drought,4,40478,1741.9,14,1.3,34.8,0.53,Food,168968
+HIST-0944,Meadowbrook Flats,Cyclone,2,21142,932.6,16,129.4,26.8,0.75,Drinking Water,92148
+HIST-0945,Riverbend Delta,Cyclone,1,9329,1279.7,19,84.6,27.3,0.85,Emergency Kits,1737
+HIST-0946,Northridge Valley,Cyclone,3,14167,592.9,18,133.8,19.8,0.48,Emergency Kits,4889
+HIST-0947,Northridge Valley,Earthquake,4,12806,582.9,8,7.5,18.6,0.43,Emergency Kits,8675
+HIST-0948,Northridge Valley,Earthquake,5,32014,539.0,24,2.2,26.9,0.31,Drinking Water,230588
+HIST-0949,Riverbend Delta,Flood,2,22332,1157.6,26,102.8,27.9,0.61,Drinking Water,91096
+HIST-0950,Harborview Point,Cyclone,4,32207,1550.2,14,192.3,29.6,0.39,Medicine,11284
+HIST-0951,Eastport Basin,Flood,5,49209,2042.4,11,209.1,25.6,0.39,Drinking Water,546093
+HIST-0952,Harborview Point,Cyclone,2,5076,1418.1,12,83.9,27.4,0.64,Food,13674
+HIST-0953,Pinewood Hills,Landslide,5,27097,391.5,2,147.5,19.3,0.24,Drinking Water,208728
+HIST-0954,Coastal Bay,Earthquake,3,25255,1752.8,10,19.9,19.2,0.48,Emergency Kits,13592
+HIST-0955,Suncrest Plains,Heatwave,4,25540,475.6,26,9.9,34.3,0.42,Food,52601
+HIST-0956,Highland Crest,Landslide,5,13838,307.9,17,142.8,28.3,0.2,Food,48476
+HIST-0957,Ironstone Ridge,Heatwave,4,21670,279.3,28,3.5,37.4,0.5,Emergency Kits,3190
+HIST-0958,Meadowbrook Flats,Flood,4,38415,922.9,13,196.5,31.8,0.4,Medicine,14063
+HIST-0959,Meadowbrook Flats,Drought,2,14533,748.8,1,1.5,33.1,0.67,Food,37775
+HIST-0960,Eastport Basin,Cyclone,1,6062,1811.3,10,86.5,17.7,0.77,Drinking Water,26330
+HIST-0961,Ironstone Ridge,Drought,3,9826,298.5,14,2.1,33.1,0.69,Drinking Water,78001
+HIST-0962,Riverbend Delta,Flood,2,16164,1199.1,16,61.8,28.7,0.76,Emergency Kits,3691
+HIST-0963,Suncrest Plains,Earthquake,4,21701,468.3,21,80.5,22.6,0.49,Emergency Kits,7411
+HIST-0964,Highland Crest,Earthquake,3,21416,319.0,13,14.4,13.9,0.56,Food,57132
+HIST-0965,Suncrest Plains,Heatwave,5,20210,477.2,10,0.1,35.4,0.3,Drinking Water,283717
+HIST-0966,Pinewood Hills,Drought,1,8042,418.8,23,2.0,39.6,0.89,Food,14891
+HIST-0967,Harborview Point,Earthquake,4,13796,1804.2,9,23.4,16.5,0.46,Emergency Kits,8185
+HIST-0968,Harborview Point,Heatwave,3,31142,1700.3,18,3.3,41.6,0.58,Emergency Kits,4186
+HIST-0969,Harborview Point,Drought,3,9570,1614.5,17,12.6,32.7,0.67,Emergency Kits,1507
+HIST-0970,Eastport Basin,Heatwave,1,16095,2019.8,14,3.8,30.4,0.92,Emergency Kits,1822
+HIST-0971,Highland Crest,Earthquake,4,8133,314.0,4,34.3,21.9,0.44,Medicine,4482
+HIST-0972,Northridge Valley,Drought,3,28804,601.0,8,3.4,34.1,0.67,Drinking Water,318547
+HIST-0973,Riverbend Delta,Cyclone,3,22492,1187.6,6,97.2,25.8,0.51,Food,72645
+HIST-0974,Suncrest Plains,Flood,4,15512,493.0,7,209.7,25.0,0.43,Emergency Kits,9817
+HIST-0975,Ironstone Ridge,Cyclone,3,15289,258.4,12,225.5,25.4,0.53,Drinking Water,96938
+HIST-0976,Meadowbrook Flats,Flood,3,19231,774.3,6,,20.6,0.52,Drinking Water,135724
+HIST-0977,Pinewood Hills,Flood,4,17648,384.0,2,105.6,23.8,0.43,Drinking Water,132778
+HIST-0978,Eastport Basin,Drought,4,28351,2056.3,15,34.7,31.8,0.51,Drinking Water,299897
+HIST-0979,Harborview Point,Cyclone,2,20647,,7,105.5,,0.82,Drinking Water,124107
+HIST-0980,Suncrest Plains,Heatwave,3,20792,428.6,22,2.1,44.9,0.6,Food,39407
+HIST-0981,Meadowbrook Flats,Heatwave,4,8870,933.4,3,2.7,37.1,0.56,Emergency Kits,3067
+HIST-0982,Harborview Point,Drought,4,22229,1442.7,16,3.4,29.5,0.49,Emergency Kits,4432
+HIST-0983,Riverbend Delta,Cyclone,3,14214,1186.9,5,217.1,25.9,0.36,Emergency Kits,8457
+HIST-0984,Riverbend Delta,Cyclone,4,18678,1176.9,4,260.7,22.2,0.28,Food,78459
+HIST-0985,Eastport Basin,Heatwave,3,34613,1968.6,15,3.4,37.2,0.57,Drinking Water,334472
+HIST-0986,Ironstone Ridge,Earthquake,4,28679,237.0,9,10.2,22.9,0.37,Emergency Kits,17359
+HIST-0987,Coastal Bay,Landslide,4,39663,1452.4,9,153.1,27.5,0.39,Food,160421
+HIST-0988,Suncrest Plains,Heatwave,4,18442,592.1,25,0.4,40.1,0.51,Food,41052
+HIST-0989,Coastal Bay,Cyclone,2,11892,1425.2,27,115.7,27.7,0.68,Food,24511
+HIST-0990,Suncrest Plains,Flood,5,15751,534.1,12,176.5,26.7,0.2,Drinking Water,157376
+HIST-0991,Suncrest Plains,Flood,4,20861,572.8,10,217.1,23.8,0.35,Emergency Kits,11051
+HIST-0992,Suncrest Plains,Drought,3,24543,522.0,21,24.9,36.9,0.56,Emergency Kits,2868
+HIST-0993,Ironstone Ridge,Earthquake,2,7213,298.0,18,62.5,18.1,0.64,Emergency Kits,1978
+HIST-0994,Meadowbrook Flats,Flood,5,27152,948.0,7,348.7,27.1,0.26,Drinking Water,288434
+HIST-0995,Coastal Bay,Cyclone,2,28699,1326.6,29,,22.3,0.68,Medicine,6289
+HIST-0996,Riverbend Delta,Heatwave,1,7069,1108.4,5,0.3,41.6,0.83,Food,10708
+HIST-0997,Suncrest Plains,Cyclone,3,18458,467.7,2,125.1,16.7,0.5,Medicine,6113
+HIST-0998,Meadowbrook Flats,Earthquake,1,5297,819.8,23,25.8,21.5,0.83,Drinking Water,18450
+HIST-0999,Coastal Bay,Flood,2,22233,1414.1,3,251.9,23.0,0.49,Food,57842
+HIST-1000,Eastport Basin,Flood,4,18382,1903.9,21,139.5,25.9,0.45,Medicine,6501
+HIST-1001,Northridge Valley,Landslide,5,17146,615.1,4,273.8,28.3,0.2,Medicine,10499
+HIST-1002,Highland Crest,Landslide,2,3695,326.8,7,97.8,27.7,0.54,Medicine,1131
+HIST-1003,Pinewood Hills,Drought,2,11987,441.7,4,0.6,39.0,0.77,Emergency Kits,2488
+HIST-1004,Coastal Bay,Landslide,3,8300,1360.6,1,226.9,27.5,0.47,Food,23831
+HIST-1005,Highland Crest,Earthquake,1,4001,294.5,21,2.9,28.6,0.73,Drinking Water,13853
+HIST-1006,Meadowbrook Flats,Drought,4,26836,905.0,29,7.0,25.7,0.47,Medicine,5391
+HIST-1007,Riverbend Delta,Cyclone,4,21543,1172.0,19,119.9,25.5,,Food,74076
+HIST-1008,Pinewood Hills,Drought,3,13313,475.1,29,8.9,32.9,0.67,Drinking Water,83631
+HIST-1009,Suncrest Plains,Earthquake,5,40652,466.0,15,69.4,29.5,0.31,Drinking Water,364056
+HIST-1010,Coastal Bay,Heatwave,5,36937,1359.5,11,3.0,37.6,0.26,Emergency Kits,10297
+HIST-1011,Meadowbrook Flats,Heatwave,3,31256,940.6,13,4.6,39.7,0.66,Drinking Water,326365
+HIST-1012,Eastport Basin,Flood,3,15016,1880.6,28,120.7,27.3,0.54,Medicine,3758
+HIST-1013,Harborview Point,Cyclone,5,23336,1632.6,17,356.8,27.1,0.2,Medicine,8954
+HIST-1014,Suncrest Plains,Earthquake,3,26203,516.0,18,23.5,16.6,0.42,Food,70916
+HIST-1015,Suncrest Plains,Heatwave,5,26648,555.1,24,0.7,42.5,0.34,Medicine,9399
+HIST-1016,Ironstone Ridge,Heatwave,4,16704,287.2,21,,42.0,0.56,Emergency Kits,2500
+HIST-1017,Ironstone Ridge,Earthquake,5,18231,278.6,20,14.2,26.7,0.3,Emergency Kits,6779
+HIST-1018,Northridge Valley,Landslide,5,19213,494.2,3,361.8,26.9,0.2,Drinking Water,159292
+HIST-1019,Meadowbrook Flats,Flood,3,29259,843.4,13,111.2,26.6,0.51,Drinking Water,194737
+HIST-1020,Coastal Bay,Cyclone,2,11933,1437.5,2,156.5,24.2,0.62,Drinking Water,89236
+HIST-1021,Eastport Basin,Flood,3,42240,1973.9,26,180.2,26.5,0.55,Food,112334
+HIST-1022,Meadowbrook Flats,Cyclone,2,24874,829.1,16,91.0,24.7,0.5,Medicine,4812
+HIST-1023,Ironstone Ridge,Heatwave,4,6449,259.4,16,1.2,43.7,0.46,Food,15421
+HIST-1024,Harborview Point,Landslide,2,26426,1819.3,24,377.0,25.4,0.29,Drinking Water,129421
+HIST-1025,Riverbend Delta,Cyclone,2,13046,1274.9,29,155.4,31.5,0.77,Medicine,2356
+HIST-1026,Eastport Basin,Cyclone,2,7607,1743.6,29,133.4,18.7,0.62,Food,15311
+HIST-1027,Pinewood Hills,Heatwave,3,8258,461.0,4,2.3,38.4,0.61,Drinking Water,84497
+HIST-1028,Suncrest Plains,Drought,1,10878,486.0,11,3.8,35.0,0.92,Food,20381
+HIST-1029,Harborview Point,Heatwave,2,12105,1767.2,6,0.3,41.3,0.68,Medicine,4633
+HIST-1030,Harborview Point,Flood,4,42663,1699.1,11,222.2,21.4,0.35,Medicine,21320
+HIST-1031,Harborview Point,Drought,3,14600,1606.6,15,3.3,37.4,0.65,Medicine,2781
+HIST-1032,Highland Crest,Earthquake,3,13172,328.2,24,4.1,14.4,0.51,Medicine,3299
+HIST-1033,Eastport Basin,Cyclone,4,14058,1786.1,27,115.1,26.7,0.43,Food,37866
+HIST-1034,Ironstone Ridge,Drought,4,13500,299.9,10,1.5,35.2,0.52,Food,50841
+HIST-1035,Harborview Point,Earthquake,4,11521,1864.7,5,44.8,18.5,0.35,Food,54195
+HIST-1036,Riverbend Delta,Flood,1,16412,1404.6,6,222.8,17.8,0.69,Medicine,5321
+HIST-1037,Harborview Point,Cyclone,4,44143,1517.8,29,347.7,27.7,0.2,Food,151750
+HIST-1038,Highland Crest,Landslide,3,5249,323.1,27,348.9,29.3,0.3,Drinking Water,25217
+HIST-1039,Coastal Bay,Cyclone,2,19087,1425.1,7,101.4,28.3,0.74,Food,47278
+HIST-1040,Highland Crest,Landslide,2,5265,305.7,26,238.0,26.6,0.42,Drinking Water,24142
+HIST-1041,Meadowbrook Flats,Cyclone,5,25414,968.2,9,,29.8,0.48,Emergency Kits,17123
+HIST-1042,Ironstone Ridge,Drought,4,22424,275.1,14,7.3,38.6,0.53,Emergency Kits,4411
+HIST-1043,Eastport Basin,Cyclone,1,7931,1859.6,2,96.6,31.2,0.87,Medicine,2113
+HIST-1044,Coastal Bay,Cyclone,2,13731,1352.7,27,380.0,22.9,0.5,Medicine,3164
+HIST-1045,Eastport Basin,Drought,4,52409,1763.0,29,0.4,36.2,0.3,Drinking Water,669435
+HIST-1046,Suncrest Plains,Heatwave,4,10910,519.3,8,2.7,40.0,0.62,Food,28778
+HIST-1047,Suncrest Plains,Earthquake,1,7501,475.4,13,3.5,25.3,0.77,Food,14274
+HIST-1048,Meadowbrook Flats,Flood,3,29553,826.6,15,205.6,29.1,0.47,Medicine,9064
+HIST-1049,Riverbend Delta,Flood,2,27222,1154.9,25,163.4,20.6,0.59,Food,55628
+HIST-1050,Eastport Basin,Cyclone,3,19221,1827.7,10,119.1,28.5,0.49,Food,55727
+HIST-1051,Meadowbrook Flats,Heatwave,5,35476,985.9,9,1.6,45.6,0.44,Medicine,18590
+HIST-1052,Meadowbrook Flats,Flood,4,20670,817.3,18,189.0,24.6,0.32,Drinking Water,179400
+HIST-1053,Northridge Valley,Landslide,4,29858,626.5,24,157.7,30.4,0.31,Emergency Kits,11651
+HIST-1054,Harborview Point,Cyclone,4,15118,1472.1,22,186.0,31.1,0.35,Emergency Kits,5828
+HIST-1055,Pinewood Hills,Earthquake,2,16541,430.7,10,18.7,19.2,0.66,Drinking Water,79490
+HIST-1056,Eastport Basin,Heatwave,4,33456,1707.6,19,4.4,37.4,0.44,Emergency Kits,6544
+HIST-1057,Suncrest Plains,Flood,1,8423,474.2,27,103.9,31.1,0.75,Medicine,1237
+HIST-1058,Northridge Valley,Drought,3,13297,657.7,1,0.5,36.1,0.67,Food,52754
+HIST-1059,Pinewood Hills,Drought,4,23265,468.0,28,6.0,33.8,0.6,Medicine,4089
+HIST-1060,Eastport Basin,Cyclone,1,4085,1790.1,30,57.8,26.9,0.65,Food,6624
+HIST-1061,Eastport Basin,Flood,3,24269,1554.7,25,146.5,26.8,0.5,Emergency Kits,5410
+HIST-1062,Highland Crest,Earthquake,2,7602,290.0,15,55.0,30.2,0.63,Emergency Kits,2307
+HIST-1063,Ironstone Ridge,Earthquake,5,31612,263.9,7,27.7,23.3,0.36,Medicine,16478
+HIST-1064,Coastal Bay,Cyclone,3,11788,1559.8,20,127.0,26.0,0.64,Emergency Kits,4322
+HIST-1065,Meadowbrook Flats,Heatwave,3,12795,842.8,12,8.7,38.7,0.55,Food,31722
+HIST-1066,Pinewood Hills,Earthquake,5,31055,,9,12.4,25.2,0.29,Emergency Kits,19745
+HIST-1067,Meadowbrook Flats,Earthquake,3,21551,897.6,6,5.7,22.0,0.5,Emergency Kits,11366
+HIST-1068,Ironstone Ridge,Drought,3,14860,278.9,30,7.7,25.4,0.51,Drinking Water,88821
+HIST-1069,Suncrest Plains,Drought,2,11063,559.4,10,6.4,33.7,0.7,Emergency Kits,1934
+HIST-1070,Highland Crest,Earthquake,1,11892,311.0,28,3.1,30.6,0.74,Drinking Water,40203
+HIST-1071,Meadowbrook Flats,Flood,1,10165,895.8,26,80.7,28.8,0.78,Emergency Kits,1325
+HIST-1072,Suncrest Plains,Cyclone,3,16313,515.7,1,135.2,18.2,0.49,Emergency Kits,13342
+HIST-1073,Suncrest Plains,Heatwave,2,5954,445.0,23,9.1,35.6,0.69,Medicine,975
+HIST-1074,Highland Crest,Earthquake,3,17618,294.5,7,10.6,19.3,0.57,Food,55224
+HIST-1075,Meadowbrook Flats,Heatwave,3,11045,814.0,27,7.2,39.6,0.53,Drinking Water,86694
+HIST-1076,Coastal Bay,Cyclone,3,30519,1421.9,25,176.3,31.0,0.5,Medicine,7617
+HIST-1077,Eastport Basin,Heatwave,2,13549,1974.0,8,8.1,40.3,0.7,Medicine,4109
+HIST-1078,Harborview Point,Heatwave,4,16877,1665.9,10,3.6,36.7,0.62,Medicine,5781
+HIST-1079,Pinewood Hills,Landslide,4,26366,393.1,13,102.3,24.8,0.44,Emergency Kits,11312
+HIST-1080,Coastal Bay,Cyclone,3,8956,1574.0,24,73.8,32.3,0.49,Medicine,2346
+HIST-1081,Harborview Point,Earthquake,4,33445,1924.3,2,10.2,30.7,0.41,Food,124836
+HIST-1082,Pinewood Hills,Earthquake,4,10546,448.0,25,3.6,17.9,0.34,Drinking Water,53060
+HIST-1083,Northridge Valley,Flood,3,29717,606.8,26,199.7,28.2,0.51,Drinking Water,178204
+HIST-1084,Coastal Bay,Flood,4,31445,1386.3,23,116.4,27.9,0.51,Medicine,10372
+HIST-1085,Ironstone Ridge,Heatwave,2,18578,292.9,14,5.1,38.8,0.85,Medicine,3581
+HIST-1086,Riverbend Delta,Cyclone,4,16018,1277.5,27,344.0,24.0,0.33,Food,52805
+HIST-1087,Ironstone Ridge,Heatwave,4,5265,276.3,20,12.4,40.5,0.6,Drinking Water,55411
+HIST-1088,Ironstone Ridge,Heatwave,4,24990,298.8,4,2.2,37.7,0.53,Drinking Water,323887
+HIST-1089,Harborview Point,Drought,4,37655,1898.5,4,7.8,31.8,0.62,Medicine,14791
+HIST-1090,Harborview Point,Heatwave,3,32142,1693.4,7,0.4,37.0,0.68,Food,90652
+HIST-1091,Riverbend Delta,Cyclone,4,18320,1109.4,21,156.3,23.9,0.5,Food,63614
+HIST-1092,Eastport Basin,Cyclone,3,41006,1847.5,24,178.3,26.3,0.53,Food,104306
+HIST-1093,Suncrest Plains,Earthquake,3,8669,473.9,26,22.7,26.4,0.41,Food,23508
+HIST-1094,Meadowbrook Flats,Flood,4,24646,966.7,30,236.4,31.5,0.42,Emergency Kits,6259
+HIST-1095,Meadowbrook Flats,Heatwave,2,4725,781.4,17,0.0,39.5,0.74,Medicine,830
+HIST-1096,Northridge Valley,Landslide,4,24322,566.4,14,229.5,25.3,0.4,Medicine,7550
+HIST-1097,Riverbend Delta,Cyclone,3,10627,1197.2,21,92.4,26.1,0.47,Food,32296
+HIST-1098,Meadowbrook Flats,Flood,2,9758,789.5,7,109.3,20.4,0.67,Medicine,3556
+HIST-1099,Highland Crest,Earthquake,5,32915,313.6,19,88.8,10.0,0.2,Medicine,13901
+HIST-1100,Ironstone Ridge,Earthquake,3,12622,247.6,17,15.4,19.8,0.55,Medicine,3343
+HIST-1101,Harborview Point,Earthquake,5,61981,1476.8,23,11.0,35.4,0.22,Medicine,26218
+HIST-1102,Highland Crest,Earthquake,3,15725,304.2,23,82.7,23.2,0.48,Emergency Kits,4259
+HIST-1103,Northridge Valley,Flood,3,9181,617.8,24,168.4,24.1,0.47,Food,22569
+HIST-1104,Northridge Valley,Cyclone,2,21563,675.8,3,106.4,29.3,0.66,Food,56818
+HIST-1105,Pinewood Hills,Earthquake,3,8847,432.5,17,3.4,20.4,0.58,Drinking Water,46902
+HIST-1106,Pinewood Hills,Cyclone,3,7649,426.4,17,128.2,18.4,0.56,Food,18462
+HIST-1107,Harborview Point,Flood,2,11836,1311.0,12,140.8,32.9,0.6,Emergency Kits,3595
+HIST-1108,Suncrest Plains,Drought,1,14702,519.2,16,0.9,35.9,0.96,Medicine,1748
+HIST-1109,Meadowbrook Flats,Flood,4,37412,762.6,17,195.0,26.5,0.39,Drinking Water,304218
+HIST-1110,Highland Crest,Cyclone,3,15913,280.3,30,249.0,23.2,0.41,Medicine,3683
+HIST-1111,Coastal Bay,Flood,3,24400,1387.0,12,151.1,23.9,0.48,Medicine,7402
+HIST-1112,Riverbend Delta,Earthquake,3,21752,1366.4,2,3.1,25.2,0.51,Medicine,9135
+HIST-1113,Pinewood Hills,Drought,4,25596,390.8,16,0.5,33.2,0.43,Drinking Water,291743
+HIST-1114,Riverbend Delta,Cyclone,3,34036,1238.1,7,128.2,27.5,0.54,Drinking Water,251521
+HIST-1115,Northridge Valley,Landslide,3,10694,600.8,8,380.0,26.2,0.2,Drinking Water,79276
+HIST-1116,Eastport Basin,Flood,3,22291,1612.7,6,147.8,31.8,0.49,Medicine,10466
+HIST-1117,Meadowbrook Flats,Flood,4,12126,863.0,30,175.7,27.3,0.3,Drinking Water,80202
+HIST-1118,Suncrest Plains,Heatwave,5,41963,546.9,30,2.2,35.9,0.31,Drinking Water,444339
+HIST-1119,Coastal Bay,Cyclone,4,44083,1507.7,22,182.9,27.0,0.4,Drinking Water,327327
+HIST-1120,Ironstone Ridge,Earthquake,3,5301,288.3,22,50.8,25.4,0.48,Emergency Kits,1513
+HIST-1121,Eastport Basin,Landslide,1,19769,2044.4,16,60.8,26.7,0.7,Food,30637
+HIST-1122,Riverbend Delta,Flood,3,36914,1262.4,10,169.0,25.0,0.48,Medicine,15168
+HIST-1123,Ironstone Ridge,Drought,5,16768,276.5,7,9.7,39.1,0.41,Drinking Water,317036
+HIST-1124,Ironstone Ridge,Heatwave,2,5529,235.5,15,0.6,34.4,0.73,Medicine,819
+HIST-1125,Riverbend Delta,Flood,2,17173,1231.5,17,147.1,22.7,0.65,Emergency Kits,4297
+HIST-1126,Coastal Bay,Cyclone,3,11256,1446.9,14,113.8,23.6,0.51,Food,32124
+HIST-1127,Eastport Basin,Earthquake,4,41627,1848.7,5,41.6,34.4,0.39,Medicine,25885
+HIST-1128,Highland Crest,Earthquake,3,24645,324.6,21,35.4,23.0,0.55,Food,52025
+HIST-1129,Northridge Valley,Flood,2,13381,590.4,9,250.8,,0.58,Emergency Kits,5108
+HIST-1130,Suncrest Plains,Drought,4,6265,503.2,13,10.8,35.2,0.46,Emergency Kits,1376
+HIST-1131,Pinewood Hills,Earthquake,3,8989,459.9,27,24.9,22.6,0.54,Food,18188
+HIST-1132,Eastport Basin,Cyclone,2,25871,1935.0,11,121.9,26.0,0.71,Emergency Kits,9421
+HIST-1133,Pinewood Hills,Drought,4,11147,364.5,5,10.9,29.5,0.58,Emergency Kits,3456
+HIST-1134,Suncrest Plains,Drought,4,28209,385.9,13,1.5,36.4,0.39,Food,102750
+HIST-1135,Pinewood Hills,Earthquake,3,11708,445.0,28,45.0,37.0,0.42,Medicine,3359
+HIST-1136,Harborview Point,Earthquake,3,23087,1375.0,16,18.9,12.8,0.54,Drinking Water,131762
+HIST-1137,Northridge Valley,Earthquake,2,14299,617.2,9,34.4,24.8,0.54,Medicine,4723
+HIST-1138,Meadowbrook Flats,Heatwave,3,31302,663.0,19,7.3,38.7,0.59,Emergency Kits,4144
+HIST-1139,Pinewood Hills,Drought,5,23640,379.3,24,2.7,32.9,0.37,Medicine,6578
+HIST-1140,Ironstone Ridge,Heatwave,1,8118,292.2,24,13.7,39.8,0.78,Medicine,1401
+HIST-1141,Riverbend Delta,Cyclone,5,17493,1193.9,14,253.2,21.2,0.2,Food,77360
+HIST-1142,Suncrest Plains,Cyclone,3,23009,544.5,10,170.1,23.2,0.51,Medicine,7460
+HIST-1143,Suncrest Plains,Drought,4,7150,443.5,6,3.4,42.9,0.61,Drinking Water,90722
+HIST-1144,Coastal Bay,Flood,3,37705,1277.1,17,216.5,28.2,0.49,Medicine,11242
+HIST-1145,Meadowbrook Flats,Heatwave,4,39527,879.9,27,2.9,38.5,0.49,Food,90503
+HIST-1146,Ironstone Ridge,Heatwave,2,3569,287.9,7,2.2,36.2,0.79,Emergency Kits,586
+HIST-1147,Ironstone Ridge,Earthquake,1,2314,266.1,27,10.9,21.3,0.62,Drinking Water,8006
+HIST-1148,Harborview Point,Cyclone,4,43634,1478.6,13,149.5,21.9,0.37,Drinking Water,353390
+HIST-1149,Northridge Valley,Landslide,4,9984,664.1,23,182.0,22.1,0.32,Drinking Water,56679
+HIST-1150,Riverbend Delta,Flood,2,21831,1093.7,22,129.4,29.1,0.67,Food,40554
+HIST-1151,Meadowbrook Flats,Heatwave,5,34093,812.6,23,9.4,38.5,0.44,Emergency Kits,5525
+HIST-1152,Harborview Point,Earthquake,1,8123,1887.5,28,17.6,22.7,0.74,Emergency Kits,1225
+HIST-1153,Suncrest Plains,Cyclone,1,5322,494.6,4,100.8,26.3,0.74,Medicine,1150
+HIST-1154,Ironstone Ridge,Drought,2,14717,272.3,15,9.5,33.5,0.67,Medicine,1926
+HIST-1155,Ironstone Ridge,Heatwave,5,13770,263.6,1,0.8,39.6,,Food,47918
+HIST-1156,Harborview Point,Cyclone,3,23212,1619.7,17,139.7,23.9,0.48,Emergency Kits,9104
+HIST-1157,Northridge Valley,Earthquake,3,15565,616.5,14,30.6,22.0,0.56,Emergency Kits,5912
+HIST-1158,Ironstone Ridge,Heatwave,5,19253,268.6,10,4.9,,0.39,Drinking Water,309162
+HIST-1159,Harborview Point,Drought,3,13478,1572.4,24,8.7,42.1,0.61,Drinking Water,137185
+HIST-1160,Ironstone Ridge,Heatwave,4,15921,259.0,5,1.0,44.7,0.47,Emergency Kits,5290
+HIST-1161,Coastal Bay,Landslide,4,21515,1395.2,13,186.3,27.1,0.45,Drinking Water,150219
+HIST-1162,Harborview Point,Cyclone,4,50062,1674.4,17,191.4,28.1,0.47,Medicine,15037
+HIST-1163,Coastal Bay,Cyclone,4,45538,1366.5,7,161.1,26.6,0.45,Emergency Kits,33890
+HIST-1164,Ironstone Ridge,Earthquake,3,10076,294.8,19,29.6,27.0,0.57,Medicine,2372
+HIST-1165,Eastport Basin,Flood,2,25908,1713.3,20,204.5,18.4,0.66,Medicine,6160
+HIST-1166,Meadowbrook Flats,Heatwave,3,20896,851.1,17,2.3,37.8,0.64,Drinking Water,194209
+HIST-1167,Pinewood Hills,Landslide,3,7401,417.7,11,210.4,28.9,0.3,Food,20234
+HIST-1168,Eastport Basin,Heatwave,5,28017,1897.8,4,1.3,41.9,0.48,Medicine,17832
+HIST-1169,Riverbend Delta,Earthquake,2,26356,1256.6,9,15.1,30.5,0.67,Medicine,10138
+HIST-1170,Suncrest Plains,Landslide,2,4020,479.3,4,98.9,24.7,0.55,Food,9518
+HIST-1171,Riverbend Delta,Flood,5,22135,1251.1,3,259.0,27.4,0.2,Emergency Kits,20473
+HIST-1172,Eastport Basin,Heatwave,4,26071,1655.4,3,0.5,43.5,0.52,Food,84819
+HIST-1173,Eastport Basin,Cyclone,3,12524,1846.2,1,110.2,,0.54,Medicine,3956
+HIST-1174,Pinewood Hills,Flood,1,3734,469.4,5,90.9,24.1,0.75,Medicine,1107
+HIST-1175,Pinewood Hills,Heatwave,5,17149,366.3,13,12.6,39.7,0.42,Drinking Water,213537
+HIST-1176,Pinewood Hills,Landslide,1,12443,379.4,24,71.3,26.3,0.65,Drinking Water,36720
+HIST-1177,Eastport Basin,Heatwave,2,13587,1806.5,19,3.3,41.4,0.79,Drinking Water,106851
+HIST-1178,Harborview Point,Cyclone,1,9376,1626.6,17,119.5,24.4,0.8,Medicine,1386
+HIST-1179,Harborview Point,Cyclone,3,33648,1773.0,12,109.7,35.5,,Medicine,11062
+HIST-1180,Harborview Point,Drought,2,22517,1602.8,6,0.0,38.4,0.74,Drinking Water,238833
+HIST-1181,Eastport Basin,Flood,5,46078,1605.9,19,209.9,28.7,0.2,Food,160913
+HIST-1182,Harborview Point,Cyclone,4,9722,1626.1,27,109.2,21.8,0.5,Food,29481
+HIST-1183,Highland Crest,Landslide,1,9523,321.3,30,243.1,,,Emergency Kits,1447
+HIST-1184,Meadowbrook Flats,Heatwave,2,9603,867.8,14,1.7,39.1,0.53,Emergency Kits,1571
+HIST-1185,Coastal Bay,Earthquake,2,9342,1413.4,16,11.6,35.2,0.7,Drinking Water,59787
+HIST-1186,Ironstone Ridge,Drought,5,26402,284.4,7,4.8,38.2,0.48,Food,123226
+HIST-1187,Harborview Point,Cyclone,4,46802,1683.7,22,198.4,27.6,0.29,Medicine,14881
+HIST-1188,Ironstone Ridge,Earthquake,3,21512,294.3,17,54.9,31.6,0.53,Medicine,7193
+HIST-1189,Pinewood Hills,Heatwave,3,9786,399.5,18,1.6,35.9,0.62,Drinking Water,69252
+HIST-1190,Northridge Valley,Earthquake,2,14751,609.2,13,78.3,27.1,0.65,Drinking Water,71339
+HIST-1191,Northridge Valley,Heatwave,4,15613,628.5,10,7.9,36.8,0.51,Medicine,6158
+HIST-1192,Coastal Bay,Landslide,2,20943,1438.1,4,104.1,19.4,0.7,Emergency Kits,10543
+HIST-1193,Suncrest Plains,Drought,3,17648,513.5,11,13.0,43.1,0.65,Drinking Water,189696
+HIST-1194,Highland Crest,Cyclone,3,19123,303.5,7,218.6,23.8,0.45,Medicine,7774
+HIST-1195,Riverbend Delta,Cyclone,3,9867,1127.0,25,205.1,25.5,0.53,Medicine,2315
+HIST-1196,Meadowbrook Flats,Heatwave,4,33555,850.8,27,2.0,43.2,0.68,Drinking Water,325984
+HIST-1197,Pinewood Hills,Earthquake,3,23489,495.3,25,33.6,20.8,0.59,Food,46887
+HIST-1198,Riverbend Delta,Cyclone,3,27493,1202.8,24,166.2,19.8,0.56,Food,71097
+HIST-1199,Northridge Valley,Cyclone,3,27049,570.3,13,131.7,23.3,0.51,Emergency Kits,9398
+HIST-1200,Ironstone Ridge,Heatwave,3,13347,276.3,19,2.9,44.1,0.77,Drinking Water,125625
+HIST-1201,Harborview Point,Cyclone,4,27828,1621.0,12,165.6,22.7,0.48,Food,114807
+HIST-1202,Pinewood Hills,Landslide,3,9971,432.6,13,329.1,26.3,0.3,Food,26005
+HIST-1203,Harborview Point,Earthquake,1,21521,1793.1,16,89.5,33.6,0.67,Drinking Water,90016
+HIST-1204,Coastal Bay,Landslide,1,5858,1372.8,6,135.3,18.9,0.62,Food,12485
+HIST-1205,Harborview Point,Cyclone,2,30222,1836.0,17,198.4,27.5,0.55,Emergency Kits,9295
+HIST-1206,Northridge Valley,Earthquake,2,14135,727.8,7,1.9,22.9,0.79,Food,37865
+HIST-1207,Ironstone Ridge,Heatwave,2,13440,289.9,6,4.6,39.4,0.91,Medicine,3830
+HIST-1208,Suncrest Plains,Drought,3,22661,496.2,14,0.6,32.0,0.66,Medicine,3837
+HIST-1209,Ironstone Ridge,Drought,3,19725,241.0,16,21.7,40.1,0.57,Medicine,3712
+HIST-1210,Meadowbrook Flats,Flood,1,3597,928.5,15,109.7,24.1,0.78,Emergency Kits,757
+HIST-1211,Eastport Basin,Flood,5,61342,1654.9,26,193.3,20.7,0.29,Medicine,26902
+HIST-1212,Northridge Valley,Earthquake,1,14593,527.2,12,10.8,20.2,0.75,Food,24770
+HIST-1213,Pinewood Hills,Drought,1,13799,426.1,22,3.0,38.8,0.84,Medicine,1617
+HIST-1214,Riverbend Delta,Landslide,4,23332,1342.6,15,217.6,31.7,0.33,Emergency Kits,10147
+HIST-1215,Coastal Bay,Cyclone,2,12498,,21,324.8,34.5,0.54,Food,28923
+HIST-1216,Coastal Bay,Cyclone,3,14157,1512.5,20,114.4,31.9,0.66,Drinking Water,95464
+HIST-1217,Pinewood Hills,Landslide,1,11271,425.2,8,93.0,32.5,0.83,Emergency Kits,3342
+HIST-1218,Highland Crest,Earthquake,1,8272,307.6,25,15.5,23.0,0.73,Drinking Water,25173
+HIST-1219,Coastal Bay,Flood,3,19377,1552.2,7,125.5,22.2,0.52,Food,64971
+HIST-1220,Harborview Point,Earthquake,2,20602,1804.1,30,9.8,10.0,0.57,Medicine,5393
+HIST-1221,Meadowbrook Flats,Heatwave,4,13486,952.8,12,0.8,37.3,0.52,Medicine,3996
+HIST-1222,Ironstone Ridge,Earthquake,2,18335,294.3,2,24.0,23.5,0.62,Food,41240
+HIST-1223,Coastal Bay,Cyclone,1,11356,1536.0,6,104.0,28.8,0.72,Food,22727
+HIST-1224,Pinewood Hills,Landslide,4,17793,388.1,30,202.8,27.4,0.23,Emergency Kits,4891
+HIST-1225,Harborview Point,Earthquake,5,25957,1777.0,9,22.1,15.5,0.39,Drinking Water,256273
+HIST-1226,Northridge Valley,Heatwave,3,29883,612.0,18,12.8,43.8,0.61,Medicine,7563
+HIST-1227,Meadowbrook Flats,Flood,3,23342,836.2,15,290.1,31.3,0.47,Emergency Kits,8798
+HIST-1228,Harborview Point,Cyclone,2,20365,1754.6,15,211.4,30.2,0.66,Food,53347
+HIST-1229,Eastport Basin,Heatwave,2,5857,1863.8,19,9.4,35.5,0.7,Emergency Kits,705
+HIST-1230,Ironstone Ridge,Drought,2,10557,287.5,9,13.6,34.6,0.65,Drinking Water,78325
+HIST-1231,Harborview Point,Cyclone,1,4492,1595.1,28,198.5,36.6,0.59,Emergency Kits,724
+HIST-1232,Harborview Point,Heatwave,4,43372,1545.2,11,0.5,36.8,0.62,Food,119072
+HIST-1233,Harborview Point,Cyclone,5,29559,1505.2,27,167.4,27.4,0.31,Drinking Water,233023
+HIST-1234,Pinewood Hills,Landslide,5,37493,394.1,30,185.9,26.2,0.2,Medicine,14681
+HIST-1235,Meadowbrook Flats,Flood,3,12013,828.9,30,110.6,32.4,0.56,Drinking Water,87276
+HIST-1236,Coastal Bay,Flood,2,14747,1705.6,28,72.0,29.9,0.58,Food,30802
+HIST-1237,Highland Crest,Earthquake,2,16658,343.7,5,14.7,20.9,0.64,Medicine,5947
+HIST-1238,Ironstone Ridge,Drought,3,21302,310.8,5,5.3,28.1,0.67,Medicine,5089
+HIST-1239,Riverbend Delta,Cyclone,5,28824,1368.2,16,114.0,21.1,0.37,Medicine,10586
+HIST-1240,Pinewood Hills,Flood,1,7014,414.8,7,74.2,26.7,0.84,Drinking Water,34292
+HIST-1241,Suncrest Plains,Heatwave,3,9339,508.7,15,1.2,35.4,0.75,Food,19590
+HIST-1242,Northridge Valley,Earthquake,2,16527,673.4,26,106.1,33.5,0.56,Food,36661
+HIST-1243,Meadowbrook Flats,Flood,3,21541,946.6,11,169.8,23.5,0.55,Medicine,7137
+HIST-1244,Ironstone Ridge,Drought,5,17239,278.2,4,15.1,38.8,0.42,Medicine,6595
+HIST-1245,Ironstone Ridge,Heatwave,3,9788,282.9,14,7.5,36.8,0.59,Food,18803
+HIST-1246,Ironstone Ridge,Drought,4,8674,289.7,13,7.5,,0.6,Drinking Water,87759
+HIST-1247,Highland Crest,Earthquake,5,17283,291.1,2,8.3,19.0,0.29,Drinking Water,159552
+HIST-1248,Ironstone Ridge,Drought,4,7912,239.3,26,7.9,33.3,0.57,Medicine,1549
+HIST-1249,Northridge Valley,Earthquake,4,34040,615.2,27,41.5,31.2,0.36,Emergency Kits,8421
+HIST-1250,Ironstone Ridge,Drought,2,5651,283.5,2,1.3,36.1,0.63,Food,17337
+HIST-1251,Riverbend Delta,Cyclone,1,15898,1241.3,9,217.4,24.6,0.69,Medicine,4340
+HIST-1252,Northridge Valley,Landslide,5,32364,637.5,27,254.7,32.0,0.2,Emergency Kits,9926
+HIST-1253,Highland Crest,Landslide,4,19487,281.6,13,220.8,26.9,0.29,Drinking Water,127111
+HIST-1254,Suncrest Plains,Heatwave,4,19392,536.0,14,5.7,30.6,0.59,Emergency Kits,4068
+HIST-1255,Ironstone Ridge,Heatwave,2,13934,273.0,21,1.7,42.1,0.76,Emergency Kits,1467
+HIST-1256,Riverbend Delta,Cyclone,5,14648,1347.1,13,190.4,18.3,0.33,Emergency Kits,8810
+HIST-1257,Riverbend Delta,Cyclone,4,35045,1138.0,3,238.5,30.0,0.41,Emergency Kits,33667
+HIST-1258,Eastport Basin,Heatwave,1,8566,1546.8,16,1.5,35.3,0.83,Food,11621
+HIST-1259,Coastal Bay,Cyclone,4,39523,1258.1,30,145.9,22.1,0.42,Drinking Water,264541
+HIST-1260,Suncrest Plains,Cyclone,3,19004,443.2,29,209.2,24.4,0.47,Medicine,4827
+HIST-1261,Meadowbrook Flats,Landslide,4,30787,868.2,10,94.8,23.4,0.28,Emergency Kits,14048
+HIST-1262,Pinewood Hills,Landslide,1,4362,416.1,4,336.1,,0.53,Food,7839
+HIST-1263,Highland Crest,Landslide,1,10049,256.0,17,249.9,28.8,0.67,Food,13685
+HIST-1264,Coastal Bay,Flood,2,7192,1503.2,24,,31.4,0.66,Food,14029
+HIST-1265,Meadowbrook Flats,Flood,5,23437,906.0,9,180.6,22.0,0.2,Food,103888
+HIST-1266,Coastal Bay,Cyclone,4,43162,1270.2,27,211.5,25.4,0.28,Drinking Water,271765
+HIST-1267,Highland Crest,Earthquake,4,27333,303.7,12,10.7,19.7,0.35,Drinking Water,196336
+HIST-1268,Ironstone Ridge,Earthquake,5,33805,302.4,24,43.3,21.6,0.27,Food,130873
+HIST-1269,Suncrest Plains,Cyclone,5,21699,525.2,2,123.0,27.4,0.35,Drinking Water,237285
+HIST-1270,Highland Crest,Earthquake,3,11584,365.6,28,27.2,25.4,0.52,Emergency Kits,3143
+HIST-1271,Riverbend Delta,Earthquake,2,18537,,8,36.6,18.4,0.73,Emergency Kits,8757
+HIST-1272,Suncrest Plains,Drought,4,18589,467.4,21,7.7,29.4,0.52,Drinking Water,163665
+HIST-1273,Meadowbrook Flats,Flood,4,17258,846.6,11,137.9,25.7,0.46,Food,60793
+HIST-1274,Coastal Bay,Landslide,1,15510,1624.9,11,118.8,26.4,0.71,Medicine,3368
+HIST-1275,Coastal Bay,Drought,5,24434,1572.1,4,20.5,38.9,0.41,Food,129633
+HIST-1276,Coastal Bay,Cyclone,1,10700,1333.5,11,95.6,24.3,0.79,Medicine,1880
+HIST-1277,Ironstone Ridge,Landslide,4,25233,309.3,12,286.3,33.2,0.2,Emergency Kits,10470
+HIST-1278,Pinewood Hills,Landslide,2,13289,420.8,29,141.1,24.3,0.62,Drinking Water,49768
+HIST-1279,Harborview Point,Cyclone,2,21380,1784.4,21,169.1,29.3,0.64,Food,49283
+HIST-1280,Highland Crest,Earthquake,2,7704,298.5,3,46.7,35.2,0.59,Drinking Water,50151
+HIST-1281,Coastal Bay,Landslide,5,43951,1504.3,18,195.6,31.0,0.2,Emergency Kits,20925
+HIST-1282,Eastport Basin,Flood,3,27552,1542.0,3,137.5,24.2,0.56,Medicine,10961
+HIST-1283,Suncrest Plains,Drought,3,20595,499.6,6,1.2,32.8,0.71,Emergency Kits,4950
+HIST-1284,Coastal Bay,Heatwave,3,20720,1715.2,24,6.5,38.0,0.66,Medicine,5616
+HIST-1285,Highland Crest,Landslide,3,17032,334.2,17,153.0,30.5,0.54,Emergency Kits,5290
+HIST-1286,Meadowbrook Flats,Heatwave,4,13494,793.4,13,6.0,37.7,0.48,Emergency Kits,3188
+HIST-1287,Riverbend Delta,Heatwave,5,47246,1324.3,11,1.6,38.5,0.41,Medicine,21078
+HIST-1288,Highland Crest,Earthquake,5,21996,298.6,17,39.1,18.3,0.24,Emergency Kits,9857
+HIST-1289,Northridge Valley,Landslide,3,8980,580.6,5,250.5,28.0,0.46,Drinking Water,58054
+HIST-1290,Northridge Valley,Drought,5,21039,568.4,5,14.2,33.6,0.31,Emergency Kits,8528
+HIST-1291,Coastal Bay,Flood,3,14490,1527.2,24,82.1,22.1,0.67,Drinking Water,90300
+HIST-1292,Ironstone Ridge,Drought,4,28652,263.7,28,9.3,34.4,0.6,Emergency Kits,3750
+HIST-1293,Meadowbrook Flats,Heatwave,3,15597,887.3,15,1.6,37.0,0.62,Drinking Water,140423
+HIST-1294,Ironstone Ridge,Heatwave,4,24832,274.5,3,5.2,36.3,0.42,Drinking Water,278192
+HIST-1295,Pinewood Hills,Drought,2,18122,385.9,4,7.6,38.9,0.64,Medicine,4046
+HIST-1296,Highland Crest,Cyclone,5,20238,320.4,24,249.1,24.3,0.25,Drinking Water,173508
+HIST-1297,Ironstone Ridge,Heatwave,2,4840,278.4,28,5.9,39.5,0.63,Food,5915
+HIST-1298,Highland Crest,Heatwave,4,25571,287.6,2,1.0,37.3,0.57,Medicine,9853
+HIST-1299,Ironstone Ridge,Drought,3,16703,283.4,19,2.8,36.1,0.62,Drinking Water,164534
+HIST-1300,Highland Crest,Landslide,3,16852,298.9,30,178.3,29.1,0.43,Medicine,4454
+HIST-1301,Suncrest Plains,Heatwave,2,19845,509.4,16,0.6,38.9,0.81,Emergency Kits,2428
+HIST-1302,Northridge Valley,Drought,3,17189,515.7,4,0.4,42.2,0.65,Drinking Water,192347
+HIST-1303,Highland Crest,Landslide,2,9865,291.4,10,172.9,19.5,0.55,Medicine,2829
+HIST-1304,Highland Crest,Heatwave,4,20789,376.5,20,4.3,32.6,0.52,Drinking Water,202410
+HIST-1305,Highland Crest,Earthquake,4,26907,296.5,26,44.5,22.4,0.44,Emergency Kits,7602
+HIST-1306,Eastport Basin,Earthquake,1,11314,1878.9,18,62.3,20.5,0.82,Medicine,1806
+HIST-1307,Suncrest Plains,Heatwave,3,17677,487.3,8,4.8,44.7,0.62,Medicine,8120
+HIST-1308,Suncrest Plains,Heatwave,3,17581,469.0,27,1.0,32.9,0.54,Drinking Water,114999
+HIST-1309,Harborview Point,Cyclone,2,13754,1744.6,25,103.4,,0.69,Medicine,2692
+HIST-1310,Suncrest Plains,Heatwave,2,9086,514.1,7,6.9,41.0,0.73,Medicine,3034
+HIST-1311,Harborview Point,Drought,1,7493,1687.3,19,0.9,35.7,0.8,Medicine,947
+HIST-1312,Suncrest Plains,Heatwave,4,5935,514.7,17,7.4,40.9,0.49,Drinking Water,60269
+HIST-1313,Meadowbrook Flats,Flood,4,18746,930.6,19,164.5,29.1,0.35,Food,65415
+HIST-1314,Pinewood Hills,Earthquake,1,2915,420.0,18,58.6,14.7,0.62,Emergency Kits,628
+HIST-1315,Riverbend Delta,Flood,4,16361,1429.0,17,220.2,26.7,0.54,Food,48870
+HIST-1316,Meadowbrook Flats,Heatwave,4,13340,832.1,13,8.4,40.3,0.61,Medicine,4246
+HIST-1317,Riverbend Delta,Landslide,4,41472,1122.5,7,237.7,29.3,0.25,Drinking Water,395474
+HIST-1318,Ironstone Ridge,Heatwave,4,23933,282.8,30,2.9,35.8,0.44,Food,43933
+HIST-1319,Eastport Basin,Heatwave,3,39220,1751.7,2,0.4,42.7,0.77,Emergency Kits,13445
+HIST-1320,Eastport Basin,Heatwave,4,21304,1694.6,17,0.9,41.6,0.56,Drinking Water,309623
+HIST-1321,Pinewood Hills,Landslide,4,19207,391.3,14,86.9,33.2,0.39,Food,56143
+HIST-1322,Ironstone Ridge,Drought,3,14092,272.3,4,3.1,39.9,0.65,Drinking Water,141451
+HIST-1323,Coastal Bay,Flood,1,4366,1357.3,13,173.6,24.9,0.66,Drinking Water,21457
+HIST-1324,Suncrest Plains,Drought,3,13749,493.8,10,23.0,43.5,0.63,Emergency Kits,2921
+HIST-1325,Suncrest Plains,Heatwave,5,34113,473.5,16,0.3,36.3,0.43,Emergency Kits,7435
+HIST-1326,Riverbend Delta,Cyclone,2,22861,1240.2,6,179.8,26.1,0.68,Emergency Kits,10908
+HIST-1327,Pinewood Hills,Landslide,3,10876,435.3,5,94.4,28.8,0.35,Emergency Kits,5374
+HIST-1328,Ironstone Ridge,Drought,3,12951,242.6,26,26.3,33.0,0.64,Food,31298
+HIST-1329,Pinewood Hills,Drought,4,9148,393.0,13,1.9,36.8,0.53,Medicine,2446
+HIST-1330,Riverbend Delta,Heatwave,2,19441,1244.5,8,2.2,39.3,0.82,Medicine,5960
+HIST-1331,Ironstone Ridge,Drought,5,29972,281.8,15,7.4,31.4,0.38,Food,111464
+HIST-1332,Ironstone Ridge,Drought,1,3520,269.3,8,6.3,37.0,0.91,Medicine,595
+HIST-1333,Eastport Basin,Flood,2,24825,2093.2,28,58.7,26.5,0.73,Medicine,4600
+HIST-1334,Harborview Point,Earthquake,4,35383,1504.3,24,9.9,18.6,0.3,Emergency Kits,13366
+HIST-1335,Pinewood Hills,Landslide,3,12784,429.4,24,131.5,28.2,0.41,Medicine,3104
+HIST-1336,Pinewood Hills,Landslide,5,17575,420.2,16,231.2,23.7,0.2,Food,67088
+HIST-1337,Harborview Point,Cyclone,4,37707,1851.3,22,183.3,29.6,0.35,Drinking Water,283135
+HIST-1338,Meadowbrook Flats,Flood,4,36704,,27,192.8,14.6,0.31,Drinking Water,261344
+HIST-1339,Riverbend Delta,Flood,3,33757,1434.2,26,157.8,26.6,0.5,Medicine,10078
+HIST-1340,Coastal Bay,Flood,4,30826,1588.6,9,156.4,22.1,0.51,Medicine,15339
+HIST-1341,Suncrest Plains,Cyclone,5,28852,470.9,20,271.0,21.8,0.2,Emergency Kits,13762
+HIST-1342,Riverbend Delta,Cyclone,4,21186,1177.9,18,168.7,31.8,0.47,Emergency Kits,8822
+HIST-1343,Northridge Valley,Landslide,3,5647,649.5,13,122.2,25.3,0.4,Food,13289
+HIST-1344,Pinewood Hills,Drought,4,9548,404.0,16,45.0,29.9,0.52,Medicine,1695
+HIST-1345,Coastal Bay,Flood,2,11632,,3,211.4,32.4,0.45,Emergency Kits,7804
+HIST-1346,Highland Crest,Earthquake,1,5323,301.1,10,42.8,19.5,0.77,Drinking Water,19238
+HIST-1347,Northridge Valley,Landslide,3,28042,696.1,19,143.2,28.4,0.37,Emergency Kits,8612
+HIST-1348,Pinewood Hills,Landslide,4,30309,383.7,6,197.4,32.2,0.26,Emergency Kits,23088
+HIST-1349,Meadowbrook Flats,Heatwave,3,14618,888.9,14,0.9,35.4,0.53,Emergency Kits,2630
+HIST-1350,Suncrest Plains,Drought,3,27944,397.8,27,4.2,35.5,0.65,Emergency Kits,2636
+HIST-1351,Pinewood Hills,Earthquake,1,12292,369.8,28,17.0,23.0,0.66,Food,17846
+HIST-1352,Harborview Point,Landslide,4,39746,1668.3,7,152.3,25.9,0.34,Emergency Kits,24494
+HIST-1353,Pinewood Hills,Landslide,4,7701,377.7,27,248.6,26.5,0.24,Emergency Kits,1949
+HIST-1354,Pinewood Hills,Drought,1,8026,405.9,29,1.4,45.2,0.82,Emergency Kits,562
+HIST-1355,Highland Crest,Earthquake,5,9019,292.3,15,23.7,31.7,0.35,Medicine,3520
+HIST-1356,Highland Crest,Earthquake,3,21093,337.7,14,,21.3,0.48,Emergency Kits,8365
+HIST-1357,Riverbend Delta,Cyclone,3,22837,1313.0,4,133.8,29.9,0.5,Medicine,8284
+HIST-1358,Eastport Basin,Flood,4,16773,2137.4,10,142.8,24.2,0.39,Emergency Kits,7964
+HIST-1359,Ironstone Ridge,Drought,5,13310,241.5,27,1.3,31.9,0.44,Medicine,3577
+HIST-1360,Meadowbrook Flats,Heatwave,4,13861,855.7,24,7.5,40.1,0.37,Medicine,4066
+HIST-1361,Meadowbrook Flats,Earthquake,4,23794,846.5,10,6.2,27.3,0.35,Medicine,9864
+HIST-1362,Harborview Point,Earthquake,2,14760,1642.1,11,31.7,23.2,0.66,Emergency Kits,6002
+HIST-1363,Harborview Point,Cyclone,3,14534,1808.5,28,172.9,31.2,0.52,Emergency Kits,3608
+HIST-1364,Eastport Basin,Flood,4,12483,1846.4,11,132.2,23.6,0.28,Food,41826
+HIST-1365,Meadowbrook Flats,Heatwave,3,29031,861.1,2,2.0,38.8,0.63,Drinking Water,360819
+HIST-1366,Eastport Basin,Flood,3,11249,1979.6,30,272.6,23.4,0.38,Medicine,4159
+HIST-1367,Highland Crest,Earthquake,1,8768,313.3,25,21.2,23.5,0.67,Emergency Kits,1250
+HIST-1368,Suncrest Plains,Drought,3,12962,517.1,15,3.1,33.7,0.75,Medicine,2219
+HIST-1369,Harborview Point,Earthquake,3,38119,1695.6,24,46.5,22.2,0.5,Medicine,12504
+HIST-1370,Riverbend Delta,Flood,1,4081,1322.3,27,188.4,24.2,0.82,Drinking Water,13464
+HIST-1371,Ironstone Ridge,Drought,3,20291,296.4,25,4.8,29.0,0.8,Drinking Water,127106
+HIST-1372,Meadowbrook Flats,Flood,2,18355,939.2,30,123.8,24.6,0.65,Food,31455
+HIST-1373,Riverbend Delta,Flood,5,48899,1316.4,7,140.9,35.6,0.24,Drinking Water,647190
+HIST-1374,Riverbend Delta,Flood,1,4751,1285.1,13,169.9,,0.82,Medicine,1163
+HIST-1375,Eastport Basin,Flood,4,27605,2099.6,3,221.4,28.7,0.35,Food,117185
+HIST-1376,Harborview Point,Cyclone,4,36719,1907.4,1,205.4,27.3,0.53,Drinking Water,360497
+HIST-1377,Suncrest Plains,Drought,4,12908,461.0,20,3.4,33.6,0.51,Drinking Water,143826
+HIST-1378,Coastal Bay,Cyclone,3,33484,1644.7,20,193.2,30.9,0.62,Drinking Water,230287
+HIST-1379,Suncrest Plains,Drought,1,11981,515.4,1,4.3,36.4,0.79,Medicine,1759
+HIST-1380,Coastal Bay,Cyclone,3,33588,1579.1,6,98.9,23.2,0.67,Emergency Kits,17624
+HIST-1381,Harborview Point,Cyclone,5,24564,1784.9,13,255.7,,0.3,Food,115217
+HIST-1382,Northridge Valley,Earthquake,5,34644,573.2,18,15.0,31.4,0.23,Drinking Water,304349
+HIST-1383,Eastport Basin,Flood,4,51149,,25,148.3,18.5,0.3,Emergency Kits,17173
+HIST-1384,Pinewood Hills,Drought,2,9367,419.8,2,4.7,31.3,0.79,Emergency Kits,2609
+HIST-1385,Riverbend Delta,Flood,2,23580,1415.8,27,169.1,24.7,0.67,Food,47316
+HIST-1386,Northridge Valley,Cyclone,4,19441,610.1,24,344.3,17.6,0.37,Drinking Water,135733
+HIST-1387,Ironstone Ridge,Earthquake,4,24194,276.1,21,30.1,24.9,0.35,Drinking Water,140233
+HIST-1388,Ironstone Ridge,Cyclone,1,11938,283.5,20,102.4,22.0,0.85,Drinking Water,42675
+HIST-1389,Coastal Bay,Landslide,1,9154,1455.6,29,243.7,25.6,0.64,Emergency Kits,1642
+HIST-1390,Meadowbrook Flats,Heatwave,4,36566,942.7,10,3.4,40.8,0.59,Drinking Water,465324
+HIST-1391,Riverbend Delta,Landslide,4,9144,1148.5,19,192.4,26.5,0.2,Food,32391
+HIST-1392,Meadowbrook Flats,Heatwave,3,20264,908.8,12,1.6,41.8,0.64,Emergency Kits,3669
+HIST-1393,Northridge Valley,Landslide,3,20754,693.2,20,190.2,33.4,0.52,Emergency Kits,5512
+HIST-1394,Coastal Bay,Cyclone,3,31278,1518.6,21,192.2,34.1,0.53,Drinking Water,267432
+HIST-1395,Harborview Point,Cyclone,5,57472,1566.6,27,170.9,21.2,0.26,Medicine,21535
+HIST-1396,Northridge Valley,Earthquake,4,21182,598.5,15,30.5,29.1,0.37,Emergency Kits,8766
+HIST-1397,Eastport Basin,Heatwave,3,27748,1664.2,21,10.1,38.0,0.7,Food,58608
+HIST-1398,Pinewood Hills,Landslide,3,6776,379.6,12,123.6,30.6,0.61,Emergency Kits,2376
+HIST-1399,Ironstone Ridge,Drought,4,13686,302.3,8,4.4,32.6,0.35,Medicine,4181
+HIST-1400,Eastport Basin,Cyclone,4,13518,1937.4,9,159.0,21.5,0.46,Drinking Water,119184
+HIST-1401,Ironstone Ridge,Drought,3,8960,296.1,5,15.2,36.6,0.71,Emergency Kits,2659
+HIST-1402,Eastport Basin,Flood,2,10176,2032.9,9,112.9,24.3,0.66,Drinking Water,57934
+HIST-1403,Northridge Valley,Landslide,3,7169,698.9,26,131.3,24.8,0.42,Medicine,1652
+HIST-1404,Suncrest Plains,Cyclone,4,12631,579.9,2,186.6,25.4,0.36,Medicine,5406
+HIST-1405,Pinewood Hills,Earthquake,4,24881,409.7,13,18.3,25.8,0.41,Medicine,8809
+HIST-1406,Meadowbrook Flats,Heatwave,3,6231,923.2,19,9.0,37.4,0.67,Medicine,1216
+HIST-1407,Harborview Point,Earthquake,5,56378,1568.0,2,14.3,18.9,0.31,Emergency Kits,59717
+HIST-1408,Harborview Point,Earthquake,2,6895,1407.7,6,,18.8,0.67,Food,21833
+HIST-1409,Suncrest Plains,Drought,1,6839,546.8,30,1.9,31.1,0.85,Food,11516
+HIST-1410,Northridge Valley,Flood,5,13825,596.8,21,134.0,30.5,0.33,Emergency Kits,4520
+HIST-1411,Highland Crest,Landslide,5,11229,298.6,14,136.6,33.6,0.21,Drinking Water,104525
+HIST-1412,Pinewood Hills,Landslide,2,4655,399.6,12,193.1,34.0,0.63,Food,9365
+HIST-1413,Suncrest Plains,Earthquake,4,14086,527.4,24,7.7,25.0,,Emergency Kits,3934
+HIST-1414,Ironstone Ridge,Earthquake,3,5730,290.2,27,16.3,28.4,0.52,Drinking Water,31057
+HIST-1415,Eastport Basin,Heatwave,3,15458,1810.2,8,3.9,38.8,0.54,Medicine,5323
+HIST-1416,Coastal Bay,Flood,2,17964,1284.8,3,181.1,25.0,0.63,Drinking Water,111005
+HIST-1417,Ironstone Ridge,Heatwave,1,6642,276.2,16,2.0,37.3,0.94,Drinking Water,43829
+HIST-1418,Ironstone Ridge,Drought,4,29329,288.1,21,5.6,36.6,0.52,Medicine,5440
+HIST-1419,Harborview Point,Earthquake,4,22614,1749.0,21,32.2,26.2,0.44,Food,64078
+HIST-1420,Pinewood Hills,Earthquake,2,14084,338.9,20,24.6,26.8,0.73,Drinking Water,61602
+HIST-1421,Coastal Bay,Flood,5,22624,1557.9,6,167.0,24.9,0.31,Drinking Water,217888
+HIST-1422,Meadowbrook Flats,Flood,2,23772,787.4,2,380.0,27.1,0.53,Emergency Kits,12230
+HIST-1423,Northridge Valley,Landslide,4,12081,591.8,7,192.7,26.2,0.23,Food,44198
+HIST-1424,Coastal Bay,Drought,4,46547,1560.2,19,9.9,31.5,0.52,Food,152588
+HIST-1425,Ironstone Ridge,Heatwave,5,28653,,13,5.3,38.7,0.31,Emergency Kits,7685
+HIST-1426,Highland Crest,Landslide,4,29496,287.5,21,111.0,22.8,0.2,Food,91269
+HIST-1427,Eastport Basin,Heatwave,4,11033,1753.7,8,7.7,42.0,0.51,Food,32680
+HIST-1428,Pinewood Hills,Landslide,4,30973,402.2,12,202.0,34.8,0.34,Medicine,13481
+HIST-1429,Riverbend Delta,Flood,2,6815,1309.6,10,51.3,27.9,0.6,Food,17652
+HIST-1430,Riverbend Delta,Cyclone,2,20400,1093.9,5,72.6,32.4,0.6,Drinking Water,127281
+HIST-1431,Coastal Bay,Flood,4,46498,1557.3,6,267.4,32.3,0.43,Food,206473
+HIST-1432,Eastport Basin,Cyclone,3,15384,1821.7,19,269.0,26.3,0.43,Food,43788
+HIST-1433,Highland Crest,Earthquake,3,10461,325.3,4,9.7,25.4,0.5,Emergency Kits,6653
+HIST-1434,Meadowbrook Flats,Flood,5,22715,871.6,19,169.9,19.2,0.34,Food,98081
+HIST-1435,Ironstone Ridge,Drought,4,15270,293.4,26,22.6,34.1,0.34,Medicine,2848
+HIST-1436,Riverbend Delta,Flood,1,17664,1016.2,14,234.7,,0.67,Emergency Kits,3653
+HIST-1437,Highland Crest,Landslide,5,15160,310.4,16,227.6,23.5,0.2,Medicine,6460
+HIST-1438,Ironstone Ridge,Drought,4,7977,296.4,1,3.7,36.6,0.52,Medicine,2183
+HIST-1439,Coastal Bay,Flood,3,22503,1451.6,24,,19.6,0.56,Food,55018
+HIST-1440,Pinewood Hills,Landslide,1,8915,418.5,29,139.5,22.9,0.64,Food,12125
+HIST-1441,Northridge Valley,Earthquake,4,29282,562.9,24,,22.6,0.43,Food,82124
+HIST-1442,Suncrest Plains,Heatwave,3,15227,461.4,18,7.0,39.5,0.63,Medicine,3538
+HIST-1443,Meadowbrook Flats,Heatwave,2,12949,858.0,5,2.9,34.4,0.74,Food,25737
+HIST-1444,Northridge Valley,Landslide,4,24723,599.2,23,176.8,21.6,0.35,Medicine,8340
+HIST-1445,Suncrest Plains,Cyclone,4,28479,464.7,4,163.0,24.4,0.38,Medicine,14520
+HIST-1446,Suncrest Plains,Heatwave,3,24109,474.8,26,6.6,37.6,0.66,Medicine,4937
+HIST-1447,Eastport Basin,Flood,4,38340,1917.6,17,220.8,28.1,0.29,Food,120888
+HIST-1448,Harborview Point,Cyclone,1,6352,1555.4,1,137.0,27.6,0.76,Emergency Kits,3054
+HIST-1449,Northridge Valley,Flood,5,18269,681.3,23,310.0,30.9,0.2,Medicine,7665
+HIST-1450,Suncrest Plains,Heatwave,3,21504,565.2,22,0.4,38.1,0.46,Drinking Water,169632
+HIST-1451,Coastal Bay,Flood,5,46737,1373.7,9,153.3,21.7,0.48,Food,208535
+HIST-1452,Riverbend Delta,Cyclone,4,39724,1161.8,24,151.1,21.6,0.48,Drinking Water,258184
+HIST-1453,Pinewood Hills,Drought,1,4394,388.1,3,3.9,34.1,0.9,Medicine,760
+HIST-1454,Meadowbrook Flats,Flood,1,12815,842.8,8,206.4,25.8,0.71,Drinking Water,63840
+HIST-1455,Eastport Basin,Flood,3,33495,2020.2,16,213.9,30.8,0.54,Food,101454
+HIST-1456,Riverbend Delta,Cyclone,3,6440,1203.5,1,275.7,27.2,0.33,Drinking Water,55672
+HIST-1457,Highland Crest,Drought,5,37015,295.8,28,2.2,31.9,0.34,Drinking Water,378493
+HIST-1458,Riverbend Delta,Heatwave,3,19242,1356.6,27,19.9,37.0,0.64,Medicine,4347
+HIST-1459,Highland Crest,Landslide,4,14063,347.2,30,205.7,27.9,0.26,Food,38920
+HIST-1460,Northridge Valley,Flood,3,19975,550.8,14,,20.1,0.51,Medicine,4860
+HIST-1461,Coastal Bay,Earthquake,4,8928,1679.7,6,22.0,28.8,0.44,Food,32780
+HIST-1462,Coastal Bay,Cyclone,5,25685,1634.2,4,162.9,21.2,0.28,Food,147664
+HIST-1463,Riverbend Delta,Heatwave,1,14408,1118.2,1,12.0,40.4,0.77,Drinking Water,114987
+HIST-1464,Northridge Valley,Landslide,1,7596,656.6,11,44.0,24.2,0.69,Food,12992
+HIST-1465,Highland Crest,Heatwave,4,26628,315.4,30,5.1,41.3,0.59,Drinking Water,264897
+HIST-1466,Eastport Basin,Heatwave,5,15725,1997.4,26,1.1,38.4,0.39,Medicine,5920
+HIST-1467,Northridge Valley,Landslide,1,8847,613.3,19,66.6,23.3,0.71,Drinking Water,27522
+HIST-1468,Coastal Bay,Cyclone,3,37974,1497.5,26,153.2,28.1,0.61,Drinking Water,183935
+HIST-1469,Harborview Point,Flood,1,16972,1478.5,9,87.2,30.1,0.82,Medicine,4092
+HIST-1470,Eastport Basin,Cyclone,3,9770,1592.3,8,162.7,,0.59,Drinking Water,75888
+HIST-1471,Meadowbrook Flats,Flood,2,18637,798.5,8,137.3,20.4,0.65,Food,41802
+HIST-1472,Coastal Bay,Cyclone,2,15622,1460.1,9,120.7,34.4,0.54,Medicine,5364
+HIST-1473,Pinewood Hills,Earthquake,3,9756,399.4,3,15.8,18.8,0.61,Medicine,3666
+HIST-1474,Coastal Bay,Flood,5,13070,1340.2,16,281.3,28.6,0.2,Food,51311
+HIST-1475,Ironstone Ridge,Earthquake,1,7312,256.5,22,13.4,21.4,0.84,Emergency Kits,1138
+HIST-1476,Ironstone Ridge,Earthquake,3,18479,321.5,23,20.0,20.2,0.62,Food,44435
+HIST-1477,Harborview Point,Earthquake,3,31932,1473.5,2,27.8,27.9,0.58,Medicine,14990
+HIST-1478,Meadowbrook Flats,Cyclone,5,34034,753.9,18,173.8,26.6,0.24,Emergency Kits,15706
+HIST-1479,Ironstone Ridge,Drought,2,17251,288.8,9,9.9,30.9,,Drinking Water,114960
+HIST-1480,Meadowbrook Flats,Flood,4,28141,849.6,8,202.5,30.3,0.33,Drinking Water,293801
+HIST-1481,Suncrest Plains,Heatwave,5,38347,564.4,16,6.1,39.1,0.35,Emergency Kits,7560
+HIST-1482,Eastport Basin,Flood,5,19230,1953.6,10,157.7,25.3,0.21,Drinking Water,255604
+HIST-1483,Northridge Valley,Flood,1,6982,512.5,20,80.3,23.7,0.93,Food,10797
+HIST-1484,Ironstone Ridge,Heatwave,1,9427,284.7,20,10.7,38.2,0.88,Drinking Water,48825
+HIST-1485,Suncrest Plains,Drought,1,7323,536.8,27,5.1,39.7,0.97,Medicine,1028
+HIST-1486,Highland Crest,Landslide,4,29025,317.8,20,214.0,22.6,0.25,Emergency Kits,9602
+HIST-1487,Coastal Bay,Cyclone,5,49247,1492.4,21,212.7,22.7,0.32,Emergency Kits,22543
+HIST-1488,Northridge Valley,Landslide,3,5376,592.1,25,211.1,,0.47,Drinking Water,34622
+HIST-1489,Riverbend Delta,Cyclone,3,17268,1174.9,23,291.3,28.3,0.36,Emergency Kits,5962
+HIST-1490,Pinewood Hills,Landslide,1,6767,483.3,18,80.8,25.9,0.68,Drinking Water,19519
+HIST-1491,Pinewood Hills,Landslide,4,9396,385.2,15,171.8,28.1,0.4,Food,29591
+HIST-1492,Riverbend Delta,Flood,4,33872,1338.7,2,139.7,20.3,0.34,Drinking Water,319199
+HIST-1493,Ironstone Ridge,Drought,3,21474,253.5,14,4.7,32.7,0.5,Food,63407
+HIST-1494,Suncrest Plains,Drought,3,10543,420.8,18,4.4,33.8,0.66,Drinking Water,105493
+HIST-1495,Meadowbrook Flats,Heatwave,5,20839,876.6,13,5.2,39.3,0.32,Food,67014
+HIST-1496,Suncrest Plains,Heatwave,4,18515,492.6,18,2.9,38.9,0.53,Medicine,4572
+HIST-1497,Suncrest Plains,Drought,5,38303,548.0,12,6.3,30.4,0.51,Emergency Kits,11053
+HIST-1498,Northridge Valley,Flood,4,21292,478.0,30,229.2,21.4,0.35,Emergency Kits,5113
+HIST-1499,Meadowbrook Flats,Flood,1,8248,952.2,28,69.2,31.6,0.83,Food,12362
+HIST-1500,Pinewood Hills,Earthquake,4,28506,445.9,20,5.8,29.6,0.41,Emergency Kits,9455
+HIST-1501,Ironstone Ridge,Cyclone,4,31522,336.6,2,223.2,26.5,,Food,110370
+HIST-1502,Pinewood Hills,Drought,5,34077,397.8,25,20.1,31.4,0.32,Drinking Water,360735
+HIST-1503,Highland Crest,Landslide,3,10445,315.8,30,125.8,26.0,0.42,Medicine,2859
+HIST-1504,Ironstone Ridge,Heatwave,4,16848,290.2,20,2.2,38.5,0.37,Emergency Kits,2783
+HIST-1505,Riverbend Delta,Heatwave,4,42118,1103.4,13,5.4,36.9,0.45,Food,116494
+HIST-1506,Riverbend Delta,Cyclone,4,12711,1132.6,4,171.8,,0.39,Medicine,7224
+HIST-1507,Riverbend Delta,Heatwave,4,20047,1370.1,10,8.4,31.8,0.5,Emergency Kits,5647
+HIST-1508,Northridge Valley,Landslide,4,7081,584.5,11,125.7,27.7,0.38,Emergency Kits,3358
+HIST-1509,Coastal Bay,Heatwave,3,31891,1349.7,10,2.6,44.5,0.55,Medicine,11896
+HIST-1510,Riverbend Delta,Flood,1,9816,1239.4,14,100.1,25.2,0.77,Drinking Water,45284
+HIST-1511,Eastport Basin,Landslide,2,13680,1772.6,1,78.6,33.9,0.44,Drinking Water,102778
+HIST-1512,Suncrest Plains,Drought,3,20037,547.0,29,5.4,27.6,0.53,Emergency Kits,2351
+HIST-1513,Riverbend Delta,Flood,3,22902,1110.8,19,140.0,24.1,0.42,Emergency Kits,6174
+HIST-1514,Suncrest Plains,Drought,4,19681,,4,23.8,38.6,0.52,Emergency Kits,6666
+HIST-1515,Eastport Basin,Flood,3,11985,2162.5,23,300.3,31.0,0.42,Medicine,3981
+HIST-1516,Highland Crest,Landslide,1,10825,287.6,13,96.7,19.6,0.73,Emergency Kits,2362
+HIST-1517,Ironstone Ridge,Heatwave,2,18052,256.3,12,4.4,38.4,0.76,Emergency Kits,2973
+HIST-1518,Coastal Bay,Cyclone,4,38189,1338.1,29,143.3,30.1,0.44,Drinking Water,261959
+HIST-1519,Meadowbrook Flats,Flood,5,13615,900.9,19,206.7,31.7,0.36,Drinking Water,142882
+HIST-1520,Harborview Point,Earthquake,2,30390,1627.8,27,65.0,20.2,0.66,Emergency Kits,6107
+HIST-1521,Coastal Bay,Flood,2,29529,1600.1,11,249.9,26.5,0.42,Medicine,9011
+HIST-1522,Suncrest Plains,Heatwave,1,5482,531.7,15,3.0,44.0,0.88,Emergency Kits,549
+HIST-1523,Riverbend Delta,Cyclone,4,18197,1312.4,25,94.0,25.8,0.42,Medicine,5167
+HIST-1524,Suncrest Plains,Drought,3,17331,395.4,3,1.6,33.9,0.72,Medicine,4697
+HIST-1525,Pinewood Hills,Earthquake,2,4850,362.3,2,12.1,29.7,0.68,Food,12217
+HIST-1526,Coastal Bay,Cyclone,5,29204,1704.6,25,119.4,25.4,0.22,Emergency Kits,10656
+HIST-1527,Ironstone Ridge,Heatwave,3,9070,240.0,8,0.6,43.1,0.66,Emergency Kits,1965
+HIST-1528,Pinewood Hills,Flood,3,5842,403.9,11,204.7,27.5,0.48,Emergency Kits,2435
+HIST-1529,Pinewood Hills,Landslide,4,9662,426.8,14,147.9,19.3,0.32,Drinking Water,62412
+HIST-1530,Riverbend Delta,Cyclone,4,45304,1205.1,10,380.0,26.8,0.26,Medicine,18997
+HIST-1531,Highland Crest,Landslide,3,12394,295.9,30,205.8,22.4,0.48,Food,26098
+HIST-1532,Pinewood Hills,Landslide,1,13755,395.5,9,59.8,,0.83,Food,23128
+HIST-1533,Ironstone Ridge,Earthquake,4,28858,246.8,4,32.6,21.0,0.38,Emergency Kits,21974
+HIST-1534,Suncrest Plains,Heatwave,3,7122,473.0,22,3.0,38.4,0.63,Food,14694
+HIST-1535,Coastal Bay,Earthquake,4,13901,1524.6,24,6.9,21.2,0.4,Drinking Water,81555
+HIST-1536,Pinewood Hills,Drought,4,33033,421.4,21,7.8,43.4,0.62,Emergency Kits,4988
+HIST-1537,Coastal Bay,Cyclone,4,26006,1385.4,23,281.6,27.6,0.4,Emergency Kits,8392
+HIST-1538,Suncrest Plains,Heatwave,3,27297,494.6,22,2.7,39.7,0.6,Food,46053
+HIST-1539,Harborview Point,Earthquake,3,16150,1515.2,16,11.5,25.3,0.53,Drinking Water,89398
+HIST-1540,Meadowbrook Flats,Flood,3,9293,688.2,25,136.7,24.8,0.59,Drinking Water,52392
+HIST-1541,Eastport Basin,Cyclone,4,25549,1757.9,11,284.5,30.8,0.29,Drinking Water,226340
+HIST-1542,Ironstone Ridge,Heatwave,1,3844,266.8,28,6.2,45.3,0.93,Drinking Water,21127
+HIST-1543,Meadowbrook Flats,Flood,4,21204,811.3,30,183.8,33.4,0.43,Food,59124
+HIST-1544,Northridge Valley,Earthquake,5,33116,697.0,30,10.7,22.5,0.3,Emergency Kits,11335
+HIST-1545,Meadowbrook Flats,Flood,1,16280,888.0,13,70.3,31.2,0.74,Medicine,2789
+HIST-1546,Riverbend Delta,Flood,3,20268,1449.8,23,161.1,29.4,0.47,Emergency Kits,6118
+HIST-1547,Coastal Bay,Cyclone,3,11262,1660.6,18,221.5,30.6,0.46,Emergency Kits,4064
+HIST-1548,Ironstone Ridge,Heatwave,1,9024,291.1,19,1.7,40.3,0.9,Food,9984
+HIST-1549,Coastal Bay,Flood,2,21215,1562.2,2,205.1,22.1,0.47,Drinking Water,163492
+HIST-1550,Northridge Valley,Earthquake,3,15757,545.5,26,25.4,33.2,0.51,Medicine,4037
+HIST-1551,Suncrest Plains,Heatwave,4,22385,533.6,23,18.0,41.3,0.47,Medicine,6365
+HIST-1552,Pinewood Hills,Cyclone,4,31427,411.6,11,201.4,25.7,0.32,Medicine,11886
+HIST-1553,Highland Crest,Earthquake,4,28936,363.9,29,32.2,30.3,0.4,Medicine,9036
+HIST-1554,Meadowbrook Flats,Flood,4,12031,867.2,12,140.7,28.4,0.47,Food,43299
+HIST-1555,Coastal Bay,Landslide,3,14507,1454.4,16,111.0,27.1,0.38,Food,36934
+HIST-1556,Riverbend Delta,Cyclone,3,23758,1165.4,19,113.1,32.2,0.61,Medicine,6182
+HIST-1557,Suncrest Plains,Drought,1,6122,558.7,1,0.6,45.0,0.86,Food,13605
+HIST-1558,Harborview Point,Cyclone,5,14273,1580.1,25,271.7,22.5,0.36,Food,55842
+HIST-1559,Highland Crest,Drought,5,20385,314.2,16,4.3,29.5,0.4,Food,91485
+HIST-1560,Riverbend Delta,Earthquake,3,28430,1143.6,17,36.6,23.7,0.46,Drinking Water,171907
+HIST-1561,Harborview Point,Cyclone,1,6424,1580.1,9,229.1,34.7,0.73,Emergency Kits,2272
+HIST-1562,Ironstone Ridge,Drought,5,9331,230.2,4,8.4,31.8,0.39,Medicine,3560
+HIST-1563,Harborview Point,Earthquake,5,40594,1447.0,11,8.2,22.3,0.32,Emergency Kits,24674
+HIST-1564,Northridge Valley,Cyclone,4,36491,638.1,13,209.6,34.3,0.41,Medicine,13267
+HIST-1565,Eastport Basin,Heatwave,2,30086,2239.8,3,2.2,40.0,0.72,Medicine,9711
+HIST-1566,Ironstone Ridge,Drought,5,8835,319.5,20,0.4,32.5,0.48,Food,35388
+HIST-1567,Riverbend Delta,Flood,3,21066,1164.3,30,114.9,23.6,0.48,Drinking Water,108365
+HIST-1568,Coastal Bay,Flood,1,19738,1476.7,19,174.1,26.4,0.74,Food,39703
+HIST-1569,Harborview Point,Earthquake,4,28768,1622.2,15,11.3,28.9,0.5,Drinking Water,243323
+HIST-1570,Suncrest Plains,Flood,3,20373,400.7,9,154.5,24.6,0.63,Medicine,7698
+HIST-1571,Coastal Bay,Cyclone,4,38896,1590.1,28,151.2,26.3,0.34,Medicine,11732
+HIST-1572,Pinewood Hills,Flood,3,22710,408.3,18,148.2,20.4,0.49,Food,56001
+HIST-1573,Ironstone Ridge,Drought,2,14570,261.1,19,3.2,36.5,0.67,Drinking Water,108077
+HIST-1574,Meadowbrook Flats,Earthquake,2,20885,785.8,8,16.7,32.9,0.66,Emergency Kits,8070
+HIST-1575,Pinewood Hills,Drought,1,5577,398.7,21,0.5,36.5,0.77,Medicine,607
+HIST-1576,Coastal Bay,Flood,3,37754,1455.1,16,317.6,27.9,0.44,Drinking Water,304873
+HIST-1577,Eastport Basin,Heatwave,1,20225,2124.2,24,6.9,35.0,0.93,Drinking Water,104674
+HIST-1578,Riverbend Delta,Landslide,5,11913,1246.8,23,197.8,31.3,0.2,Emergency Kits,5096
+HIST-1579,Pinewood Hills,Flood,2,17753,422.1,6,164.1,22.7,0.65,Food,48693
+HIST-1580,Pinewood Hills,Drought,5,17713,433.8,15,0.1,32.2,0.38,Drinking Water,198060
+HIST-1581,Harborview Point,Cyclone,5,44178,1803.0,27,151.6,30.8,0.33,Medicine,15075
+HIST-1582,Harborview Point,Drought,4,24440,1813.2,22,2.4,40.6,0.52,Food,80260
+HIST-1583,Eastport Basin,Heatwave,3,40813,1960.3,5,5.0,38.9,0.66,Medicine,18459
+HIST-1584,Meadowbrook Flats,Drought,1,5970,919.2,18,5.0,42.0,0.9,Food,11540
+HIST-1585,Harborview Point,Cyclone,4,40734,1417.4,28,99.5,19.9,0.54,Food,124357
+HIST-1586,Northridge Valley,Earthquake,5,10949,624.0,11,17.5,33.3,0.27,Medicine,5813
+HIST-1587,Suncrest Plains,Heatwave,3,26147,485.7,8,8.7,40.0,0.56,Food,55307
+HIST-1588,Riverbend Delta,Cyclone,5,42387,1281.3,22,209.3,21.6,0.26,Emergency Kits,21034
+HIST-1589,Coastal Bay,Flood,3,32276,1439.4,13,153.1,26.1,0.55,Food,98271
+HIST-1590,Eastport Basin,Heatwave,2,30011,1597.4,20,5.5,42.5,0.64,Medicine,6424
+HIST-1591,Suncrest Plains,Drought,2,14385,549.7,3,,38.5,0.78,Medicine,3124
+HIST-1592,Northridge Valley,Earthquake,4,32957,545.6,22,49.2,35.2,0.49,Food,109861
+HIST-1593,Riverbend Delta,Cyclone,2,7242,1091.2,13,194.2,28.4,0.63,Medicine,1647
+HIST-1594,Northridge Valley,Earthquake,4,9734,583.4,18,60.8,26.4,0.44,Emergency Kits,3541
+HIST-1595,Coastal Bay,Flood,5,17953,1351.5,20,116.7,26.7,0.29,Medicine,7088
+HIST-1596,Meadowbrook Flats,Flood,3,16173,890.3,23,146.4,25.8,0.6,Food,39366
+HIST-1597,Harborview Point,Earthquake,5,54969,1512.4,1,40.1,,0.28,Medicine,30537
+HIST-1598,Highland Crest,Earthquake,3,25572,305.1,7,2.7,21.7,0.52,Medicine,11328
+HIST-1599,Ironstone Ridge,Heatwave,2,9313,262.3,17,3.3,40.1,0.72,Food,16343
+HIST-1600,Riverbend Delta,Cyclone,2,17920,1240.2,27,164.5,25.9,0.66,Food,35380

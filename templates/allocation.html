@@ -1,0 +1,214 @@
+{% extends "base.html" %}
+{% block title %}Resource Allocation{% endblock %}
+{% block page_crumb %}Resource Allocation{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">Intelligent Resource Allocation Recommendations</h1>
+    <p class="page-subtitle">Stock-constrained priority dispatch plan redistributing simulated surplus stock to critical shortage districts first.</p>
+  </div>
+  <div class="d-flex gap-2 flex-wrap">
+    <select class="form-select form-select-sm" id="allocCategoryFilter" style="width: 185px;">
+      <option value="">All Resource Categories</option>
+      {% for cat in resource_categories %}
+      <option value="{{ cat }}">{{ cat }}</option>
+      {% endfor %}
+    </select>
+    <button class="btn btn-primary btn-sm" id="btnApprovePlan">
+      <i class="fa-solid fa-floppy-disk me-1"></i> Save &amp; Approve Plan
+    </button>
+  </div>
+</div>
+
+<div class="notice-banner">
+  <i class="fa-solid fa-scale-balanced"></i>
+  <span><strong>Simulated Planning Assistance:</strong> Recommendations strictly enforce <code>Suggested Allocation &le; Available Transferable Surplus Pool</code>. They are simulated planning aids and not real emergency dispatch instructions.</span>
+</div>
+
+<!-- Pool Summary Cards by Category -->
+<div class="row g-3 mb-3" id="allocPoolCards"></div>
+
+<!-- Main Allocation Recommendations Table -->
+<div class="panel-card mb-3">
+  <div class="panel-card-header">
+    <div>
+      <h2 class="panel-card-title"><i class="fa-solid fa-truck-fast text-primary"></i> Recommended Priority Allocations</h2>
+      <div class="panel-card-subtitle" id="allocMetaSubtitle">Computing optimal surplus-to-shortage transfers...</div>
+    </div>
+    <span class="status-badge badge-sufficient" id="allocCoverageStats">--</span>
+  </div>
+  <div class="table-responsive">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>District</th>
+          <th>Resource</th>
+          <th>Priority</th>
+          <th class="text-end">Required Shortage</th>
+          <th class="text-end">Available Pool</th>
+          <th class="text-end">Suggested Allocation</th>
+          <th class="text-end">Remaining Shortage</th>
+          <th style="min-width: 240px; white-space: normal;">Source &amp; Planning Rationale</th>
+        </tr>
+      </thead>
+      <tbody id="allocTableBody">
+        <tr><td colspan="8" class="text-center py-4 text-muted"><div class="spinner-border spinner-border-sm me-2"></div> Generating recommendations...</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Saved Approved Allocations History -->
+<div class="panel-card">
+  <div class="panel-card-header">
+    <div>
+      <h2 class="panel-card-title"><i class="fa-solid fa-clipboard-check text-success"></i> Saved Allocation Snapshots</h2>
+      <div class="panel-card-subtitle">Most recent approved recommendations persisted in SQLite/SQLAlchemy</div>
+    </div>
+  </div>
+  <div class="table-responsive">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>District</th>
+          <th>Category</th>
+          <th>Priority</th>
+          <th class="text-end">Allocated</th>
+          <th class="text-end">Remaining Gap</th>
+          <th>Status</th>
+          <th>Source Summary</th>
+        </tr>
+      </thead>
+      <tbody id="allocHistoryBody">
+        <tr><td colspan="7" class="text-center py-3 text-muted">No saved allocation snapshot yet. Click "Save &amp; Approve Plan" to persist.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+(() => {
+  const { formatNumber, escapeHtml, priorityBadgeClass, fetchJson, showToast } = window.ReliefIQ;
+
+  const renderPlan = (data) => {
+    const pools = data.category_summaries || [];
+    document.getElementById("allocPoolCards").innerHTML = pools.map((p) => {
+      const pct = p.total_shortage > 0 ? Math.min(100, Math.round((p.total_allocated / p.total_shortage) * 100)) : 100;
+      return `
+        <div class="col-12 col-md-6 col-xl-3">
+          <div class="panel-card p-3 h-100">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <span class="fw-bold">${escapeHtml(p.category)}</span>
+              <span class="small text-muted">${escapeHtml(p.unit)}</span>
+            </div>
+            <div class="small text-muted mb-2">${p.donor_districts_count} donor(s) &rarr; ${p.recipient_districts_count} deficit district(s)</div>
+            <div class="row g-2 small">
+              <div class="col-6">
+                <div class="text-muted">Surplus Pool</div>
+                <div class="fw-bold text-primary num-cell">${formatNumber(p.transferable_surplus_pool)}</div>
+              </div>
+              <div class="col-6">
+                <div class="text-muted">Total Deficit</div>
+                <div class="fw-bold text-danger num-cell">${formatNumber(p.total_shortage)}</div>
+              </div>
+              <div class="col-6">
+                <div class="text-muted">Allocated</div>
+                <div class="fw-bold text-success num-cell">${formatNumber(p.total_allocated)}</div>
+              </div>
+              <div class="col-6">
+                <div class="text-muted">Unmet Gap</div>
+                <div class="fw-bold num-cell">${formatNumber(p.unmet_shortage)}</div>
+              </div>
+            </div>
+            <div class="coverage-bar mt-2">
+              <div class="coverage-bar-fill" style="width:${pct}%; background:${pct >= 80 ? '#059669' : pct >= 40 ? '#d97706' : '#dc2626'};"></div>
+            </div>
+            <div class="small text-muted mt-1">${pct}% of shortage covered by internal surplus</div>
+          </div>
+        </div>`;
+    }).join("");
+
+    const t = data.totals || {};
+    document.getElementById("allocMetaSubtitle").textContent =
+      `${t.total_recommendations || 0} deficit allocations ranked by Critical → High → Medium → Low priority`;
+    document.getElementById("allocCoverageStats").textContent =
+      `${t.fully_covered || 0} Full · ${t.partially_covered || 0} Partial · ${t.unfunded || 0} External Needed`;
+
+    const recs = data.recommendations || [];
+    const tbody = document.getElementById("allocTableBody");
+    if (!recs.length) {
+      tbody.innerHTML = `<tr><td colspan="8" class="text-center py-4 text-success">No active shortages require reallocation.</td></tr>`;
+    } else {
+      tbody.innerHTML = recs.map((r) => `
+        <tr>
+          <td>
+            <div class="fw-semibold">${escapeHtml(r.district_name)}</div>
+            <div class="small text-muted">${escapeHtml(r.disaster_type)} · Sev ${r.disaster_severity}/5</div>
+          </td>
+          <td>${escapeHtml(r.resource_category)}</td>
+          <td><span class="status-badge ${priorityBadgeClass(r.priority)}">${escapeHtml(r.priority)}</span></td>
+          <td class="text-end num-cell text-danger fw-semibold">${formatNumber(r.required_quantity)} <span class="text-muted small">${escapeHtml(r.unit)}</span></td>
+          <td class="text-end num-cell">${formatNumber(r.available_quantity)}</td>
+          <td class="text-end num-cell text-success fw-bold">${formatNumber(r.suggested_allocation)}</td>
+          <td class="text-end num-cell ${r.remaining_shortage > 0 ? 'text-danger' : 'text-muted'}">${formatNumber(r.remaining_shortage)}</td>
+          <td style="min-width: 240px; max-width: 290px;">
+            <div class="small fw-semibold text-dark">${escapeHtml(r.source_summary)}</div>
+            <div class="small text-muted mt-1">${escapeHtml(r.explanation)}</div>
+          </td>
+        </tr>`).join("");
+    }
+
+    const hist = data.saved_history || [];
+    const hBody = document.getElementById("allocHistoryBody");
+    if (hist.length) {
+      hBody.innerHTML = hist.map((h) => `
+        <tr>
+          <td class="fw-semibold">${escapeHtml(h.district_name)}</td>
+          <td>${escapeHtml(h.resource_category)}</td>
+          <td><span class="status-badge ${priorityBadgeClass(h.priority)}">${escapeHtml(h.priority)}</span></td>
+          <td class="text-end num-cell fw-semibold">${formatNumber(h.suggested_allocation)} ${escapeHtml(h.unit)}</td>
+          <td class="text-end num-cell">${formatNumber(h.remaining_shortage)}</td>
+          <td><span class="status-badge ${h.status === 'Approved' ? 'badge-sufficient' : 'badge-high'}">${escapeHtml(h.status)}</span></td>
+          <td class="small text-muted">${escapeHtml(h.source_summary)}</td>
+        </tr>`).join("");
+    }
+  };
+
+  const loadAllocations = async () => {
+    const category = document.getElementById("allocCategoryFilter").value;
+    const qs = category ? `?category=${encodeURIComponent(category)}` : "";
+    try {
+      const data = await fetchJson(`/api/allocations${qs}`);
+      renderPlan(data);
+    } catch (err) {
+      showToast(err.message, "danger");
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadAllocations();
+    document.getElementById("allocCategoryFilter").addEventListener("change", loadAllocations);
+    document.getElementById("btnApprovePlan").addEventListener("click", async () => {
+      const btn = document.getElementById("btnApprovePlan");
+      btn.disabled = true;
+      const category = document.getElementById("allocCategoryFilter").value;
+      try {
+        const res = await fetchJson("/api/allocations/approve", {
+          method: "POST",
+          body: JSON.stringify({ category }),
+        });
+        showToast(res.message, "success");
+        await loadAllocations();
+      } catch (err) {
+        showToast(err.message, "danger");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  });
+})();
+</script>
+{% endblock %}

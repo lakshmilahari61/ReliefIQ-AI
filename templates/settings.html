@@ -1,0 +1,237 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block page_crumb %}Settings &amp; Model Ops{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">System Settings &amp; ML Model Operations</h1>
+    <p class="page-subtitle">Manage planner configuration, inspect Random Forest model artifacts, retrain the pipeline, or reset demonstration data.</p>
+  </div>
+</div>
+
+<div class="row g-3 mb-3">
+  <!-- ML Model Management Card -->
+  <div class="col-12 col-xl-7">
+    <div class="panel-card h-100">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-brain text-primary"></i> Trained ML Model Artifact</h2>
+          <div class="panel-card-subtitle">Loaded directly from <code>trained_models/{{ model_meta.model_file }}</code> without retraining at startup</div>
+        </div>
+        <span class="status-badge badge-sufficient"><i class="fa-solid fa-circle-check"></i> Ready</span>
+      </div>
+      <div class="panel-card-body">
+        <div class="row g-2 mb-3">
+          <div class="col-sm-4">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Test R² Score</div>
+              <div class="metric-tile-value text-success" id="setR2">{{ "%.4f"|format(model_meta.metrics.r2) }}</div>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Test MAE</div>
+              <div class="metric-tile-value" id="setMAE">{{ "{:,.2f}".format(model_meta.metrics.mae) }}</div>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="metric-tile">
+              <div class="metric-tile-label">Test RMSE</div>
+              <div class="metric-tile-value" id="setRMSE">{{ "{:,.2f}".format(model_meta.metrics.rmse) }}</div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="list-group list-group-flush small mb-3">
+          <li class="list-group-item px-0 d-flex justify-content-between">
+            <span class="text-muted">Algorithm</span>
+            <span class="fw-semibold">{{ model_meta.algorithm }}</span>
+          </li>
+          <li class="list-group-item px-0 d-flex justify-content-between">
+            <span class="text-muted">Historical Dataset</span>
+            <span class="fw-semibold" id="setDatasetSize">{{ "{:,}".format(model_meta.dataset_records) }} synthetic records</span>
+          </li>
+          <li class="list-group-item px-0 d-flex justify-content-between">
+            <span class="text-muted">5-Fold CV R²</span>
+            <span class="fw-semibold">{{ "%.4f"|format(model_meta.metrics.cv_r2_mean) }} &plusmn; {{ "%.4f"|format(model_meta.metrics.cv_r2_std) }}</span>
+          </li>
+          <li class="list-group-item px-0 d-flex justify-content-between">
+            <span class="text-muted">Last Trained</span>
+            <span class="fw-semibold" id="setTrainedAt">{{ model_meta.trained_at[:19].replace('T', ' ') }} UTC</span>
+          </li>
+          <li class="list-group-item px-0 d-flex justify-content-between">
+            <span class="text-muted">Data Leakage Policy</span>
+            <span class="text-success fw-semibold">Inventory strictly excluded</span>
+          </li>
+        </ul>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-primary btn-sm" id="btnRetrainModel">
+            <i class="fa-solid fa-rotate me-1"></i> Retrain Model (Current Dataset)
+          </button>
+          <button class="btn btn-outline-primary btn-sm" id="btnRegenerateAndTrain">
+            <i class="fa-solid fa-database me-1"></i> Regenerate Dataset &amp; Retrain
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organization Settings Form -->
+  <div class="col-12 col-xl-5">
+    <div class="panel-card h-100">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-gear text-primary"></i> Workspace Configuration</h2>
+          <div class="panel-card-subtitle">Stored persistently in SQLAlchemy <code>app_settings</code> table</div>
+        </div>
+      </div>
+      <div class="panel-card-body">
+        <form id="settingsForm">
+          <div class="mb-3">
+            <label for="setOrgName" class="form-label">Organization Name</label>
+            <input type="text" class="form-control" id="setOrgName" value="{{ settings.get('organization_name', '') }}" />
+          </div>
+          <div class="mb-3">
+            <label for="setDefaultRegion" class="form-label">Default Operating Region</label>
+            <input type="text" class="form-control" id="setDefaultRegion" value="{{ settings.get('default_region', '') }}" />
+          </div>
+          <div class="row g-2 mb-3">
+            <div class="col-4">
+              <label for="setCritPct" class="form-label">Critical %</label>
+              <input type="number" class="form-control" id="setCritPct" value="{{ settings.get('critical_threshold_pct', '50') }}" min="1" max="100" />
+            </div>
+            <div class="col-4">
+              <label for="setHighPct" class="form-label">High %</label>
+              <input type="number" class="form-control" id="setHighPct" value="{{ settings.get('high_threshold_pct', '30') }}" min="1" max="100" />
+            </div>
+            <div class="col-4">
+              <label for="setMedPct" class="form-label">Medium %</label>
+              <input type="number" class="form-control" id="setMedPct" value="{{ settings.get('medium_threshold_pct', '10') }}" min="1" max="100" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-save me-1"></i> Save Settings
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- System Environment & Demo Reset -->
+<div class="row g-3">
+  <div class="col-12 col-lg-7">
+    <div class="panel-card">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-server text-primary"></i> Runtime &amp; Storage Environment</h2>
+          <div class="panel-card-subtitle">Active runtime details and deployment readiness</div>
+        </div>
+      </div>
+      <div class="panel-card-body">
+        <div class="row g-2 small">
+          <div class="col-sm-6"><strong>Python Version:</strong> {{ system_info.python_version }}</div>
+          <div class="col-sm-6"><strong>Scikit-learn:</strong> {{ system_info.sklearn_version }}</div>
+          <div class="col-sm-6"><strong>Environment:</strong> {{ system_info.environment }}</div>
+          <div class="col-sm-6"><strong>Database:</strong> {{ system_info.db_engine }}</div>
+          <div class="col-sm-6"><strong>Districts Loaded:</strong> {{ system_info.districts_count }}</div>
+          <div class="col-sm-6"><strong>Inventory Rows:</strong> {{ system_info.inventory_count }}</div>
+          <div class="col-sm-6"><strong>Prediction Logs:</strong> {{ system_info.predictions_count }}</div>
+          <div class="col-sm-6"><strong>Saved Allocations:</strong> {{ system_info.allocations_count }}</div>
+        </div>
+        <div class="alert alert-light border small mt-3 mb-0">
+          <i class="fa-solid fa-cloud-arrow-up text-primary me-1"></i>
+          <strong>Render Deployment Note:</strong> SQLite inside <code>instance/reliefiq.db</code> is ideal for local demos, but free cloud containers use ephemeral disks. Set <code>DATABASE_URL</code> to a managed PostgreSQL database or attach a Render Persistent Disk for durable production storage.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-lg-5">
+    <div class="panel-card border-danger-subtle">
+      <div class="panel-card-header">
+        <div>
+          <h2 class="panel-card-title text-danger"><i class="fa-solid fa-triangle-exclamation"></i> Reset Demonstration Data</h2>
+          <div class="panel-card-subtitle">Restore clean opening inventory and scenarios</div>
+        </div>
+      </div>
+      <div class="panel-card-body">
+        <p class="small text-muted mb-3">
+          This resets all 10 fictional districts, ML-calibrated inventory entries, prediction history, and saved allocation snapshots back to their initial hackathon demonstration state.
+        </p>
+        <button class="btn btn-outline-danger btn-sm" id="btnResetDemoData">
+          <i class="fa-solid fa-arrows-rotate me-1"></i> Reset All Demo Data
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+(() => {
+  const { fetchJson, showToast } = window.ReliefIQ;
+
+  const triggerRetrain = async (regenerate, btn) => {
+    const orig = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = `<span class="spinner-border spinner-border-sm me-1"></span> Training...`;
+    try {
+      const res = await fetchJson("/api/model/retrain", {
+        method: "POST",
+        body: JSON.stringify({ regenerate_dataset: regenerate }),
+      });
+      const m = res.model_meta;
+      document.getElementById("setR2").textContent = Number(m.metrics.r2).toFixed(4);
+      document.getElementById("setMAE").textContent = Number(m.metrics.mae).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      document.getElementById("setRMSE").textContent = Number(m.metrics.rmse).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      document.getElementById("setDatasetSize").textContent = `${Number(m.dataset_records).toLocaleString("en-US")} synthetic records`;
+      document.getElementById("setTrainedAt").textContent = `${m.trained_at.slice(0, 19).replace("T", " ")} UTC`;
+      showToast(res.message, "success");
+    } catch (err) {
+      showToast(err.message, "danger");
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = orig;
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("btnRetrainModel").addEventListener("click", (e) => triggerRetrain(false, e.currentTarget));
+    document.getElementById("btnRegenerateAndTrain").addEventListener("click", (e) => triggerRetrain(true, e.currentTarget));
+
+    document.getElementById("settingsForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      try {
+        const res = await fetchJson("/api/settings", {
+          method: "POST",
+          body: JSON.stringify({
+            organization_name: document.getElementById("setOrgName").value,
+            default_region: document.getElementById("setDefaultRegion").value,
+            critical_threshold_pct: document.getElementById("setCritPct").value,
+            high_threshold_pct: document.getElementById("setHighPct").value,
+            medium_threshold_pct: document.getElementById("setMedPct").value,
+          }),
+        });
+        showToast(res.message, "success");
+      } catch (err) {
+        showToast(err.message, "danger");
+      }
+    });
+
+    document.getElementById("btnResetDemoData").addEventListener("click", async () => {
+      if (!confirm("Reset all demonstration districts, inventory, predictions, and allocations?")) return;
+      try {
+        const res = await fetchJson("/api/demo/reset", { method: "POST" });
+        showToast(`${res.message} (${res.counts.districts} districts, ${res.counts.inventory_entries} stock entries).`, "success");
+      } catch (err) {
+        showToast(err.message, "danger");
+      }
+    });
+  });
+})();
+</script>
+{% endblock %}

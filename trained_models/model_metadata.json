@@ -1,0 +1,128 @@
+{
+  "model_name": "ReliefIQ Demand Predictor",
+  "algorithm": "RandomForestRegressor (with Log1p Target Transform)",
+  "pipeline_steps": [
+    "Numerical: SimpleImputer(median) + StandardScaler",
+    "Categorical: SimpleImputer(most_frequent) + OneHotEncoder(handle_unknown='ignore')",
+    "Model: RandomForestRegressor(n_estimators=250, max_depth=24, max_features=0.8)",
+    "Target Transform: TransformedTargetRegressor(log1p / expm1)"
+  ],
+  "features": [
+    "district",
+    "disaster_type",
+    "resource_category",
+    "disaster_severity",
+    "affected_population",
+    "population_density",
+    "days_since_disaster",
+    "rainfall_mm",
+    "temperature_c",
+    "road_accessibility"
+  ],
+  "target": "historical_resource_demand",
+  "data_leakage_note": "Inventory stock quantities are strictly excluded from model input features.",
+  "dataset_records": 1600,
+  "train_records": 1280,
+  "test_records": 320,
+  "test_split_ratio": 0.2,
+  "missing_values_handled": {
+    "population_density": 24,
+    "rainfall_mm": 24,
+    "temperature_c": 24,
+    "road_accessibility": 24
+  },
+  "metrics": {
+    "mae": 10074.19,
+    "rmse": 25971.29,
+    "r2": 0.9464,
+    "cv_r2_mean": 0.959,
+    "cv_r2_std": 0.0092
+  },
+  "per_category_metrics": {
+    "Drinking Water": {
+      "count": 80,
+      "mae": 29167.26,
+      "rmse": 49121.89,
+      "r2": 0.9037,
+      "unit": "liters"
+    },
+    "Emergency Kits": {
+      "count": 78,
+      "mae": 1647.17,
+      "rmse": 3192.97,
+      "r2": 0.8363,
+      "unit": "kits"
+    },
+    "Food": {
+      "count": 82,
+      "mae": 8405.81,
+      "rmse": 16317.51,
+      "r2": 0.9127,
+      "unit": "meal packs"
+    },
+    "Medicine": {
+      "count": 80,
+      "mae": 907.55,
+      "rmse": 1488.04,
+      "r2": 0.9233,
+      "unit": "medical kits"
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "resource_category",
+      "label": "Resource Category",
+      "importance": 71.73
+    },
+    {
+      "feature": "affected_population",
+      "label": "Affected Population",
+      "importance": 20.43
+    },
+    {
+      "feature": "disaster_severity",
+      "label": "Disaster Severity",
+      "importance": 2.39
+    },
+    {
+      "feature": "road_accessibility",
+      "label": "Road Accessibility",
+      "importance": 2.11
+    },
+    {
+      "feature": "days_since_disaster",
+      "label": "Days Since Disaster",
+      "importance": 1.39
+    },
+    {
+      "feature": "temperature_c",
+      "label": "Temperature (\u00b0C)",
+      "importance": 0.69
+    },
+    {
+      "feature": "rainfall_mm",
+      "label": "Rainfall (mm)",
+      "importance": 0.45
+    },
+    {
+      "feature": "population_density",
+      "label": "Population Density",
+      "importance": 0.33
+    },
+    {
+      "feature": "disaster_type",
+      "label": "Disaster Type",
+      "importance": 0.28
+    },
+    {
+      "feature": "district",
+      "label": "District",
+      "importance": 0.19
+    }
+  ],
+  "trained_at": "2026-12-19T06:35:02.693261+00:00",
+  "random_state": 42,
+  "model_file": "demand_rf_model.joblib",
+  "dataset_file": "historical_disaster_demand.csv",
+  "simulated_disclaimer": "Metrics reflect performance on a held-out split of synthetic historical data and do not guarantee real-world emergency demand accuracy."
+}

@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block title %}Reports{% endblock %}
+{% block page_crumb %}Reports &amp; Exports{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <div>
+    <h1 class="page-title">Recovery Resource Gap Reports</h1>
+    <p class="page-subtitle">Download executive PDF briefings or machine-readable CSV exports generated live from current predictions and inventory.</p>
+  </div>
+  <div class="d-flex gap-2">
+    <a href="{{ url_for('api_report_csv') }}" class="btn btn-outline-primary btn-sm">
+      <i class="fa-solid fa-file-csv me-1"></i> Export CSV
+    </a>
+    <a href="{{ url_for('api_report_pdf') }}" class="btn btn-primary btn-sm">
+      <i class="fa-solid fa-file-pdf me-1"></i> Download PDF Report
+    </a>
+  </div>
+</div>
+
+<div class="row g-3 mb-3">
+  <div class="col-12 col-lg-8">
+    <div class="panel-card h-100">
+      <div class="panel-card-header flex-wrap">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-file-lines text-primary"></i> Executive PDF Report Contents</h2>
+          <div class="panel-card-subtitle">Generated on demand via ReportLab in landscape A4 format</div>
+        </div>
+        <span class="status-badge badge-medium">Live Snapshot · {{ generated_at }}</span>
+      </div>
+      <div class="panel-card-body">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="p-3 border rounded bg-light h-100">
+              <div class="fw-bold mb-1"><i class="fa-solid fa-check-circle text-success me-1"></i> Executive Recovery Summary</div>
+              <div class="small text-muted">Project branding, generation timestamp, affected districts, total predicted demand, shortages, and critical alert counts.</div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-3 border rounded bg-light h-100">
+              <div class="fw-bold mb-1"><i class="fa-solid fa-check-circle text-success me-1"></i> ML Model Evaluation Metrics</div>
+              <div class="small text-muted">Held-out test split MAE, RMSE, R², 5-fold cross-validation R², dataset size, and zero-leakage methodology note.</div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-3 border rounded bg-light h-100">
+              <div class="fw-bold mb-1"><i class="fa-solid fa-check-circle text-success me-1"></i> District-Wise Demand &amp; Gaps</div>
+              <div class="small text-muted">Complete breakdown across all 10 districts and 4 resource categories with color-coded Critical, High, Medium, Low, and Sufficient badges.</div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-3 border rounded bg-light h-100">
+              <div class="fw-bold mb-1"><i class="fa-solid fa-check-circle text-success me-1"></i> Allocation Recommendations</div>
+              <div class="small text-muted">Stock-constrained redistribution plan detailing required quantities, transferable surplus pools, suggested allocations, and donor sources.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 d-flex flex-wrap gap-2">
+          <a href="{{ url_for('api_report_pdf') }}" class="btn btn-primary">
+            <i class="fa-solid fa-download me-2"></i> Generate &amp; Download Full PDF Report
+          </a>
+          <a href="{{ url_for('api_report_csv') }}" class="btn btn-outline-secondary">
+            <i class="fa-solid fa-table me-2"></i> Download Gap Analysis CSV
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-lg-4">
+    <div class="panel-card h-100">
+      <div class="panel-card-header flex-wrap">
+        <div>
+          <h2 class="panel-card-title"><i class="fa-solid fa-chart-pie text-primary"></i> Current Report Snapshot</h2>
+          <div class="panel-card-subtitle">Included automatically when exporting</div>
+        </div>
+      </div>
+      <div class="panel-card-body">
+        <div class="d-flex flex-column gap-2">
+          <div class="metric-tile d-flex justify-content-between align-items-center">
+            <span class="metric-tile-label">Affected Districts</span>
+            <span class="metric-tile-value">{{ kpis.total_districts }}</span>
+          </div>
+          <div class="metric-tile d-flex justify-content-between align-items-center">
+            <span class="metric-tile-label">Critical Alerts</span>
+            <span class="metric-tile-value text-danger">{{ kpis.critical_alerts_count }}</span>
+          </div>
+          <div class="metric-tile d-flex justify-content-between align-items-center">
+            <span class="metric-tile-label">Allocation Items</span>
+            <span class="metric-tile-value">{{ alloc_totals.total_recommendations }}</span>
+          </div>
+          <div class="metric-tile d-flex justify-content-between align-items-center">
+            <span class="metric-tile-label">Model Test R²</span>
+            <span class="metric-tile-value text-success">{{ "%.4f"|format(model_meta.metrics.r2) }}</span>
+          </div>
+          <div class="metric-tile d-flex justify-content-between align-items-center">
+            <span class="metric-tile-label">Model MAE / RMSE</span>
+            <span class="small fw-bold">{{ "{:,.0f}".format(model_meta.metrics.mae) }} / {{ "{:,.0f}".format(model_meta.metrics.rmse) }}</span>
+          </div>
+        </div>
+        <div class="alert alert-warning small mt-3 mb-0">
+          <i class="fa-solid fa-triangle-exclamation me-1"></i>
+          Exported reports contain clearly stamped disclaimers marking all data as simulated hackathon demonstration output.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
